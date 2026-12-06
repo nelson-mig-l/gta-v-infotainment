@@ -1,0 +1,51 @@
+[
+  {
+    "poi_id": 13621,
+    "title": "Countryside Robbery",
+    "description": "**Available to all characters.**\n\nDrive up to the motel where you see cops trying to stop a group of thieves. After the first robber gets shot, pick up the money he drops. Then shoot the second one and get the briefcase before trying to escape the police.",
+    "x": 427.62,
+    "y": 2707.33
+  },
+  {
+    "poi_id": 12947,
+    "title": "Letter Scrap",
+    "description": "On top of the highest part of the factory. Use the ladder or a helicopter.",
+    "x": 272.38,
+    "y": 2889.25
+  },
+  {
+    "poi_id": 469561,
+    "title": "Health Pack",
+    "description": "In front of the short buildings.",
+    "x": 346.46,
+    "y": 2648.76
+  },
+  {
+    "poi_id": 12898,
+    "title": "Jerry Can",
+    "description": "Between pumps at the gas station.\r\n\r\nCan of gasoline that can be used to leave a flammable trail. \r\n\r\n- Ignited by gunshot or Molotov Cocktail.\r\n- Will ignite other objects in its path.",
+    "x": 58.51,
+    "y": 2796.16
+  },
+  {
+    "poi_id": 12997,
+    "title": "Jerry Can",
+    "description": "Near the gas pumps.",
+    "x": 268.97,
+    "y": 2628.31
+  },
+  {
+    "poi_id": 13001,
+    "title": "Assault Rifle",
+    "description": "On the ground outside the industrial area. Reliable weapon with average range.\n\n**Features:**\n\n- Clip (30 rounds)\n\n**Upgrades:** \n\n- Clip (60 rounds).\n- Grip\n- Flashlight\n- Suppressor\n- Scope\n\n**Customization:** \n\n- Tinted (black)\n- Army\n- LSPD",
+    "x": 271.25,
+    "y": 2871.63
+  },
+  {
+    "poi_id": 469925,
+    "title": "Grenade",
+    "description": "Lying on the ground near some dumpsters. Highly explosive device.\r\n\r\n- High cluster damage\r\n- Can trigger chain explosions\r\n- Can kill in one hit",
+    "x": 253.05,
+    "y": 2604.57
+  }
+]

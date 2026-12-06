@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 12773,
+    "title": "Nuclear Waste",
+    "description": "175ft",
+    "x": -3323.05,
+    "y": 3494.71
+  },
+  {
+    "poi_id": 13581,
+    "title": "Submarine Part #6",
+    "description": "",
+    "x": -3147.92,
+    "y": 3583.39
+  },
+  {
+    "poi_id": 13583,
+    "title": "Submarine Part #7",
+    "description": "",
+    "x": -3243.44,
+    "y": 3556.11
+  }
+]

@@ -1,0 +1,219 @@
+[
+  {
+    "poi_id": 13215,
+    "title": "ATM",
+    "description": "",
+    "x": 1187.88,
+    "y": 2717.0
+  },
+  {
+    "poi_id": 12745,
+    "title": "Los Santos Customs",
+    "description": "",
+    "x": 1155.46,
+    "y": 2679.47
+  },
+  {
+    "poi_id": 13748,
+    "title": "Boilingbroke Peniteniary ",
+    "description": "Prison ",
+    "x": 1701.99,
+    "y": 2608.74
+  },
+  {
+    "poi_id": 12744,
+    "title": "Discount Store",
+    "description": "",
+    "x": 1231.66,
+    "y": 2752.24
+  },
+  {
+    "poi_id": 12784,
+    "title": "Convenience Store",
+    "description": "",
+    "x": 1182.76,
+    "y": 2726.09
+  },
+  {
+    "poi_id": 12725,
+    "title": "Darts",
+    "description": "",
+    "x": 1992.48,
+    "y": 3070.18
+  },
+  {
+    "poi_id": 12704,
+    "title": "Eco Friendly",
+    "description": "**Offroad Race**",
+    "x": 1998.17,
+    "y": 2099.6
+  },
+  {
+    "poi_id": 13987,
+    "title": "Crystal Maze",
+    "description": "**Gold Medal Requirements:**\n- Headshots - Kill 10 enemies with a headshot\n- Unmarked - Complete with minimal damage to health and armor\n- 2 Birds 1 Stone - Kill 2 enemies with one shot\n- Accuracy - Finish with a shooting accuracy of at least 80%\n\n**Next Mission:** [Friends Reunited](https://gta-5-map.com?locationIds=13985)",
+    "x": 1996.47,
+    "y": 3054.12
+  },
+  {
+    "poi_id": 13614,
+    "title": "Abandoned Vehicle 1",
+    "description": "**Available to all characters.**\n\nApproach the vehicle and you'll be shot in the face with a stun gun, waking up in front of a train soon after. Kill your attacker to complete the event.\n\n_Note: Your car will be exactly where you left it before being kidnapped._",
+    "x": 1418.29,
+    "y": 2990.69
+  },
+  {
+    "poi_id": 13622,
+    "title": "Prisoner Lift 1",
+    "description": "**Available to Franklin and Michael exclusively.**\n\nAn escaped prisoner will ask for a lift. Be ready to avoid some cops during the journey.",
+    "x": 1612.64,
+    "y": 2222.96
+  },
+  {
+    "poi_id": 13623,
+    "title": "Prisoner Lift 2",
+    "description": "**Available to all characters.**\n\nAn escaped prisoner will ask for help, then try to steal your car.",
+    "x": 1510.29,
+    "y": 2534.51
+  },
+  {
+    "poi_id": 309687,
+    "title": "Chase Thieves Country 2",
+    "description": "**Available to all characters.**\n\nKill the bikers and return the stolen money or keep it for yourself.",
+    "x": 1267.2,
+    "y": 2759.35
+  },
+  {
+    "poi_id": 471053,
+    "title": "Duel",
+    "description": "**Available to all characters - but only in next-gen versions of the game.**\n\nHere, you'll find a unique armored muscle car - the Duke o' Death. Attempting to steal it triggers an ambush; two large trucks block the road, and as you drive away, you'll be chased by numerous enemies.",
+    "x": 1062.78,
+    "y": 2693.97
+  },
+  {
+    "poi_id": 13062,
+    "title": "Letter Scrap",
+    "description": "On top of the big rock.",
+    "x": 1307.86,
+    "y": 3027.4
+  },
+  {
+    "poi_id": 14283,
+    "title": "Peyote",
+    "description": "",
+    "x": 1306.72,
+    "y": 2130.86
+  },
+  {
+    "poi_id": 12746,
+    "title": "Property: Los Santos Customs",
+    "description": "- Cost: $349,000\n- Characters: Franklin\n- Income: $1,600 / week\n\nThis garage does not provide a spectacular weekly income, but it has something more rewarding than that. All car upgrades at this garage are free for Franklin after purchase.",
+    "x": 1191.86,
+    "y": 2659.01
+  },
+  {
+    "poi_id": 12892,
+    "title": "Spaceship Part",
+    "description": "Spaceship part on the western most dish, climb up and it's on the rampart.",
+    "x": 1992.48,
+    "y": 2956.9
+  },
+  {
+    "poi_id": 12951,
+    "title": "Spaceship Part",
+    "description": "Spaceship part located in the back garden of the house.",
+    "x": 1382.92,
+    "y": 2192.83
+  },
+  {
+    "poi_id": 13025,
+    "title": "Stunt Jump #13",
+    "description": "Start the jump off the Senora Freeway and land and over the prison fences - gather lots of speed.\n\n**Preferred Vehicle:** Bike\n\nNote: You will get a 3-star wanted rating.",
+    "x": 1692.82,
+    "y": 2362.82
+  },
+  {
+    "poi_id": 13181,
+    "title": "Stunt Jump #20",
+    "description": "Jump from the ramp onto the dirt or Freeway below the overpass.\r\n\r\n- **Preferred Vehicle:** Bike",
+    "x": 1838.39,
+    "y": 2108.69
+  },
+  {
+    "poi_id": 13101,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 1839.45,
+    "y": 2066.62
+  },
+  {
+    "poi_id": 928719,
+    "title": "Griff",
+    "description": "",
+    "x": 1242.84,
+    "y": 2717.0
+  },
+  {
+    "poi_id": 13218,
+    "title": "Muscle: Rat-Loader",
+    "description": "In front of the house, by the stairs.",
+    "x": 1545.54,
+    "y": 2263.9
+  },
+  {
+    "poi_id": 13251,
+    "title": "Prison Bus",
+    "description": "Prison bus spawns here.",
+    "x": 1717.27,
+    "y": 2612.39
+  },
+  {
+    "poi_id": 13292,
+    "title": "Larry's RV Sales",
+    "description": "Larry's RV Sales is inaccessible.\r\nThe Brute Camper can spawn out front in the parking lot. The number of Campers is random. There is also a random SUV spawn towards the front of the building.",
+    "x": 1243.63,
+    "y": 2726.7
+  },
+  {
+    "poi_id": 13671,
+    "title": "FIB Car & Jeep",
+    "description": "10am-11am Daily an FIB Car & Jeep spawns. There are some agents and scientists there. They don't always open fire.",
+    "x": 2015.87,
+    "y": 2942.31
+  },
+  {
+    "poi_id": 13747,
+    "title": "FIB Bravado Buffalo spawn ",
+    "description": "",
+    "x": 2013.6,
+    "y": 2948.71
+  },
+  {
+    "poi_id": 13765,
+    "title": "FIB Bravado Buffalo",
+    "description": "",
+    "x": 2010.18,
+    "y": 2961.81
+  },
+  {
+    "poi_id": 13002,
+    "title": "Jerry Can",
+    "description": "Between pumps at the gas station.\n\nCan of gasoline that can be used to leave a flammable trail. \n\n- Ignited by gunshot or Molotov Cocktail.\n- Will ignite other objects in its path.",
+    "x": 1054.82,
+    "y": 2700.51
+  },
+  {
+    "poi_id": 13005,
+    "title": "Machine Gun 2",
+    "description": "Large weapon with high clip capacity.\r\n\r\n**Features:** \r\n\r\n\r\n\r\n- Clip (54 rounds)\r\n- High rate of fire\r\n- Good range\r\n- Armor penetration\r\n\r\n**Upgrades:**\r\n\r\n- Clip (100 rounds)\r\n- Scope\r\n\r\n**Customization:** \r\n\r\n- Tinted (black)\r\n- Army\r\n- LSPD ",
+    "x": 1652.99,
+    "y": 2699.08
+  },
+  {
+    "poi_id": 13656,
+    "title": "Redwood Lights Track",
+    "description": "The Redwood Lights Track is a dirt track for motocross & rallycross. located north of Los Santos in Los Santos County. The site can be reached via the Senora Road and is just south of Harmony and the Blaine County line.",
+    "x": 1139.54,
+    "y": 2355.99
+  }
+]

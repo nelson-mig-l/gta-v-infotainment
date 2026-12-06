@@ -1,0 +1,58 @@
+[
+  {
+    "poi_id": 12717,
+    "title": "Discount Store",
+    "description": "",
+    "x": 4.56,
+    "y": 6552.03
+  },
+  {
+    "poi_id": 13539,
+    "title": "Spaceship Part",
+    "description": "This Spaceship Part can be found in **Paleto Bay** at the **Donkey Punch farm**. The part is hidden at the back of a large dilapidated barn.",
+    "x": 443.54,
+    "y": 6508.26
+  },
+  {
+    "poi_id": 13018,
+    "title": "Stunt Jump #19",
+    "description": "Jump from the sand dune in the construction site to the alley.\r\n\r\n- **Preferred Vehicle:** Bike",
+    "x": 47.78,
+    "y": 6563.4
+  },
+  {
+    "poi_id": 13972,
+    "title": "Utility: Vapid Sadler",
+    "description": "",
+    "x": 11.1,
+    "y": 6614.75
+  },
+  {
+    "poi_id": 14071,
+    "title": "Commercial: JoBuilt Phantom",
+    "description": "",
+    "x": 150.13,
+    "y": 6603.19
+  },
+  {
+    "poi_id": 14266,
+    "title": "Commercial: MTL Packer",
+    "description": "",
+    "x": 133.64,
+    "y": 6633.04
+  },
+  {
+    "poi_id": 12923,
+    "title": "Crowbar",
+    "description": "In front of a garage door.",
+    "x": 101.23,
+    "y": 6417.87
+  },
+  {
+    "poi_id": 12993,
+    "title": "Jerry Can",
+    "description": "Between pumps at the gas station.\r\n\r\nCan of gasoline that can be used to leave a flammable trail. \r\n\r\n- Ignited by gunshot or Molotov Cocktail.\r\n- Will ignite other objects in its path.",
+    "x": 167.21,
+    "y": 6651.53
+  }
+]

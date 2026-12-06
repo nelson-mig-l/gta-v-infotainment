@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 13621,
+    "title": "Countryside Robbery",
+    "description": "**Available to all characters.**\n\nDrive up to the motel where you see cops trying to stop a group of thieves. After the first robber gets shot, pick up the money he drops. Then shoot the second one and get the briefcase before trying to escape the police.",
+    "x": 427.62,
+    "y": 2707.33
+  },
+  {
+    "poi_id": 469561,
+    "title": "Health Pack",
+    "description": "In front of the short buildings.",
+    "x": 346.46,
+    "y": 2648.76
+  },
+  {
+    "poi_id": 12997,
+    "title": "Jerry Can",
+    "description": "Near the gas pumps.",
+    "x": 268.97,
+    "y": 2628.31
+  }
+]

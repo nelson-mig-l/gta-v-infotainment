@@ -1,0 +1,51 @@
+[
+  {
+    "poi_id": 13626,
+    "title": "Rogue Altruists",
+    "description": "**Available to Franklin and Michael exclusively.**\n\nKill the Altruists, rescue the woman and take her home for $80.",
+    "x": -154.66,
+    "y": 1914.83
+  },
+  {
+    "poi_id": 13053,
+    "title": "Letter Scrap",
+    "description": "At the picnic area vista, next to one of the picnic tables in front of the Juice Stand.",
+    "x": -423.05,
+    "y": 1603.85
+  },
+  {
+    "poi_id": 12802,
+    "title": "Body Armor",
+    "description": "On top of the water tank. Use the yellow ladder to reach it.",
+    "x": -139.87,
+    "y": 1540.18
+  },
+  {
+    "poi_id": 13843,
+    "title": "Body Armor",
+    "description": "In the middle of the top of the water tank, behind the valve.",
+    "x": -187.73,
+    "y": 1570.75
+  },
+  {
+    "poi_id": 13874,
+    "title": "Body Armor",
+    "description": "On top of a storage tank.",
+    "x": -244.5,
+    "y": 1577.42
+  },
+  {
+    "poi_id": 13878,
+    "title": "Health Pack",
+    "description": "Outside a house, near the lawn chairs.",
+    "x": -26.71,
+    "y": 1973.39
+  },
+  {
+    "poi_id": 13011,
+    "title": "Grenades 1",
+    "description": "Highly explosive devices found behind the juice stand.\r\n\r\n- High cluster damage\r\n- Can trigger chain explosions\r\n- Can kill in one hit",
+    "x": -462.28,
+    "y": 1610.11
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "poi_id": 12864,
+    "title": "Burger Shot",
+    "description": "",
+    "x": -1178.76,
+    "y": -878.89
+  },
+  {
+    "poi_id": 12624,
+    "title": "Vespucci Police Department",
+    "description": "",
+    "x": -1081.52,
+    "y": -813.51
+  },
+  {
+    "poi_id": 12796,
+    "title": "Rob's Liquor",
+    "description": "- Average Take: $725\r\n- Cash Registers: 1\r\n\r\nAlley system is useful for hiding out when the police arrive. Otherwise, an escape vehicle is necessary.\r\n\r\n**Note:** Cashier is usually armed",
+    "x": -1198.66,
+    "y": -902.2
+  },
+  {
+    "poi_id": 471168,
+    "title": "Shop Robbery 2",
+    "description": "**Available to all characters.**\n\nKill the thieves and return their ill gotten gains or keep them for yourself.",
+    "x": -1204.63,
+    "y": -773.42
+  },
+  {
+    "poi_id": 14103,
+    "title": "Body Armor",
+    "description": "Outside the police station, next to a metal statue.",
+    "x": -1120.09,
+    "y": -858.35
+  },
+  {
+    "poi_id": 12928,
+    "title": "Helicopter: Police Maverick",
+    "description": "",
+    "x": -1098.58,
+    "y": -832.27
+  },
+  {
+    "poi_id": 13417,
+    "title": "Pegassi Bati 801",
+    "description": "",
+    "x": -1117.06,
+    "y": -913.13
+  },
+  {
+    "poi_id": 13869,
+    "title": "Police Riot",
+    "description": "",
+    "x": -1031.48,
+    "y": -870.36
+  },
+  {
+    "poi_id": 13905,
+    "title": "Police/Ambulance/Buzzard Helicopter",
+    "description": "**Occasionally, three types of helicopters (The Police Maverick, The Ambulance Maverick, and The Buzzard) Will spawn here. Note: Sometimes none of them will appear at all but if you leave the area and come back they will eventually appear.**",
+    "x": -1090.05,
+    "y": -841.36
+  },
+  {
+    "poi_id": 12976,
+    "title": "Sawed-Off Shotgun",
+    "description": "On a covered walkway inside the building, up the stairs.\n\nVery powerful Shotgun variant with low range, fire-rate and accuracy.\n\n**Features:**\n\n- Can be used in vehicle combat\n\n**Upgrades:**\n\n- None.\n\n**Customization:** \n\n- Tinted (black)\n- Army\n- LSPD",
+    "x": -1040.01,
+    "y": -827.15
+  },
+  {
+    "poi_id": 13078,
+    "title": "Sticky Bomb",
+    "description": "On second floor of the unfinished building. Up the stairs, near a table with a bluebrint and some tools.",
+    "x": -1130.71,
+    "y": -935.87
+  }
+]

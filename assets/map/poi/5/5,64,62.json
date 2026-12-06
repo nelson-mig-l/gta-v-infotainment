@@ -1,0 +1,37 @@
+[
+  {
+    "poi_id": 12638,
+    "title": "Los Santos Customs",
+    "description": "",
+    "x": -344.58,
+    "y": -142.64
+  },
+  {
+    "poi_id": 471174,
+    "title": "Monkey Mosaic",
+    "description": "**Available to all characters, but only in next-gen versions of the game.**\n\nAfter taking pictures of all 50 Monkey Mosaics and purchasing at least two garages, a man will appear here, painting on the wall. Take a picture of the graffiti artist to complete the event.\n\nA Go-Go Monkey Blista vehicle will then appear in your garage!",
+    "x": -312.17,
+    "y": -42.58
+  },
+  {
+    "poi_id": 14343,
+    "title": "Mosaic",
+    "description": "Go around the back of Del Perro (DP), the red brick building. There is a ladder in the far corner. Ascend and then move to the front left of the roof where you can drop down a little.",
+    "x": -459.44,
+    "y": -12.45
+  },
+  {
+    "poi_id": 12850,
+    "title": "Spaceship Part",
+    "description": "In the drained pool on top of the hotel roof, next door to LS Customs.\n\n**Recommended Vehicle:** Helicopter",
+    "x": -410.36,
+    "y": -141.5
+  },
+  {
+    "poi_id": 13700,
+    "title": "Rockford Plaza Mall",
+    "description": "",
+    "x": -266.11,
+    "y": -231.5
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "poi_id": 13633,
+    "title": "Ron Alternates Wind Farm",
+    "description": "",
+    "x": 2249.79,
+    "y": 2220.69
+  },
+  {
+    "poi_id": 12703,
+    "title": "Mineward Spiral",
+    "description": "**Offroad Race**\n\n_Note: Only available between 20:00 and 03:00_",
+    "x": 3003.51,
+    "y": 2785.22
+  },
+  {
+    "poi_id": 471612,
+    "title": "Sidetracked",
+    "description": "**Prerequisite:** Choose the Obvious Approach to The Big Score.\n\n**Gold Medal Requirements:**\n- Time - Complete within 4:30\r\n- Undetected - Steal the train without being detected\n\n**Next Mission:** [The Big Score](https://gta-5-map.com?locationIds=471611)",
+    "x": 2685.71,
+    "y": 3026.97
+  },
+  {
+    "poi_id": 13479,
+    "title": "Abandoned Vehicle 2",
+    "description": "**Available to all characters.**\n\nGo to the wind farm and look for a shaking RV. You'll be attacked as you get close, so have a gun ready to put them down and complete the event.",
+    "x": 2188.9,
+    "y": 2145.32
+  },
+  {
+    "poi_id": 13624,
+    "title": "Arrests 2",
+    "description": "**Available to all characters.**\n\nA police officer is chasing a criminal. \n\n- Help the criminal by killing the police officer for a $250 reward and a 3 star wanted level.\n\n**OR**\n\n- Help the police officer by using a stun gun on the criminal.",
+    "x": 2583.86,
+    "y": 2561.23
+  },
+  {
+    "poi_id": 14282,
+    "title": "Peyote",
+    "description": "Next to trailer with red bottom, yellow top and flowers & hearts pattern",
+    "x": 2366.64,
+    "y": 2569.75
+  },
+  {
+    "poi_id": 13095,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 2430.33,
+    "y": 2926.21
+  },
+  {
+    "poi_id": 13102,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 2576.39,
+    "y": 2214.44
+  },
+  {
+    "poi_id": 13234,
+    "title": "Body Armor",
+    "description": "",
+    "x": 2357.54,
+    "y": 2601.02
+  },
+  {
+    "poi_id": 12942,
+    "title": "Motorcycle: Maibatsu Sanchez",
+    "description": "",
+    "x": 2701.0,
+    "y": 2880.44
+  },
+  {
+    "poi_id": 12971,
+    "title": "Emergency: FIB",
+    "description": "At some point, there may be FIB agents here inspecting the radar installation. Along with several agents, there will be two FIB vehicles: FIB Buffalo & FIB Granger.\r\n\r\nNote: There is not always an FIB Buffalo and FIB Granger; occasionally two of one vehicle may spawn instead. Ironically, these vehicles may be stolen with minimal police intervention.",
+    "x": 2095.07,
+    "y": 2944.8
+  },
+  {
+    "poi_id": 13225,
+    "title": "Industrial: Dump",
+    "description": "The Dump, a rather large dump truck, can be found at the Davis Quartz quarry.\r\n\r\nThey may spawn at several different locations within the quarry, and they may be seen being driven by workers.",
+    "x": 2739.09,
+    "y": 2957.47
+  },
+  {
+    "poi_id": 13916,
+    "title": "Dump Truck",
+    "description": "",
+    "x": 2917.07,
+    "y": 2836.38
+  },
+  {
+    "poi_id": 14072,
+    "title": "Tonka Trucks",
+    "description": "",
+    "x": 2591.82,
+    "y": 2740.87
+  },
+  {
+    "poi_id": 14077,
+    "title": "Unmarked 5-0",
+    "description": "10AM-1PM",
+    "x": 2078.92,
+    "y": 2964.86
+  },
+  {
+    "poi_id": 12916,
+    "title": "Crowbar",
+    "description": "Outside the toilets.",
+    "x": 2855.09,
+    "y": 2811.94
+  },
+  {
+    "poi_id": 13006,
+    "title": "SMG",
+    "description": "On a walkway outside of a small room. Fast-firing Submachine Gun.\n\n**Features:**\n\n- Longer range and better accuracy than the Micro-SMG.\n- Clip (16 rounds).\n\n**Upgrades:**\n\n- Clip (30 rounds)\n- Flashlight\n- Scope\n- Suppressor\n\n**Customization:**\n\n- Tinted (black)\n- Army\n- LSPD",
+    "x": 2702.7,
+    "y": 2830.7
+  },
+  {
+    "poi_id": 13690,
+    "title": "Sniper Rifle",
+    "description": "",
+    "x": 2113.03,
+    "y": 2519.72
+  },
+  {
+    "poi_id": 14029,
+    "title": "FIB Scientists & Vehicles",
+    "description": "In the PS3 & Xbox 360 versions of the game, a pair of scientists and FIB agents can be found here at around 10:00 AM in both story mode and online. Two FIB vehicles spawn next to them, either the FIB Buffalo or the FIB SUV.\n\nModern versions of the game have removed the agents entirely and replaced the FIB vehicles with generic counterparts - but the scientists remain, standing by a satellite roughly pointed in the direction of the spaceship above Fort Zancudo.",
+    "x": 2127.82,
+    "y": 2931.75
+  },
+  {
+    "poi_id": 471187,
+    "title": "Bail Bond Target #1",
+    "description": "Maude Bail Jumper target 1 \"Ralph Ostrowski\". \r\n\r\n- **Live Target:** $10,000\r\n- **Dead Target:** $5,000",
+    "x": 2980.55,
+    "y": 2851.38
+  }
+]

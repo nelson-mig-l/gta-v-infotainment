@@ -1,0 +1,16 @@
+[
+  {
+    "poi_id": 12947,
+    "title": "Letter Scrap",
+    "description": "On top of the highest part of the factory. Use the ladder or a helicopter.",
+    "x": 272.38,
+    "y": 2889.25
+  },
+  {
+    "poi_id": 13001,
+    "title": "Assault Rifle",
+    "description": "On the ground outside the industrial area. Reliable weapon with average range.\n\n**Features:**\n\n- Clip (30 rounds)\n\n**Upgrades:** \n\n- Clip (60 rounds).\n- Grip\n- Flashlight\n- Suppressor\n- Scope\n\n**Customization:** \n\n- Tinted (black)\n- Army\n- LSPD",
+    "x": 271.25,
+    "y": 2871.63
+  }
+]

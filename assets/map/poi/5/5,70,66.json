@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 13380,
+    "title": "Josh (3) - Surreal Estate",
+    "description": "**Character:** Trevor\n\n**Gold Medal Requirements:**\n- Out of the Frying Pan - Complete without alerting the cops\r\n- Pyromaniac - Pour the gasoline trail perfectly in one go",
+    "x": 596.79,
+    "y": -1769.57
+  },
+  {
+    "poi_id": 471184,
+    "title": "Josh (2) - Closing the Deal",
+    "description": "**Character:** Trevor\n\n**Gold Medal Requirements:**\n- Pulverized - Use a melee weapon to beat up Avery\r\n- Seized - Stop Avery's car within 40 seconds",
+    "x": 568.71,
+    "y": -1770.14
+  },
+  {
+    "poi_id": 13117,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 684.0,
+    "y": -1745.9
+  },
+  {
+    "poi_id": 13521,
+    "title": "Race Cars Spawn",
+    "description": "Just at Night",
+    "x": 697.72,
+    "y": -1543.57
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "poi_id": 12743,
+    "title": "Raton Canyon",
+    "description": "**Sea Race**",
+    "x": 213.82,
+    "y": 3644.79
+  },
+  {
+    "poi_id": 13811,
+    "title": "Body Armor",
+    "description": "On the porch of a trailer with a Carbine Rifle.",
+    "x": 48.34,
+    "y": 3807.38
+  },
+  {
+    "poi_id": 13247,
+    "title": "Motorcycle: LCC Hexer ",
+    "description": "",
+    "x": 53.22,
+    "y": 3701.9
+  },
+  {
+    "poi_id": 13484,
+    "title": "Lost Van",
+    "description": "",
+    "x": 119.42,
+    "y": 3673.22
+  },
+  {
+    "poi_id": 13810,
+    "title": "Carbine Rifle",
+    "description": "On the porch of the pale green & white horizontally striped trailer (with Body Armor).\n\n**Features:** \r\n\r\n- 30 Rounds\r\n- More accurate than Assault Rifle\r\n\r\n**Upgrades:** \r\n\r\n- 60 Rounds\r\n- Flashlight\r\n- Scope\r\n- Suppressor\r\n\r\n**Customization:** \r\n\r\n- Tinted (black)\r\n- Army\r\n- LSPD",
+    "x": 65.4,
+    "y": 3785.78
+  },
+  {
+    "poi_id": 469926,
+    "title": "Sawed-Off Shotgun",
+    "description": "Inside a small room in the trailer park.",
+    "x": 81.8,
+    "y": 3701.24
+  },
+  {
+    "poi_id": 13620,
+    "title": "Stab City",
+    "description": "",
+    "x": 71.09,
+    "y": 3753.87
+  }
+]

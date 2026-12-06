@@ -1,0 +1,51 @@
+[
+  {
+    "poi_id": 12752,
+    "title": "Nuclear Waste",
+    "description": "On a cliff ledge at a depth of 440ft",
+    "x": 2529.27,
+    "y": 7023.86
+  },
+  {
+    "poi_id": 12753,
+    "title": "Nuclear Waste",
+    "description": "On a cliff ledge at a depth of 500ft.  \n**Note:** Do not exceed 550ft or you will be crushed",
+    "x": 2776.05,
+    "y": 6957.92
+  },
+  {
+    "poi_id": 12754,
+    "title": "Nuclear Waste",
+    "description": "Beside a small rock at a depth of 75ft",
+    "x": 2937.54,
+    "y": 6635.03
+  },
+  {
+    "poi_id": 14271,
+    "title": "Peyote",
+    "description": "Near the tree that is closest to the lake",
+    "x": 2619.11,
+    "y": 6206.97
+  },
+  {
+    "poi_id": 13258,
+    "title": "Yacht",
+    "description": "",
+    "x": 2524.72,
+    "y": 6683.92
+  },
+  {
+    "poi_id": 13468,
+    "title": "Wrecked Military Submarine",
+    "description": "",
+    "x": 2667.45,
+    "y": 6683.35
+  },
+  {
+    "poi_id": 13503,
+    "title": "Heart Attacks Beach",
+    "description": "",
+    "x": 2879.54,
+    "y": 6358.18
+  }
+]

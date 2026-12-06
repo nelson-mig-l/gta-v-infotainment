@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 13953,
+    "title": "Rehab",
+    "description": "",
+    "x": -1497.06,
+    "y": 838.6
+  },
+  {
+    "poi_id": 12855,
+    "title": "Spaceship Part",
+    "description": "Located next to a tree in front of the main house of the drug recovery facility.",
+    "x": -1503.37,
+    "y": 877.29
+  },
+  {
+    "poi_id": 13575,
+    "title": "Health Pack",
+    "description": "Located next door to Professor W. BURTON's main drug recovery center home.",
+    "x": -1484.03,
+    "y": 876.34
+  }
+]

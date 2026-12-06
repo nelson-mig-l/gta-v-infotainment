@@ -1,0 +1,51 @@
+[
+  {
+    "poi_id": 12910,
+    "title": "Hidden Package #2",
+    "description": "Hidden Package Briefcase- $8000 under crop duster Bi-Plane *Very Dangerous*\nsharks ALWAYS appear. Kill any shark before diving. Get in and get out!\n\n\n**Bug:** Recently, hidden packages haven't been appearing properly. If you don't see it, quick save and re-load the game and it will be there.\n\n**Tip**: Best way to collect packages is with the Nagasaki Dinghy, which has scuba equipment. Search for \"Dinghy\" using the search feature.",
+    "x": 3265.64,
+    "y": 6436.63
+  },
+  {
+    "poi_id": 12755,
+    "title": "Nuclear Waste",
+    "description": "Inside a stone archway at a depth of 100ft",
+    "x": 3092.21,
+    "y": 6604.33
+  },
+  {
+    "poi_id": 13605,
+    "title": "Submarine Part #1",
+    "description": "",
+    "x": 3291.23,
+    "y": 6388.88
+  },
+  {
+    "poi_id": 13606,
+    "title": "Submarine Part #2",
+    "description": "",
+    "x": 3226.41,
+    "y": 6435.49
+  },
+  {
+    "poi_id": 13653,
+    "title": "Body Armor",
+    "description": "Underwater, a little north of crashed crop duster and weapons.",
+    "x": 3229.6,
+    "y": 6435.78
+  },
+  {
+    "poi_id": 13654,
+    "title": "Body Armor",
+    "description": "Underwater.",
+    "x": 3311.48,
+    "y": 6467.61
+  },
+  {
+    "poi_id": 13233,
+    "title": "1x Shotgun + 2x Handgun + x2 Sticky Bombs",
+    "description": "Around the crashed airplane",
+    "x": 3247.24,
+    "y": 6444.02
+  }
+]

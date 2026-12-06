@@ -1,0 +1,37 @@
+[
+  {
+    "poi_id": 14348,
+    "title": "Drunk Driver 1",
+    "description": "**Available to all characters.**\n\nIf you're playing as Trevor, you can deliver them to the Altruist Camp for a cash reward.",
+    "x": -933.68,
+    "y": -1289.37
+  },
+  {
+    "poi_id": 12620,
+    "title": "Property: Puerto del Sol Marina Slip",
+    "description": "- Cost: $75,000\r\n- Characters: Franklin, Michael, Trevor\r\n- Income: N/A\r\n\r\nThis property offers each character a single marina slip to park any purchased or stolen vessels.\r\n\r\nNote: The marina slip functions like hangars or helipads, allowing each character to stow multiple vessels. When standing near the slip, press RIGHT on the D-pad to select which vessel to use.",
+    "x": -830.19,
+    "y": -1341.11
+  },
+  {
+    "poi_id": 13977,
+    "title": "Health Pack",
+    "description": "On a tiled walkway, near some railings.",
+    "x": -785.26,
+    "y": -1342.81
+  },
+  {
+    "poi_id": 13418,
+    "title": "Dinka Marquis",
+    "description": "",
+    "x": -862.24,
+    "y": -1486.22
+  },
+  {
+    "poi_id": 14167,
+    "title": "Boat trailer",
+    "description": "Towable trailer spawns here",
+    "x": -772.23,
+    "y": -1502.65
+  }
+]

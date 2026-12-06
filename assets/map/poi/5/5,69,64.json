@@ -1,0 +1,107 @@
+[
+  {
+    "poi_id": 14185,
+    "title": "Trevor's Office",
+    "description": "Trevor takes over the Vanilla Unicorn after [Hang Ten](https://gta-5-map.com?locationIds=471592).",
+    "x": 106.98,
+    "y": -1299.03
+  },
+  {
+    "poi_id": 12729,
+    "title": "Car Wash",
+    "description": "",
+    "x": 25.03,
+    "y": -1393.41
+  },
+  {
+    "poi_id": 12669,
+    "title": "Discount Store",
+    "description": "",
+    "x": 98.95,
+    "y": -1411.6
+  },
+  {
+    "poi_id": 14059,
+    "title": "Lucky Plucker",
+    "description": "",
+    "x": 170.03,
+    "y": -1428.66
+  },
+  {
+    "poi_id": 14061,
+    "title": "Ring of Fire Chilli House",
+    "description": "",
+    "x": 144.16,
+    "y": -1441.24
+  },
+  {
+    "poi_id": 12794,
+    "title": "24/7 Supermarket",
+    "description": "- **Average Take:** $400\n- **Cash Registers:** 2\n\nLow payout but easy getaway.",
+    "x": 40.95,
+    "y": -1345.65
+  },
+  {
+    "poi_id": 14018,
+    "title": "Vanilla Unicorn Strip Club",
+    "description": "In GTA Online, the strip club is locked until level 6.",
+    "x": 109.76,
+    "y": -1311.54
+  },
+  {
+    "poi_id": 13981,
+    "title": "The Long Stretch",
+    "description": "**Gold Medal Requirements:**\n- Accuracy - Finish with a shooting accuracy of at least 60%\n- Headshots - Kill 10 enemies with a headshot\n- Unmarked - Complete with minimal damage to health and armor\n- Time - Complete within 10:30\n\n**Next Mission:** [Casing the Jewel Store](https://gta-5-map.com?locationIds=13966)",
+    "x": 76.78,
+    "y": -1451.97
+  },
+  {
+    "poi_id": 13999,
+    "title": "Fresh Meat",
+    "description": "**Gold Medal Requirements:**\n- Switch Limiter - Don't switch more than 3 times\n- Accuracy - Finish with a shooting accuracy of at least 70%\n- Headshots - Kill 10 enemies with a headshot\n- Swift Rescue - Rescue Michael within 3:30\n- Sense of Direction - Don't use a map waypoint\n\n**Next Mission:** [Cleaning out the Bureau](https://gta-5-map.com?locationIds=471605)\n\n_Tip: You'll find Michael in a [Slaughterhouse](https://gta-5-map.com?locationIds=471604) in the south-eastern corner of the city._",
+    "x": 78.27,
+    "y": -1486.65
+  },
+  {
+    "poi_id": 14145,
+    "title": "Hood Safari",
+    "description": "**Gold Medal Requirements:**\n- Time - Complete within 7:00\n- Accuracy - Finish with a shooting accuracy of at least 70%\n- Headshots - Kill 12 enemies with a headshot\n\n**Next Mission:** [The Hotel Assassination](https://gta-5-map.com?locationIds=469957)",
+    "x": 41.52,
+    "y": -1485.51
+  },
+  {
+    "poi_id": 84695,
+    "title": "Chop",
+    "description": "**Gold Medal Requirements:**\n- Not a Scratch - Complete with minimal damage to Lamar's van\n- Homedog - Enter Chop's perspective for 10 seconds\n- Advanced Reflexes - Use Franklin's special ability for 7 seconds\n\n**Next Mission:** [Marriage Counseling](https://gta-5-map.com?locationIds=13962)",
+    "x": 40.95,
+    "y": -1450.19
+  },
+  {
+    "poi_id": 471598,
+    "title": "Surveying the Score",
+    "description": "**Gold Medal Requirements:**\n- Perfect Distance - Follow the vans without being warned on distance\n- Cavity Search - Find the construction hole within 20 seconds\n- Under the Bridge - Fly under the bridge whilst following the security vans\n- Tunnel Flight - Fly through the tunnel whilst following the security vans\n- Time - Complete within 11:00\n\n**Next Mission:** [Bury the Hatchet](https://gta-5-map.com?locationIds=471602)",
+    "x": 146.72,
+    "y": -1303.01
+  },
+  {
+    "poi_id": 471611,
+    "title": "The Big Score",
+    "description": "**Gold Medal Requirements:** (Subtle Approach)\n- Headshots - Kill 20 enemies with a headshot\n- Signal Man - Perform less than 10 traffic light changes\n- Accuracy - Finish with a shooting accuracy of at least 60%\n\n**Gold Medal Requirements:** (Obvious Approach)\n- Headshots - Kill 20 enemies with a headshot\n- Time - Complete within 16:00\n- Cha-Ching - Drop the gold onto the train within 30 seconds\n- Accuracy - Finish with a shooting accuracy of at least 60%\n\n**Next Mission:**\n- [Something Sensible](https://gta-5-map.com?locationIds=471613) (Option A)\n- [The Time's Come](https://gta-5-map.com?locationIds=471614) (Option B)\n- [The Third Way](https://gta-5-map.com?locationIds=471615) (Option C)",
+    "x": 182.68,
+    "y": -1300.74
+  },
+  {
+    "poi_id": 471181,
+    "title": "Tonya (5) - Pulling One Last Favor",
+    "description": "**Character:** Franklin\n\nCall Tonya after [Still Pulling Favors](https://gta-5-map.com?locationIds=471180) to begin her final mission.\n\n**Gold Medal Requirements:**\n- Mission Time - Complete within 5:00\n- Unhook Bonus - Keep the vehicle hooked until delivery",
+    "x": 7.97,
+    "y": -1518.7
+  },
+  {
+    "poi_id": 13241,
+    "title": "Patrick \"Packie\" McReary",
+    "description": "To unlock Packie McReary to add to your crew for heists, complete the [Getaway Driver](https://gta-5-map.com?locationIds=309676) event. You will need a vehicle that is able to accommodate all 3 people, plus yourself.",
+    "x": 200.17,
+    "y": -1517.35
+  }
+]

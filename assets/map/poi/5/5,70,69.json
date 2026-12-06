@@ -1,0 +1,37 @@
+[
+  {
+    "poi_id": 13244,
+    "title": "Lester's House",
+    "description": "Covered in WARNING and BEWARE signs",
+    "x": 1297.11,
+    "y": -1725.05
+  },
+  {
+    "poi_id": 12733,
+    "title": "Los Santos Tattoos: Tattoo Parlor",
+    "description": "",
+    "x": 1346.52,
+    "y": -1653.8
+  },
+  {
+    "poi_id": 13984,
+    "title": "Friend Request",
+    "description": "**Gold Medal Requirements:**\n- Time - Complete within 08:30\n- Popups Clear - Clear all popups within 32 seconds\n\n**Next Mission:** [Daddy's Little Girl](https://gta-5-map.com?locationIds=13963)",
+    "x": 1301.6,
+    "y": -1732.26
+  },
+  {
+    "poi_id": 13685,
+    "title": "Gang Intimidation",
+    "description": "**Available to all characters.**\n\nHere you might find a women waving for help saying she was attacked - but it's a trap. She'll lure you around the corner and there will be 4 gang members waiting to mug you.",
+    "x": 1314.11,
+    "y": -1587.28
+  },
+  {
+    "poi_id": 13884,
+    "title": "Health Pack",
+    "description": "Near a concrete mixer in the construction site.",
+    "x": 1315.82,
+    "y": -1744.77
+  }
+]

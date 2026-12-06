@@ -1,0 +1,5 @@
+# Default POI categories selected on first launch.
+# One entry per line: a category id (e.g. 462) or a group name.
+# Group names: Locations, Activities, Missions, Collectibles, Items, Other
+# Lines starting with # are comments. An empty file means "all categories".
+Locations

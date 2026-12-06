@@ -1,0 +1,44 @@
+[
+  {
+    "poi_id": 14321,
+    "title": "Mosaic",
+    "description": "This mosaic is located on a wall just under the eastbound freeway at Murrieta Heights. Take the road going down and look for a wall with 'lo45co' graffiti on it.",
+    "x": 1131.58,
+    "y": -1274.59
+  },
+  {
+    "poi_id": 12847,
+    "title": "Spaceship Part",
+    "description": "Located on the center divider of the river dam. Use the walkways and ladders to descend.",
+    "x": 1246.44,
+    "y": -1098.67
+  },
+  {
+    "poi_id": 13488,
+    "title": "Under The Bridge",
+    "description": "Under the exit, on-ramp and overpass.",
+    "x": 1268.55,
+    "y": -1166.0
+  },
+  {
+    "poi_id": 13438,
+    "title": "Commercial: Vapid Benson",
+    "description": "",
+    "x": 1275.93,
+    "y": -1225.89
+  },
+  {
+    "poi_id": 13439,
+    "title": "Sedan: Zirconium Stratum",
+    "description": "",
+    "x": 1028.01,
+    "y": -1228.16
+  },
+  {
+    "poi_id": 13770,
+    "title": "Benson",
+    "description": "",
+    "x": 1275.93,
+    "y": -1225.89
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "poi_id": 85172,
+    "title": "By the Book",
+    "description": "**Gold Medal Requirements:**\n- Don't Stop Me Now - Complete without Mr K's heart stopping\n- Electrocutioner - Electrocute Mr K\n- The Tooth Hurts - Pull out Mr K's tooth\n- Wrenched - Hit Mr K with the wrench\n- It's Legal! - Use waterboarding on Mr K\n\n**Next Mission:** [Scouting the Port](https://gta-5-map.com?locationIds=13988)",
+    "x": 134.78,
+    "y": -2197.32
+  },
+  {
+    "poi_id": 12905,
+    "title": "Hidden Package #7",
+    "description": "Hidden Package Briefcase $7500.\r\n\r\n\r\n**Bug:** Recently, hidden packages haven't been appearing properly. If you don't see it, quick save and re-load the game and it will be there.\r\n\r\n**Tip**: Best way to collect packages is with the Nagasaki Dinghy, which has scuba equipment. Simply search for \"Dinghy\" using the search feature.",
+    "x": 267.84,
+    "y": -2283.17
+  },
+  {
+    "poi_id": 12842,
+    "title": "Spaceship Part",
+    "description": "Located behind one of the sculptures, on the base. It will be on the right side when going through the entrance.\n\n**Recommended Vehicle:** Foot, Car",
+    "x": 378.72,
+    "y": -2116.54
+  },
+  {
+    "poi_id": 13183,
+    "title": "Stunt Jump #22",
+    "description": "Use a broken concrete ramp to jump over the outlet of the LS Storm Drain.",
+    "x": 96.11,
+    "y": -2190.17
+  },
+  {
+    "poi_id": 13206,
+    "title": "Stunt Jump #50",
+    "description": "Use dirt mound next to the Southern edge of Chum Street ramp and in front of some shipping containers to jump onto Chum Street water overpass.\n\n\n**Preferred Vehicle:** Any",
+    "x": 365.07,
+    "y": -2531.63
+  },
+  {
+    "poi_id": 13588,
+    "title": "Submarine Part #14",
+    "description": "Located under the dock, behind the yellow ladder.",
+    "x": 198.46,
+    "y": -2293.41
+  },
+  {
+    "poi_id": 13119,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 359.31,
+    "y": -2318.99
+  },
+  {
+    "poi_id": 13120,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 225.11,
+    "y": -2325.81
+  },
+  {
+    "poi_id": 13126,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 67.03,
+    "y": -2051.78
+  },
+  {
+    "poi_id": 13341,
+    "title": "Jerome",
+    "description": "",
+    "x": 457.83,
+    "y": -2066.2
+  },
+  {
+    "poi_id": 12894,
+    "title": "Body Armor",
+    "description": "In the water in the middle of the sunken barge.",
+    "x": 257.6,
+    "y": -2317.14
+  },
+  {
+    "poi_id": 13350,
+    "title": "Health Pack",
+    "description": "On the south side of the sunken barge under water, dive deep.",
+    "x": 249.64,
+    "y": -2303.07
+  },
+  {
+    "poi_id": 13434,
+    "title": "Industrial: JoBuilt Rubble",
+    "description": "",
+    "x": 410.18,
+    "y": -2499.95
+  },
+  {
+    "poi_id": 12895,
+    "title": "Sub-Machine Gun",
+    "description": "Sub-Machine Gun on the sunken barge.",
+    "x": 272.38,
+    "y": -2334.2
+  },
+  {
+    "poi_id": 12902,
+    "title": "Sticky Bombs",
+    "description": "5 sticky bombs in the water.\r\n\r\n- Attach to **buildings and vehicles**\r\n- Blow doors off **security vans**\r\n- Use them in a **Drive-By**",
+    "x": 241.68,
+    "y": -2295.13
+  },
+  {
+    "poi_id": 13290,
+    "title": "Crowbar",
+    "description": "Close to the hidden package.",
+    "x": 308.78,
+    "y": -2315.37
+  },
+  {
+    "poi_id": 14163,
+    "title": "Grenade",
+    "description": "2 pickups of 5 grenades just south of the sunken barge.",
+    "x": 307.64,
+    "y": -2284.03
+  },
+  {
+    "poi_id": 14164,
+    "title": "Shotgun",
+    "description": "Shotgun almost enclosed to north east of the sunken barge, ",
+    "x": 283.76,
+    "y": -2289.73
+  }
+]

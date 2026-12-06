@@ -1,0 +1,51 @@
+[
+  {
+    "poi_id": 13739,
+    "title": "Mors Mutual Insurance",
+    "description": "",
+    "x": -217.2,
+    "y": -1157.82
+  },
+  {
+    "poi_id": 13982,
+    "title": "Repossession",
+    "description": "**Gold Medal Requirements:**\n- Time - Complete within 06:30\n- Trail Blazer - Shoot the gasoline trail\n- Headshots - Kill 6 enemies with a headshot\n- Accuracy - Finish with a shooting accuracy of at least 70%\n\n**Next Mission:** [Complications](https://gta-5-map.com?locationIds=13983)",
+    "x": -35.81,
+    "y": -1095.5
+  },
+  {
+    "poi_id": 13983,
+    "title": "Complications",
+    "description": "**Gold Medal Requirements:** \n- Time - Complete within 05:00\n- Can't Touch This - Take no damage during the fight with Simeon\n- Dirt Nap - Knock out the gardener with a stealth attack\n\n**Next Mission:** [Father/Son](https://gta-5-map.com?locationIds=13961)",
+    "x": -23.3,
+    "y": -1111.42
+  },
+  {
+    "poi_id": 14350,
+    "title": "Simeon Yetarian",
+    "description": "**Available to Michael and Franklin exclusively.**\n\nCan only be triggered between [Friend Request](https://gta-5-map.com?locationIds=13984) & [The Jewel Store Job](https://gta-5-map.com?locationIds=13967) missions by entering the dealership.",
+    "x": -44.91,
+    "y": -1104.03
+  },
+  {
+    "poi_id": 13374,
+    "title": "Hao - Shift Work",
+    "description": "**Character:** Franklin\n\n**Gold Medal Requirements:**\n- Fastest Lap - Complete a lap within 01:20\n- Underdog - Finish the race within 02:50\n- Clean Race - Finish the race with less than 5 collisions\n\n_Completing this mission unlocks Street Races._",
+    "x": -76.47,
+    "y": -1269.9
+  },
+  {
+    "poi_id": 12728,
+    "title": "Property: Pillbox Hill Garage",
+    "description": "- Cost: $30,000\r\n- Characters: Trevor\r\n- Income: N/A\r\n\r\nThis garage allows for Trevor to store up to 4 cars.\r\n\r\nDrive up to the large door in the parking lot and press RIGHT on the D-pad to park your current vehicle inside. Alternatively, approach on foot and press RIGHT on the D-pad to enter on foot and select a vehicle.\r\n\r\nAdditionally, special vehicles, such as the Collector's Edition Hotknife and Carbon RS, and the Social Club Exclusive Elegy RH8, may be obtained by pressing RIGHT on the D-pad once inside.",
+    "x": -189.91,
+    "y": -1170.54
+  },
+  {
+    "poi_id": 13254,
+    "title": "Premium Deluxe Motorsport",
+    "description": "Premium Deluxe Motorsport is a vehicle dealership located in Los Santos, San Andreas. It is owned by Simeon Yetarian.\r\n\r\nThe garage mostly sells high-cost sports cars and tuned vehicles. Franklin and Lamar are the repo men that take high end vehicles. They got fired eventually, when Lamar steals a bike (Repossession) being repossessed, and when Michael orders Franklin is caught stealing Jimmy's Karin BeeJayXL, in the mission Complications. Premium Deluxe Motorsport is located just west (on the same block) as the Ammu-Nation with range in Pillbox Hill.",
+    "x": -33.88,
+    "y": -1099.36
+  }
+]

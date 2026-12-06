@@ -1,0 +1,44 @@
+[
+  {
+    "poi_id": 12663,
+    "title": "Los Santos Customs",
+    "description": "",
+    "x": 754.01,
+    "y": -1088.68
+  },
+  {
+    "poi_id": 13041,
+    "title": "Letter Scrap",
+    "description": "On the Southside balcony of the Vespucci Blvd. bridge, overlooking the LS River Canal, not too far from LS Customs.",
+    "x": 647.68,
+    "y": -1032.96
+  },
+  {
+    "poi_id": 13112,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 597.56,
+    "y": -1031.82
+  },
+  {
+    "poi_id": 13113,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 588.47,
+    "y": -1202.38
+  },
+  {
+    "poi_id": 14207,
+    "title": "Pistol",
+    "description": "Located on top of a tall cylindrical boiler under the freeway to the left of the LS River entrance.",
+    "x": 711.93,
+    "y": -1167.13
+  },
+  {
+    "poi_id": 13954,
+    "title": "Tunnel Entrance",
+    "description": "",
+    "x": 571.48,
+    "y": -1133.02
+  }
+]

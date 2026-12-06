@@ -1,0 +1,37 @@
+[
+  {
+    "poi_id": 13825,
+    "title": "Paleto Forest Motel",
+    "description": "",
+    "x": -670.83,
+    "y": 5826.94
+  },
+  {
+    "poi_id": 13365,
+    "title": "Cletus (2) - Fair Game",
+    "description": "**Character:** Trevor\n\n**Gold Medal Requirements:**\n- Downwind - Don't get detected by any elk\r\n- Heart Hunter - Kill 3 elk with a heart shot",
+    "x": -682.91,
+    "y": 5840.23
+  },
+  {
+    "poi_id": 12978,
+    "title": "Baseball Bat",
+    "description": "Behind the lodge.",
+    "x": -677.79,
+    "y": 5850.61
+  },
+  {
+    "poi_id": 13697,
+    "title": "Bayview Lodge ",
+    "description": "",
+    "x": -715.32,
+    "y": 5842.4
+  },
+  {
+    "poi_id": 14014,
+    "title": "Paleto Bay Helipad",
+    "description": "Spawns helicopters outside the Police Station.",
+    "x": -562.36,
+    "y": 6035.1
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 309688,
+    "title": "Border Patrol 3",
+    "description": "**Available to all characters.**\n\nThree men on dirt bikes may harass you on this road. Kill them to complete the random event.",
+    "x": -738.64,
+    "y": 4146.77
+  },
+  {
+    "poi_id": 14275,
+    "title": "Peyote",
+    "description": "On the right of the \"East Alamo View\" Observatory",
+    "x": -525.4,
+    "y": 4229.21
+  },
+  {
+    "poi_id": 13637,
+    "title": "Raton View",
+    "description": "",
+    "x": -671.25,
+    "y": 4211.01
+  }
+]

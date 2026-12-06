@@ -1,0 +1,37 @@
+[
+  {
+    "poi_id": 595908,
+    "title": "ATM",
+    "description": "",
+    "x": 1123.71,
+    "y": -765.86
+  },
+  {
+    "poi_id": 469546,
+    "title": "Beverly (5) - The Highness",
+    "description": "**Character:** Franklin\n\n**Gold Medal Requirements:**\n- Silent Snapper - Snap the princess without being detected\r\n- Royal Drag - Snap the princess buying the drugs",
+    "x": 1063.35,
+    "y": -522.42
+  },
+  {
+    "poi_id": 14337,
+    "title": "Mosaic",
+    "description": "Back of the restroom building",
+    "x": 1141.82,
+    "y": -646.93
+  },
+  {
+    "poi_id": 469569,
+    "title": "Health Pack",
+    "description": "On the ground in front of a sink.",
+    "x": 1149.51,
+    "y": -663.49
+  },
+  {
+    "poi_id": 13501,
+    "title": "Mirror Park",
+    "description": "",
+    "x": 1112.25,
+    "y": -640.1
+  }
+]

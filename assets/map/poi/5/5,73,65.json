@@ -1,0 +1,44 @@
+[
+  {
+    "poi_id": 13206,
+    "title": "Stunt Jump #50",
+    "description": "Use dirt mound next to the Southern edge of Chum Street ramp and in front of some shipping containers to jump onto Chum Street water overpass.\n\n\n**Preferred Vehicle:** Any",
+    "x": 365.07,
+    "y": -2531.63
+  },
+  {
+    "poi_id": 13119,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 359.31,
+    "y": -2318.99
+  },
+  {
+    "poi_id": 12894,
+    "title": "Body Armor",
+    "description": "In the water in the middle of the sunken barge.",
+    "x": 257.6,
+    "y": -2317.14
+  },
+  {
+    "poi_id": 13434,
+    "title": "Industrial: JoBuilt Rubble",
+    "description": "",
+    "x": 410.18,
+    "y": -2499.95
+  },
+  {
+    "poi_id": 12895,
+    "title": "Sub-Machine Gun",
+    "description": "Sub-Machine Gun on the sunken barge.",
+    "x": 272.38,
+    "y": -2334.2
+  },
+  {
+    "poi_id": 13290,
+    "title": "Crowbar",
+    "description": "Close to the hidden package.",
+    "x": 308.78,
+    "y": -2315.37
+  }
+]

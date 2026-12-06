@@ -1,0 +1,695 @@
+[
+  {
+    "poi_id": 12661,
+    "title": "Ammu-Nation",
+    "description": "**10% Discount:** Successfully complete all Bronze Gun Range Challenges.\r\n\r\n**15% Discount:** Successfully complete all Silver Gun Range Challenges.\r\n\r\n**25% Discount:** Successfully complete all Gold Gun Range Challenges.\r\n\r\n*Note:* Discounts attached to character.",
+    "x": 854.09,
+    "y": -1034.1
+  },
+  {
+    "poi_id": 12727,
+    "title": "Ammu-Nation",
+    "description": "**10% Discount:** Successfully complete all Bronze Gun Range Challenges.\r\n\r\n**15% Discount:** Successfully complete all Silver Gun Range Challenges.\r\n\r\n**25% Discount:** Successfully complete all Gold Gun Range Challenges.\r\n\r\n*Note:* Discounts attached to character.",
+    "x": 31.85,
+    "y": -1098.91
+  },
+  {
+    "poi_id": 12813,
+    "title": "ATM",
+    "description": "",
+    "x": 152.97,
+    "y": -1032.39
+  },
+  {
+    "poi_id": 571377,
+    "title": "ATM",
+    "description": "",
+    "x": 300.81,
+    "y": -1277.36
+  },
+  {
+    "poi_id": 12663,
+    "title": "Los Santos Customs",
+    "description": "",
+    "x": 754.01,
+    "y": -1088.68
+  },
+  {
+    "poi_id": 12667,
+    "title": "Barber",
+    "description": "",
+    "x": 146.72,
+    "y": -1723.16
+  },
+  {
+    "poi_id": 14019,
+    "title": "City Fibers Inc",
+    "description": "![enter image description here](http://i.imgur.com/tCpprEW.jpg \"enter image title here\")",
+    "x": 889.91,
+    "y": -1059.68
+  },
+  {
+    "poi_id": 14185,
+    "title": "Trevor's Office",
+    "description": "Trevor takes over the Vanilla Unicorn after [Hang Ten](https://gta-5-map.com?locationIds=471592).",
+    "x": 106.98,
+    "y": -1299.03
+  },
+  {
+    "poi_id": 12729,
+    "title": "Car Wash",
+    "description": "",
+    "x": 25.03,
+    "y": -1393.41
+  },
+  {
+    "poi_id": 12669,
+    "title": "Discount Store",
+    "description": "",
+    "x": 98.95,
+    "y": -1411.6
+  },
+  {
+    "poi_id": 13647,
+    "title": "Davis Fire Dept.",
+    "description": "",
+    "x": 217.8,
+    "y": -1649.25
+  },
+  {
+    "poi_id": 14053,
+    "title": "Bishop's Chicken",
+    "description": "",
+    "x": 184.25,
+    "y": -1623.1
+  },
+  {
+    "poi_id": 14059,
+    "title": "Lucky Plucker",
+    "description": "",
+    "x": 170.03,
+    "y": -1428.66
+  },
+  {
+    "poi_id": 14061,
+    "title": "Ring of Fire Chilli House",
+    "description": "",
+    "x": 144.16,
+    "y": -1441.24
+  },
+  {
+    "poi_id": 12710,
+    "title": "Central Los Santos Medical Center",
+    "description": "",
+    "x": 359.38,
+    "y": -1416.15
+  },
+  {
+    "poi_id": 12664,
+    "title": "La Mesa Police Station",
+    "description": "",
+    "x": 849.54,
+    "y": -1295.62
+  },
+  {
+    "poi_id": 12666,
+    "title": "Davis Sheriff's Station",
+    "description": "",
+    "x": 378.72,
+    "y": -1604.91
+  },
+  {
+    "poi_id": 12794,
+    "title": "24/7 Supermarket",
+    "description": "- **Average Take:** $400\n- **Cash Registers:** 2\n\nLow payout but easy getaway.",
+    "x": 40.95,
+    "y": -1345.65
+  },
+  {
+    "poi_id": 14018,
+    "title": "Vanilla Unicorn Strip Club",
+    "description": "In GTA Online, the strip club is locked until level 6.",
+    "x": 109.76,
+    "y": -1311.54
+  },
+  {
+    "poi_id": 471178,
+    "title": "LSCM Tattoo: Tattoo Parlor",
+    "description": "",
+    "x": 784.69,
+    "y": -1869.63
+  },
+  {
+    "poi_id": 12662,
+    "title": "Freeway",
+    "description": "**Street Race**\r\n\r\n_Note: Only available between 20:00 and 05:00_",
+    "x": 806.33,
+    "y": -1150.08
+  },
+  {
+    "poi_id": 12726,
+    "title": "Shooting Range",
+    "description": "",
+    "x": 61.42,
+    "y": -1025.0
+  },
+  {
+    "poi_id": 14136,
+    "title": "Ammu-Nation & Shooting Range",
+    "description": "Discounts:\r\n10% off all Bronze Shooting Range Medals\r\n15% off all Silver Shooting Range Medals\r\n20% off all Gold Shooting Range Medals\r\n*Note* All discounts are for the character you did the Shooting Range with!",
+    "x": 1.15,
+    "y": -1095.07
+  },
+  {
+    "poi_id": 13080,
+    "title": "Gauntlet 2",
+    "description": "**Prerequisite:** Choose the Subtle Approach to The Big Score.\r\n\r\n**Gold Medal Requirements:**\r\n- Mapped - Deliver the Gauntlet pictured in the email\r\n- Not a Scratch - Deliver the Gauntlet with no damage\r\n- Pimped Out - Spend $17000 modifying the Gauntlet\r\n\r\n**Next Mission:** [Gauntlet 3](https://gta-5-map.com?locationIds=13081)",
+    "x": 328.11,
+    "y": -1084.13
+  },
+  {
+    "poi_id": 13149,
+    "title": "Taxi Mission #4",
+    "description": "Your fourth passenger waits outside the Ammu-Nation store. Make sure you're **armed** for this one!",
+    "x": 54.03,
+    "y": -1084.7
+  },
+  {
+    "poi_id": 13981,
+    "title": "The Long Stretch",
+    "description": "**Gold Medal Requirements:**\n- Accuracy - Finish with a shooting accuracy of at least 60%\n- Headshots - Kill 10 enemies with a headshot\n- Unmarked - Complete with minimal damage to health and armor\n- Time - Complete within 10:30\n\n**Next Mission:** [Casing the Jewel Store](https://gta-5-map.com?locationIds=13966)",
+    "x": 76.78,
+    "y": -1451.97
+  },
+  {
+    "poi_id": 13999,
+    "title": "Fresh Meat",
+    "description": "**Gold Medal Requirements:**\n- Switch Limiter - Don't switch more than 3 times\n- Accuracy - Finish with a shooting accuracy of at least 70%\n- Headshots - Kill 10 enemies with a headshot\n- Swift Rescue - Rescue Michael within 3:30\n- Sense of Direction - Don't use a map waypoint\n\n**Next Mission:** [Cleaning out the Bureau](https://gta-5-map.com?locationIds=471605)\n\n_Tip: You'll find Michael in a [Slaughterhouse](https://gta-5-map.com?locationIds=471604) in the south-eastern corner of the city._",
+    "x": 78.27,
+    "y": -1486.65
+  },
+  {
+    "poi_id": 14145,
+    "title": "Hood Safari",
+    "description": "**Gold Medal Requirements:**\n- Time - Complete within 7:00\n- Accuracy - Finish with a shooting accuracy of at least 70%\n- Headshots - Kill 12 enemies with a headshot\n\n**Next Mission:** [The Hotel Assassination](https://gta-5-map.com?locationIds=469957)",
+    "x": 41.52,
+    "y": -1485.51
+  },
+  {
+    "poi_id": 84695,
+    "title": "Chop",
+    "description": "**Gold Medal Requirements:**\n- Not a Scratch - Complete with minimal damage to Lamar's van\n- Homedog - Enter Chop's perspective for 10 seconds\n- Advanced Reflexes - Use Franklin's special ability for 7 seconds\n\n**Next Mission:** [Marriage Counseling](https://gta-5-map.com?locationIds=13962)",
+    "x": 40.95,
+    "y": -1450.19
+  },
+  {
+    "poi_id": 85166,
+    "title": "Boiler Suits",
+    "description": "**Gold Medal Requirements:**\n- Quick Shopper - Purchase all outfits within 30 seconds\r\n- United Colors - Purchase a different color for each character\n\n**Next Mission:** [Masks](https://gta-5-map.com?locationIds=13796)",
+    "x": 37.6,
+    "y": -1118.09
+  },
+  {
+    "poi_id": 469927,
+    "title": "Driller",
+    "description": "**Prerequisite:** Choose the Obvious Approach to The Big Score.\n\n**Gold Medal Requirements:**\n- Sneak Thief - Steal the Cutter without being detected\n- Time - Complete within 5:00\n\n**Next Mission:** [Sidetracked](https://gta-5-map.com?locationIds=471612)",
+    "x": 928.3,
+    "y": -1555.59
+  },
+  {
+    "poi_id": 471267,
+    "title": "The Construction Assassination",
+    "description": "**Gold Medal Requirements:**\n- No Fly Zone - Shoot down the target's helicopter\n\n**Next Mission:** [Military Hardware](https://gta-5-map.com?locationIds=471582)",
+    "x": 809.74,
+    "y": -1027.84
+  },
+  {
+    "poi_id": 471598,
+    "title": "Surveying the Score",
+    "description": "**Gold Medal Requirements:**\n- Perfect Distance - Follow the vans without being warned on distance\n- Cavity Search - Find the construction hole within 20 seconds\n- Under the Bridge - Fly under the bridge whilst following the security vans\n- Tunnel Flight - Fly through the tunnel whilst following the security vans\n- Time - Complete within 11:00\n\n**Next Mission:** [Bury the Hatchet](https://gta-5-map.com?locationIds=471602)",
+    "x": 146.72,
+    "y": -1303.01
+  },
+  {
+    "poi_id": 471607,
+    "title": "Fire Truck",
+    "description": "**Prerequisite:** Choose the Covert Setup approach to The Bureau Raid at the end of [Architect's Plans](https://gta-5-map.com?locationIds=471606).\n\n**Gold Medal Requirements:**\n- What is your Emergency? - Call 911 to contact the fire department\n- Not a Scratch - Deliver the Fire Truck with no damage\n\n**Next Mission:** [The Bureau Raid](https://gta-5-map.com?locationIds=471608)",
+    "x": 263.71,
+    "y": -1644.85
+  },
+  {
+    "poi_id": 471611,
+    "title": "The Big Score",
+    "description": "**Gold Medal Requirements:** (Subtle Approach)\n- Headshots - Kill 20 enemies with a headshot\n- Signal Man - Perform less than 10 traffic light changes\n- Accuracy - Finish with a shooting accuracy of at least 60%\n\n**Gold Medal Requirements:** (Obvious Approach)\n- Headshots - Kill 20 enemies with a headshot\n- Time - Complete within 16:00\n- Cha-Ching - Drop the gold onto the train within 30 seconds\n- Accuracy - Finish with a shooting accuracy of at least 60%\n\n**Next Mission:**\n- [Something Sensible](https://gta-5-map.com?locationIds=471613) (Option A)\n- [The Time's Come](https://gta-5-map.com?locationIds=471614) (Option B)\n- [The Third Way](https://gta-5-map.com?locationIds=471615) (Option C)",
+    "x": 182.68,
+    "y": -1300.74
+  },
+  {
+    "poi_id": 14351,
+    "title": "Luring Girl Into Alley",
+    "description": "**Available to all characters.**\n\nFollow the girl into an alleyway and you'll be ambushed. Kill her and the attacker to complete the event.",
+    "x": 873.99,
+    "y": -1034.67
+  },
+  {
+    "poi_id": 14355,
+    "title": "Bike Thief City 1",
+    "description": "**Available to all characters.**\n\nKill the thief and return the bike to increase your driving ability, or keep it for yourself.\n\nReturning the bike is much more profitable, as you'll receive $100,000 worth of Animal Ark stocks a few days later.",
+    "x": 452.07,
+    "y": -1915.9
+  },
+  {
+    "poi_id": 309676,
+    "title": "Getaway Driver",
+    "description": "**Available to all characters.**\n\nBe ready for a 2-star wanted level when the thieves get into your car. Unlocks [Patrick \"Packie\" McReary](https://gta-5-map.com?locationIds=13241) for future heists.",
+    "x": 68.59,
+    "y": -1560.03
+  },
+  {
+    "poi_id": 13380,
+    "title": "Josh (3) - Surreal Estate",
+    "description": "**Character:** Trevor\n\n**Gold Medal Requirements:**\n- Out of the Frying Pan - Complete without alerting the cops\r\n- Pyromaniac - Pour the gasoline trail perfectly in one go",
+    "x": 596.79,
+    "y": -1769.57
+  },
+  {
+    "poi_id": 13396,
+    "title": "Rampage (2) - Vagos",
+    "description": "**Trevor's Mission**\n\n**Gold Medal Requirements:**\n- Get 45 Kills\n- Get 6 Headshots\n- Destroy 2 Vehicles",
+    "x": 472.54,
+    "y": -1848.6
+  },
+  {
+    "poi_id": 471181,
+    "title": "Tonya (5) - Pulling One Last Favor",
+    "description": "**Character:** Franklin\n\nCall Tonya after [Still Pulling Favors](https://gta-5-map.com?locationIds=471180) to begin her final mission.\n\n**Gold Medal Requirements:**\n- Mission Time - Complete within 5:00\n- Unhook Bonus - Keep the vehicle hooked until delivery",
+    "x": 7.97,
+    "y": -1518.7
+  },
+  {
+    "poi_id": 471184,
+    "title": "Josh (2) - Closing the Deal",
+    "description": "**Character:** Trevor\n\n**Gold Medal Requirements:**\n- Pulverized - Use a melee weapon to beat up Avery\r\n- Seized - Stop Avery's car within 40 seconds",
+    "x": 568.71,
+    "y": -1770.14
+  },
+  {
+    "poi_id": 13041,
+    "title": "Letter Scrap",
+    "description": "On the Southside balcony of the Vespucci Blvd. bridge, overlooking the LS River Canal, not too far from LS Customs.",
+    "x": 647.68,
+    "y": -1032.96
+  },
+  {
+    "poi_id": 13042,
+    "title": "Letter Scrap",
+    "description": "On top of the dumpster in the parking lot of the Mega Mall at the corner of Davis and Carson.",
+    "x": 10.82,
+    "y": -1741.36
+  },
+  {
+    "poi_id": 13043,
+    "title": "Letter Scrap",
+    "description": "On the backdoor steps of a pale blue house on the South side of Grove Street circle.",
+    "x": 72.23,
+    "y": -1965.36
+  },
+  {
+    "poi_id": 14317,
+    "title": "Mosaic",
+    "description": "Located on the parking lot wall belonging to the right of the Mexican & American breakfast restaurant at the corner of Rancho & Dutch London St.",
+    "x": 210.4,
+    "y": -2038.7
+  },
+  {
+    "poi_id": 14322,
+    "title": "Mosaic",
+    "description": "On the edge of a room on the south-western corner of the factory's roof.",
+    "x": 772.21,
+    "y": -1867.0
+  },
+  {
+    "poi_id": 14323,
+    "title": "Mosaic",
+    "description": "On the roof. Climb a ladder behind the building to reach it.",
+    "x": 484.48,
+    "y": -1469.03
+  },
+  {
+    "poi_id": 14324,
+    "title": "Mosaic",
+    "description": "Off ramp, dead end, south wall",
+    "x": 147.85,
+    "y": -1168.84
+  },
+  {
+    "poi_id": 14325,
+    "title": "Mosaic",
+    "description": "Homeless Camp - on a chunk of concrete near the north wall.",
+    "x": 147.85,
+    "y": -1200.68
+  },
+  {
+    "poi_id": 12665,
+    "title": "Property: Towing Impound",
+    "description": "- Cost: $150,000\n- Characters: Franklin\n- Income: $500 / towed car\n\nThis property allows Franklin to tow cars for profit using the Tow Truck that spawns after purchase.",
+    "x": 417.38,
+    "y": -1661.76
+  },
+  {
+    "poi_id": 12844,
+    "title": "Spaceship Part",
+    "description": "Located on the southwestern corner of the helipads on the roof of the Central Los Santos Medical Center.\n\n**Recommended Vehicle:** Helicopter",
+    "x": 321.85,
+    "y": -1468.95
+  },
+  {
+    "poi_id": 12845,
+    "title": "Spaceship Part",
+    "description": "On a couch in the homeless camp, near a blue tarp just east of a small power station.\n\nThe camp is underneath Olympic Freeway, on the West side of Elgin Ave.",
+    "x": 23.89,
+    "y": -1213.11
+  },
+  {
+    "poi_id": 13172,
+    "title": "Stunt Jump #6",
+    "description": "Gather speed and land on Power Street.\r\n\r\n- **Preferred Vehicle:** Bike",
+    "x": 48.34,
+    "y": -1039.78
+  },
+  {
+    "poi_id": 13178,
+    "title": "Stunt Jump #16",
+    "description": "Use the green stunt ramp in the Get Aweigh boat lot to jump onto the Olympic Freeway.",
+    "x": 377.01,
+    "y": -1151.22
+  },
+  {
+    "poi_id": 13179,
+    "title": "Stunt Jump #17",
+    "description": "Use the wooden ramp on a garage's rooftop to jump over the impound lot, landing on Innocence Boulevard.",
+    "x": 391.8,
+    "y": -1644.7
+  },
+  {
+    "poi_id": 13186,
+    "title": "Stunt Jump #25",
+    "description": "Use Southeast corner wooden ramp on rooftop of the parking garage to jump over the storage warehouse, landing on Capital Boulevard.",
+    "x": 481.64,
+    "y": -1376.03
+  },
+  {
+    "poi_id": 13112,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 597.56,
+    "y": -1031.82
+  },
+  {
+    "poi_id": 13113,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 588.47,
+    "y": -1202.38
+  },
+  {
+    "poi_id": 13116,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 658.98,
+    "y": -1443.44
+  },
+  {
+    "poi_id": 13117,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 684.0,
+    "y": -1745.9
+  },
+  {
+    "poi_id": 13464,
+    "title": "Body Armor",
+    "description": "On top of a sofa in the homeless camp.",
+    "x": 157.29,
+    "y": -1168.88
+  },
+  {
+    "poi_id": 13803,
+    "title": "Body Armor",
+    "description": "In the car park behind [Davis Sheriff's Station](https://gta-5-map.com?locationIds=12666). Easiest access is through the tow truck yard behind the station.",
+    "x": 394.0,
+    "y": -1610.24
+  },
+  {
+    "poi_id": 12863,
+    "title": "Health Pack",
+    "description": "Beneath a lamp post.",
+    "x": 114.87,
+    "y": -1208.64
+  },
+  {
+    "poi_id": 13655,
+    "title": "Health Pack",
+    "description": "On a high-up walkway.",
+    "x": 979.19,
+    "y": -1836.16
+  },
+  {
+    "poi_id": 13734,
+    "title": "Health Pack",
+    "description": "On the wall next to an 'EMERGENCY' sign.",
+    "x": 320.72,
+    "y": -1451.4
+  },
+  {
+    "poi_id": 14101,
+    "title": "Health Pack",
+    "description": "Underneath some stairs, near two blue dumpsters.",
+    "x": 21.05,
+    "y": -1849.38
+  },
+  {
+    "poi_id": 12840,
+    "title": "Emergency: Unmarked Cruiser",
+    "description": "At night, occasionally Unmarked Cruisers can be seen circling a small loop-around beneath the bridge.\r\n\r\nThe Police Buffalo, Police Bike, and Police Van can also be found here.\r\n\r\nNote: If there are no vehicles, drive a short distance away and return. Repeat as needed. Also, sometimes up to 4 police officers will be in a vehicle - use caution.",
+    "x": 251.62,
+    "y": -1202.63
+  },
+  {
+    "poi_id": 12955,
+    "title": "Emergency: Fire Truck",
+    "description": "",
+    "x": 224.62,
+    "y": -1639.59
+  },
+  {
+    "poi_id": 13275,
+    "title": "Emergency: Unmarked Cruiser",
+    "description": "At night, occasionally Unmarked Cruisers may be seen circling a small loop-around beneath the overpass.\r\n\r\nThe Police Buffalo, Police Bike, and Police Van may also be found here.\r\n\r\nNote: If there are no desired vehicles, drive a short distance away and return. Repeat as needed. Also, up to 4 police officers may be in a vehicle - approach with caution.",
+    "x": 251.62,
+    "y": -1202.63
+  },
+  {
+    "poi_id": 13293,
+    "title": "Sheriff's Helicopter (Maverick)",
+    "description": "Climb the Electrical Box In the back of the building, then the horizontal ventilation shafts on the side",
+    "x": 369.05,
+    "y": -1584.72
+  },
+  {
+    "poi_id": 13440,
+    "title": "Van: Bravado Bison",
+    "description": "",
+    "x": 836.95,
+    "y": -1198.6
+  },
+  {
+    "poi_id": 13441,
+    "title": "Industrial: HVY Mixer",
+    "description": "",
+    "x": 822.16,
+    "y": -1169.03
+  },
+  {
+    "poi_id": 13442,
+    "title": "SUV: Gallivanter Baller",
+    "description": "",
+    "x": 880.3,
+    "y": -1085.93
+  },
+  {
+    "poi_id": 13443,
+    "title": "Sedan: Karin Asterope",
+    "description": "",
+    "x": 805.24,
+    "y": -1082.52
+  },
+  {
+    "poi_id": 13445,
+    "title": "Muscle: Declasse Vigero",
+    "description": "",
+    "x": 779.1,
+    "y": -1034.74
+  },
+  {
+    "poi_id": 13521,
+    "title": "Race Cars Spawn",
+    "description": "Just at Night",
+    "x": 697.72,
+    "y": -1543.57
+  },
+  {
+    "poi_id": 13537,
+    "title": "Tractor Parts",
+    "description": " Four bulldozers will spawn here.",
+    "x": 904.13,
+    "y": -1530.43
+  },
+  {
+    "poi_id": 13560,
+    "title": "Police Heli",
+    "description": "On top of roof",
+    "x": 482.78,
+    "y": -1085.83
+  },
+  {
+    "poi_id": 13664,
+    "title": "Hearse",
+    "description": "There is a black hearse parked periodically outside a mortuary in this area. The mortuary will have a long blue awning jutting out towards the street. It will be black and parked in the street. If it's not there when you first drive by, keep going up and down the street and it will eventually show up. And it DOES have a casket in the back, and it CAN be modified",
+    "x": 282.62,
+    "y": -1387.16
+  },
+  {
+    "poi_id": 13735,
+    "title": "Helicopter",
+    "description": "Roof of hospital.",
+    "x": 324.13,
+    "y": -1447.99
+  },
+  {
+    "poi_id": 14015,
+    "title": "Buzzard Attack Chopper",
+    "description": "-Police station with Buzzard Chopper on the roof\r\n- Also an impound lot\r\n-Possible police resistance ",
+    "x": 345.17,
+    "y": -1616.28
+  },
+  {
+    "poi_id": 14031,
+    "title": "Cheval Fugitive (infinite respawn)",
+    "description": "",
+    "x": 964.97,
+    "y": -1717.48
+  },
+  {
+    "poi_id": 14207,
+    "title": "Pistol",
+    "description": "Located on top of a tall cylindrical boiler under the freeway to the left of the LS River entrance.",
+    "x": 711.93,
+    "y": -1167.13
+  },
+  {
+    "poi_id": 469599,
+    "title": "Molotov",
+    "description": "On the ground near a garage door.",
+    "x": 230.29,
+    "y": -1757.05
+  },
+  {
+    "poi_id": 471998,
+    "title": "Machine Gun",
+    "description": "On the ground in the parking lot, near a fence.",
+    "x": 980.61,
+    "y": -1857.19
+  },
+  {
+    "poi_id": 13237,
+    "title": "Scrap Yard",
+    "description": "",
+    "x": 488.46,
+    "y": -1312.11
+  },
+  {
+    "poi_id": 13241,
+    "title": "Patrick \"Packie\" McReary",
+    "description": "To unlock Packie McReary to add to your crew for heists, complete the [Getaway Driver](https://gta-5-map.com?locationIds=309676) event. You will need a vehicle that is able to accommodate all 3 people, plus yourself.",
+    "x": 200.17,
+    "y": -1517.35
+  },
+  {
+    "poi_id": 13816,
+    "title": "La Mesa Skatepark",
+    "description": "",
+    "x": 798.37,
+    "y": -1217.16
+  },
+  {
+    "poi_id": 13855,
+    "title": "Railway Station",
+    "description": "Davis Railway Station; Underground",
+    "x": 89.29,
+    "y": -1700.42
+  },
+  {
+    "poi_id": 13856,
+    "title": "Railway Station",
+    "description": "Strawberry Railway Station; Street Level",
+    "x": 311.05,
+    "y": -1204.66
+  },
+  {
+    "poi_id": 13876,
+    "title": "Impound Lot",
+    "description": "Any cars seized by the police in story mode and GTA Online will be sent here.",
+    "x": 423.07,
+    "y": -1650.96
+  },
+  {
+    "poi_id": 14011,
+    "title": "L.S.Medical Air Zone",
+    "description": "A small helicopter pad on top of a hospital that can spawn all types of helicopter Aircraft.",
+    "x": 332.66,
+    "y": -1480.61
+  },
+  {
+    "poi_id": 14036,
+    "title": "Jamestown St.",
+    "description": "",
+    "x": 341.19,
+    "y": -1969.34
+  },
+  {
+    "poi_id": 14037,
+    "title": "Little Bighorn Ave.",
+    "description": "",
+    "x": 478.8,
+    "y": -1922.72
+  },
+  {
+    "poi_id": 14130,
+    "title": "CJ's House",
+    "description": "Carl Johnson's (CJ) house during the events of GTA: San Andreas",
+    "x": 137.05,
+    "y": -1958.54
+  },
+  {
+    "poi_id": 14146,
+    "title": "Online Tank Spawn",
+    "description": "",
+    "x": 29.01,
+    "y": -1075.03
+  },
+  {
+    "poi_id": 469923,
+    "title": "Hi-Men Bar",
+    "description": "Can be visited while hanging out with another character in story mode.",
+    "x": 512.84,
+    "y": -1530.85
+  },
+  {
+    "poi_id": 13954,
+    "title": "Tunnel Entrance",
+    "description": "",
+    "x": 571.48,
+    "y": -1133.02
+  }
+]

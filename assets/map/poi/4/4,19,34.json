@@ -1,0 +1,44 @@
+[
+  {
+    "poi_id": 12873,
+    "title": "Letter Scrap",
+    "description": "Entrance to the Men's Restroom, on the East side of the dirt loop, just North of Dignity Village across Great Ocean Highway.",
+    "x": 1482.99,
+    "y": 6596.37
+  },
+  {
+    "poi_id": 12874,
+    "title": "Letter Scrap",
+    "description": "Inside Dignity Village, at the entrance of one of the white tents towards the southwest corner.",
+    "x": 1463.66,
+    "y": 6382.63
+  },
+  {
+    "poi_id": 13310,
+    "title": "Health Pack",
+    "description": "On the shelves inside a tent near the letter scrap.",
+    "x": 1435.23,
+    "y": 6395.7
+  },
+  {
+    "poi_id": 12901,
+    "title": "Police Motorcycle ",
+    "description": "",
+    "x": 1476.17,
+    "y": 6476.99
+  },
+  {
+    "poi_id": 13511,
+    "title": "Towtruck",
+    "description": "",
+    "x": 1457.41,
+    "y": 6427.53
+  },
+  {
+    "poi_id": 13702,
+    "title": "Dignity Village",
+    "description": "",
+    "x": 1495.5,
+    "y": 6408.81
+  }
+]

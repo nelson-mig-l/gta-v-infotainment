@@ -1,0 +1,107 @@
+[
+  {
+    "poi_id": 12727,
+    "title": "Ammu-Nation",
+    "description": "**10% Discount:** Successfully complete all Bronze Gun Range Challenges.\r\n\r\n**15% Discount:** Successfully complete all Silver Gun Range Challenges.\r\n\r\n**25% Discount:** Successfully complete all Gold Gun Range Challenges.\r\n\r\n*Note:* Discounts attached to character.",
+    "x": 31.85,
+    "y": -1098.91
+  },
+  {
+    "poi_id": 12813,
+    "title": "ATM",
+    "description": "",
+    "x": 152.97,
+    "y": -1032.39
+  },
+  {
+    "poi_id": 12726,
+    "title": "Shooting Range",
+    "description": "",
+    "x": 61.42,
+    "y": -1025.0
+  },
+  {
+    "poi_id": 14136,
+    "title": "Ammu-Nation & Shooting Range",
+    "description": "Discounts:\r\n10% off all Bronze Shooting Range Medals\r\n15% off all Silver Shooting Range Medals\r\n20% off all Gold Shooting Range Medals\r\n*Note* All discounts are for the character you did the Shooting Range with!",
+    "x": 1.15,
+    "y": -1095.07
+  },
+  {
+    "poi_id": 13149,
+    "title": "Taxi Mission #4",
+    "description": "Your fourth passenger waits outside the Ammu-Nation store. Make sure you're **armed** for this one!",
+    "x": 54.03,
+    "y": -1084.7
+  },
+  {
+    "poi_id": 85166,
+    "title": "Boiler Suits",
+    "description": "**Gold Medal Requirements:**\n- Quick Shopper - Purchase all outfits within 30 seconds\r\n- United Colors - Purchase a different color for each character\n\n**Next Mission:** [Masks](https://gta-5-map.com?locationIds=13796)",
+    "x": 37.6,
+    "y": -1118.09
+  },
+  {
+    "poi_id": 14324,
+    "title": "Mosaic",
+    "description": "Off ramp, dead end, south wall",
+    "x": 147.85,
+    "y": -1168.84
+  },
+  {
+    "poi_id": 14325,
+    "title": "Mosaic",
+    "description": "Homeless Camp - on a chunk of concrete near the north wall.",
+    "x": 147.85,
+    "y": -1200.68
+  },
+  {
+    "poi_id": 12845,
+    "title": "Spaceship Part",
+    "description": "On a couch in the homeless camp, near a blue tarp just east of a small power station.\n\nThe camp is underneath Olympic Freeway, on the West side of Elgin Ave.",
+    "x": 23.89,
+    "y": -1213.11
+  },
+  {
+    "poi_id": 13172,
+    "title": "Stunt Jump #6",
+    "description": "Gather speed and land on Power Street.\r\n\r\n- **Preferred Vehicle:** Bike",
+    "x": 48.34,
+    "y": -1039.78
+  },
+  {
+    "poi_id": 13464,
+    "title": "Body Armor",
+    "description": "On top of a sofa in the homeless camp.",
+    "x": 157.29,
+    "y": -1168.88
+  },
+  {
+    "poi_id": 12863,
+    "title": "Health Pack",
+    "description": "Beneath a lamp post.",
+    "x": 114.87,
+    "y": -1208.64
+  },
+  {
+    "poi_id": 12840,
+    "title": "Emergency: Unmarked Cruiser",
+    "description": "At night, occasionally Unmarked Cruisers can be seen circling a small loop-around beneath the bridge.\r\n\r\nThe Police Buffalo, Police Bike, and Police Van can also be found here.\r\n\r\nNote: If there are no vehicles, drive a short distance away and return. Repeat as needed. Also, sometimes up to 4 police officers will be in a vehicle - use caution.",
+    "x": 251.62,
+    "y": -1202.63
+  },
+  {
+    "poi_id": 13275,
+    "title": "Emergency: Unmarked Cruiser",
+    "description": "At night, occasionally Unmarked Cruisers may be seen circling a small loop-around beneath the overpass.\r\n\r\nThe Police Buffalo, Police Bike, and Police Van may also be found here.\r\n\r\nNote: If there are no desired vehicles, drive a short distance away and return. Repeat as needed. Also, up to 4 police officers may be in a vehicle - approach with caution.",
+    "x": 251.62,
+    "y": -1202.63
+  },
+  {
+    "poi_id": 14146,
+    "title": "Online Tank Spawn",
+    "description": "",
+    "x": 29.01,
+    "y": -1075.03
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "poi_id": 12682,
+    "title": "Ridge Run",
+    "description": "**Offroad Race**",
+    "x": -540.19,
+    "y": 2067.68
+  },
+  {
+    "poi_id": 13616,
+    "title": "Hitch Lift 4",
+    "description": "**Available to all characters.**\n\nDrive the runaway bride home but on the way back, her fiance will ram your car. Pull over, get out and punch him unconscious (don't kill him). Then get back in the car and drive the woman home to improve your driving ability by 5 points.",
+    "x": -343.44,
+    "y": 2835.25
+  },
+  {
+    "poi_id": 309686,
+    "title": "Stag Do Running Man",
+    "description": "**Available to all characters.**\n\nFree the tied up guy and bring him home to change clothes, then take him to his wedding before time runs out.",
+    "x": -911.78,
+    "y": 2832.69
+  },
+  {
+    "poi_id": 13057,
+    "title": "Letter Scrap",
+    "description": "Under Route 68 overpass bridge, in dry mountain runoff area.",
+    "x": -858.62,
+    "y": 2777.26
+  },
+  {
+    "poi_id": 13058,
+    "title": "Letter Scrap",
+    "description": "In the graveyard next to the Hill Valley Church, on the Northeast side.",
+    "x": -300.22,
+    "y": 2862.53
+  },
+  {
+    "poi_id": 13059,
+    "title": "Letter Scrap",
+    "description": "Down the dirt road a short way from the start of the Off Road Truck Race, at the entrance to the closed off mine.",
+    "x": -593.64,
+    "y": 2110.97
+  },
+  {
+    "poi_id": 12897,
+    "title": "Spaceship Part",
+    "description": "Spaceship part under the southern side of the bridge.",
+    "x": -396.89,
+    "y": 2981.92
+  },
+  {
+    "poi_id": 13096,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": -433.28,
+    "y": 2989.88
+  },
+  {
+    "poi_id": 13097,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": -160.34,
+    "y": 2878.45
+  },
+  {
+    "poi_id": 13565,
+    "title": "Body Armor",
+    "description": "",
+    "x": -629.74,
+    "y": 2057.53
+  },
+  {
+    "poi_id": 13019,
+    "title": "Utility: Towtruck",
+    "description": "Big Towtruck spawns here.",
+    "x": -20.38,
+    "y": 3054.46
+  },
+  {
+    "poi_id": 13349,
+    "title": "Hearse",
+    "description": "",
+    "x": -301.93,
+    "y": 2767.59
+  },
+  {
+    "poi_id": 13352,
+    "title": "Vapid Sandking XL",
+    "description": "Near the wooden/roofed bridge, parked by the side of the road.",
+    "x": -461.15,
+    "y": 3052.41
+  },
+  {
+    "poi_id": 13767,
+    "title": "Sandking",
+    "description": "",
+    "x": -461.15,
+    "y": 3052.41
+  },
+  {
+    "poi_id": 12998,
+    "title": "Sawed-Off Shotgun",
+    "description": "Next to a door on the front porch.\n\nVery powerful Shotgun variant with low range, fire-rate and accuracy.\r\n\r\n**Features:**\r\n\r\n- Can be used in vehicle combat\r\n\r\n**Upgrades:**\r\n\r\n- None.\r\n\r\n**Customization:** \r\n\r\n- Tinted (black)\r\n- Army\r\n- LSPD",
+    "x": -46.05,
+    "y": 2906.88
+  },
+  {
+    "poi_id": 13634,
+    "title": "Zancudo River",
+    "description": "",
+    "x": -865.16,
+    "y": 2815.35
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 13625,
+    "title": "Sport Bike Thief",
+    "description": "**Available to all characters.**\n\nKill the thief and return the bike to increase your driving ability, or keep it for yourself.",
+    "x": -1949.82,
+    "y": 304.79
+  },
+  {
+    "poi_id": 13140,
+    "title": "Epsilon Tract #7",
+    "description": "Next to the entrance of the **Mansion.**",
+    "x": -1817.89,
+    "y": 434.98
+  },
+  {
+    "poi_id": 12985,
+    "title": "Assault Rifle 6",
+    "description": "In a gazebo up the stairs to the right of some scaffolding in the back yard.\n\nReliable weapon with average range.\n\n**Features:**\n\n- Clip (30 rounds)\n\n**Upgrades:** \n\n- Clip (60 rounds).\n- Grip\n- Flashlight\n- Suppressor\n- Scope\n\n**Customization:** \n\n- Tinted (black)\n- Army\n- LSPD",
+    "x": -1792.87,
+    "y": 429.86
+  }
+]

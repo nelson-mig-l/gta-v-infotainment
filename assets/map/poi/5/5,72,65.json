@@ -1,0 +1,37 @@
+[
+  {
+    "poi_id": 12905,
+    "title": "Hidden Package #7",
+    "description": "Hidden Package Briefcase $7500.\r\n\r\n\r\n**Bug:** Recently, hidden packages haven't been appearing properly. If you don't see it, quick save and re-load the game and it will be there.\r\n\r\n**Tip**: Best way to collect packages is with the Nagasaki Dinghy, which has scuba equipment. Simply search for \"Dinghy\" using the search feature.",
+    "x": 267.84,
+    "y": -2283.17
+  },
+  {
+    "poi_id": 12842,
+    "title": "Spaceship Part",
+    "description": "Located behind one of the sculptures, on the base. It will be on the right side when going through the entrance.\n\n**Recommended Vehicle:** Foot, Car",
+    "x": 378.72,
+    "y": -2116.54
+  },
+  {
+    "poi_id": 13341,
+    "title": "Jerome",
+    "description": "",
+    "x": 457.83,
+    "y": -2066.2
+  },
+  {
+    "poi_id": 14163,
+    "title": "Grenade",
+    "description": "2 pickups of 5 grenades just south of the sunken barge.",
+    "x": 307.64,
+    "y": -2284.03
+  },
+  {
+    "poi_id": 14164,
+    "title": "Shotgun",
+    "description": "Shotgun almost enclosed to north east of the sunken barge, ",
+    "x": 283.76,
+    "y": -2289.73
+  }
+]

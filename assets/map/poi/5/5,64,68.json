@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 12674,
+    "title": "Dammed If You Don't",
+    "description": "",
+    "x": 1034.91,
+    "y": -147.19
+  },
+  {
+    "poi_id": 13038,
+    "title": "Letter Scrap",
+    "description": "At the edge of the center concrete platform joining the water runoff reservoir to the man-made Los Santos River Canal.",
+    "x": 1115.09,
+    "y": -208.59
+  },
+  {
+    "poi_id": 13107,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 1088.86,
+    "y": -224.51
+  },
+  {
+    "poi_id": 13317,
+    "title": "Sewer Entrance",
+    "description": "",
+    "x": 1044.78,
+    "y": -255.3
+  }
+]

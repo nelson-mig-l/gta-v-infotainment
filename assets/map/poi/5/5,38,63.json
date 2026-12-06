@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 13272,
+    "title": "ATM",
+    "description": "",
+    "x": -88.69,
+    "y": 6506.55
+  },
+  {
+    "poi_id": 13171,
+    "title": "Stunt Jump #4",
+    "description": "Jump across the broken bridge.\r\n\r\n- **Preferred Vehicle:** Any",
+    "x": -182.52,
+    "y": 6612.29
+  },
+  {
+    "poi_id": 928717,
+    "title": "Bill Binder",
+    "description": "",
+    "x": -33.66,
+    "y": 6561.13
+  },
+  {
+    "poi_id": 14122,
+    "title": "Industrial: HVY Dozer",
+    "description": "Located inside the construction yard in a couple of different spots.",
+    "x": -33.54,
+    "y": 6573.92
+  }
+]

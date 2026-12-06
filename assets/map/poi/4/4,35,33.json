@@ -1,0 +1,72 @@
+[
+  {
+    "poi_id": 471178,
+    "title": "LSCM Tattoo: Tattoo Parlor",
+    "description": "",
+    "x": 784.69,
+    "y": -1869.63
+  },
+  {
+    "poi_id": 469927,
+    "title": "Driller",
+    "description": "**Prerequisite:** Choose the Obvious Approach to The Big Score.\n\n**Gold Medal Requirements:**\n- Sneak Thief - Steal the Cutter without being detected\n- Time - Complete within 5:00\n\n**Next Mission:** [Sidetracked](https://gta-5-map.com?locationIds=471612)",
+    "x": 928.3,
+    "y": -1555.59
+  },
+  {
+    "poi_id": 13380,
+    "title": "Josh (3) - Surreal Estate",
+    "description": "**Character:** Trevor\n\n**Gold Medal Requirements:**\n- Out of the Frying Pan - Complete without alerting the cops\r\n- Pyromaniac - Pour the gasoline trail perfectly in one go",
+    "x": 596.79,
+    "y": -1769.57
+  },
+  {
+    "poi_id": 471184,
+    "title": "Josh (2) - Closing the Deal",
+    "description": "**Character:** Trevor\n\n**Gold Medal Requirements:**\n- Pulverized - Use a melee weapon to beat up Avery\r\n- Seized - Stop Avery's car within 40 seconds",
+    "x": 568.71,
+    "y": -1770.14
+  },
+  {
+    "poi_id": 14322,
+    "title": "Mosaic",
+    "description": "On the edge of a room on the south-western corner of the factory's roof.",
+    "x": 772.21,
+    "y": -1867.0
+  },
+  {
+    "poi_id": 13117,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 684.0,
+    "y": -1745.9
+  },
+  {
+    "poi_id": 13655,
+    "title": "Health Pack",
+    "description": "On a high-up walkway.",
+    "x": 979.19,
+    "y": -1836.16
+  },
+  {
+    "poi_id": 13521,
+    "title": "Race Cars Spawn",
+    "description": "Just at Night",
+    "x": 697.72,
+    "y": -1543.57
+  },
+  {
+    "poi_id": 14031,
+    "title": "Cheval Fugitive (infinite respawn)",
+    "description": "",
+    "x": 964.97,
+    "y": -1717.48
+  },
+  {
+    "poi_id": 471998,
+    "title": "Machine Gun",
+    "description": "On the ground in the parking lot, near a fence.",
+    "x": 980.61,
+    "y": -1857.19
+  }
+]

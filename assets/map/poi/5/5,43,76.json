@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 13970,
+    "title": "Cosy cove",
+    "description": "Cool beach with nice view onto the light house.",
+    "x": 3265.93,
+    "y": 5367.27
+  },
+  {
+    "poi_id": 13721,
+    "title": "Health Pack",
+    "description": "Next to a picnic table outside a house growing pumpkins.",
+    "x": 3312.34,
+    "y": 5226.26
+  },
+  {
+    "poi_id": 13255,
+    "title": "Quad Bike",
+    "description": "",
+    "x": 3250.29,
+    "y": 5335.48
+  }
+]

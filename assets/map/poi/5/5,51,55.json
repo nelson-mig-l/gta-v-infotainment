@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 13014,
+    "title": "Fort Zancudo Military Base",
+    "description": "US Army base. Full of useful vehicles, but dangerous to enter if not prepared for a heavy fight with highly trained soldiers, and a 4-star police chase afterwards.",
+    "x": -2118.7,
+    "y": 3150.2
+  },
+  {
+    "poi_id": 13079,
+    "title": "Plane: P-996 Lazer",
+    "description": "",
+    "x": -2143.36,
+    "y": 3300.28
+  },
+  {
+    "poi_id": 13641,
+    "title": "Cargo Plane",
+    "description": "The big army cargo plane.",
+    "x": -2194.41,
+    "y": 3189.91
+  }
+]

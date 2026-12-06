@@ -1,0 +1,29 @@
+id,name,icon
+RADIO_01_CLASS_ROCK,Los Santos Rock Radio,lossantosrockradio_gtav_logo.png
+RADIO_02_POP,Non-Stop-Pop FM,nonstoppopfm_gtav_logo.png
+RADIO_03_HIPHOP_NEW,Radio Los Santos,radiolossantos_gtav_logo.png
+RADIO_04_PUNK,Channel X,channelx_gtav_logo.png
+RADIO_05_TALK_01,West Coast Talk Radio,wctr_gtav_logo.png
+RADIO_06_COUNTRY,Rebel Radio,rebelradio_gtav_logo.png
+RADIO_07_DANCE_01,Soulwax FM,soulwaxfm_gtav_logo.png
+RADIO_08_MEXICAN,East Los FM,eastlosfm_gtav_logo.png
+RADIO_09_HIPHOP_OLD,West Coast Classics,westcoastclassics_gtav_logo.png
+RADIO_11_TALK_02,Blaine County Radio,blainecountytalkradio_gtav_logo.png
+RADIO_12_REGGAE,Blue Ark,theblueark_gtav_logo.png
+RADIO_13_JAZZ,Worldwide FM,worldwidefm_gtav_logo.png
+RADIO_14_DANCE_02,FlyLo FM,flylofm_gtav_logo.png
+RADIO_15_MOTOWN,The Lowdown 91.1,thelowdown91_1_gtav_logo.png
+RADIO_16_SILVERLAKE,Radio Mirror Park,radiomirrorpark_gtav_logo.png
+RADIO_17_FUNK,Space 103.2,space103_2_gtav_logo.png
+RADIO_18_90s_ROCK,Vinewood Boulevard Radio,vinewoodboulevardradio_gtav_logo.png
+RADIO_19_USER,Self Radio,selfradio_gtav_logo.png
+RADIO_20_THELAB,The Lab,thelab_gtav_logo.png
+RADIO_21_DLC_XM17,Blonded Los Santos 97.8 FM,blondedlossantos_gtav_officiallogocoloured.png
+RADIO_22_DLC_BATTLE_MIX1_RADIO,Los Santos Underground Radio,lsur_gtao_logo.png
+RADIO_23_DLC_XM19_RADIO,iFruit Radio,ifruitradio_gtao.png
+RADIO_27_DLC_PRHEI4,Still Slipping Los Santos,stillslippingls_gtao_logo.png
+RADIO_34_DLC_HEI4_KULT,Kult FM,kultfm_gtao_logo.png
+RADIO_35_DLC_HEI4_MLR,The Music Locker,musiclockerradio_gtao_logo.png
+RADIO_36_AUDIOPLAYER,Media Player,mediaplayer_gtao_hudicon.png
+RADIO_37_MOTOMAMI,MOTOMAMI Los Santos,motomamilossantos_gtaoe_logo.png
+OFF,Radio Off,radiooff_gtav_logo.png

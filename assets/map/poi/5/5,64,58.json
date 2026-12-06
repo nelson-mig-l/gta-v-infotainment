@@ -1,0 +1,51 @@
+[
+  {
+    "poi_id": 13316,
+    "title": "ATM",
+    "description": "",
+    "x": -1413.08,
+    "y": -211.05
+  },
+  {
+    "poi_id": 595910,
+    "title": "ATM",
+    "description": "",
+    "x": -1422.55,
+    "y": -97.09
+  },
+  {
+    "poi_id": 12737,
+    "title": "Tivoli Cinema",
+    "description": "Can be purchased as [Michael](https://gta-5-map.com?locationIds=12735).",
+    "x": -1436.34,
+    "y": -205.18
+  },
+  {
+    "poi_id": 12630,
+    "title": "Tennis Courts",
+    "description": "",
+    "x": -1363.56,
+    "y": -97.16
+  },
+  {
+    "poi_id": 12734,
+    "title": "Property: Los Santos Golf Club",
+    "description": "- Cost: $150,000,000\r\n- Characters: Any\r\n- Income: $264,500 / week\r\n\r\nThis property grants the purchaser the ability to play golf for free, and wear any clothing while golfing.\r\n\r\nNote: This property is potentially the worst investment to make, due to the sheer amount of time it takes to turn a profit.",
+    "x": -1393.13,
+    "y": -20.98
+  },
+  {
+    "poi_id": 12735,
+    "title": "Property: Tivoli Cinema",
+    "description": "- Cost: $30,000,000\r\n- Characters: Michael\r\n- Income: $142,300 / week\r\n\r\nTivoli Cinema provides the citizens of Los Santos with feature films.\r\n\r\nOccasionally Michael will be called to defend the theater from gang attacks, promote the theater by air-dropping flyers, or recovering cash after a robbery.",
+    "x": -1399.95,
+    "y": -252.94
+  },
+  {
+    "poi_id": 13278,
+    "title": "Real Estate - Lenny Avery #3",
+    "description": "",
+    "x": -1470.46,
+    "y": -3.92
+  }
+]

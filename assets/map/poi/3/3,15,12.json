@@ -1,0 +1,65 @@
+[
+  {
+    "poi_id": 12679,
+    "title": "Lookout Point",
+    "description": "",
+    "x": -3291.21,
+    "y": 987.58
+  },
+  {
+    "poi_id": 13892,
+    "title": "Boat Dock",
+    "description": "",
+    "x": -3431.31,
+    "y": 970.45
+  },
+  {
+    "poi_id": 12781,
+    "title": "24/7 Supermarket",
+    "description": "- **Average Take:** $1100\r\n- **Cash Registers:** 2\r\n\r\nPolice arrive quickly and you have no time for the clerk's attitude. Grab the money and run for the beach.",
+    "x": -3266.19,
+    "y": 996.68
+  },
+  {
+    "poi_id": 12952,
+    "title": "Hitch Lift 1",
+    "description": "**Available to all characters.**\n\nTake this guy to the airport and he gives you the Tinkle Stock Tip. Stocks then rises by 30%.",
+    "x": -3075.13,
+    "y": 740.84
+  },
+  {
+    "poi_id": 12769,
+    "title": "Nuclear Waste",
+    "description": "25ft",
+    "x": -3439.05,
+    "y": 837.49
+  },
+  {
+    "poi_id": 13133,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": -3095.03,
+    "y": 775.52
+  },
+  {
+    "poi_id": 1043004,
+    "title": "Body Armor",
+    "description": "Behind the house, down below",
+    "x": -3105.89,
+    "y": 664.03
+  },
+  {
+    "poi_id": 12987,
+    "title": "Grenades",
+    "description": "At the edge of the beach, near some concrete pillars.\n\nHighly explosive device.\n\n- High cluster damage\n- Can trigger chain explosions\n- Can kill in one hit",
+    "x": -3131.42,
+    "y": 754.49
+  },
+  {
+    "poi_id": 13678,
+    "title": "Chumash Beach ",
+    "description": "",
+    "x": -3286.38,
+    "y": 976.21
+  }
+]

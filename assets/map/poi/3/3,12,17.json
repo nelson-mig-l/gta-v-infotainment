@@ -1,0 +1,436 @@
+[
+  {
+    "poi_id": 12700,
+    "title": "Ammu-Nation",
+    "description": "**10% Discount:** Successfully complete all Bronze Gun Range Challenges.\r\n\r\n**15% Discount:** Successfully complete all Silver Gun Range Challenges.\r\n\r\n**25% Discount:** Successfully complete all Gold Gun Range Challenges.\r\n\r\n*Note:* Discounts attached to character.",
+    "x": 1707.03,
+    "y": 3780.09
+  },
+  {
+    "poi_id": 12724,
+    "title": "O'Sheas Barbers Shop",
+    "description": "",
+    "x": 1919.7,
+    "y": 3736.89
+  },
+  {
+    "poi_id": 12805,
+    "title": "Liquor Ace",
+    "description": "Trevor's meth lab. Health pack on the counter beside the cash register.",
+    "x": 1413.05,
+    "y": 3645.93
+  },
+  {
+    "poi_id": 14135,
+    "title": "Abandoned Motel",
+    "description": "The Old Abandoned Motel sits and is half demolished.",
+    "x": 1587.59,
+    "y": 3644.73
+  },
+  {
+    "poi_id": 13228,
+    "title": "Sandy Shores Fire Station",
+    "description": "",
+    "x": 1702.48,
+    "y": 3612.96
+  },
+  {
+    "poi_id": 12722,
+    "title": "Sandy Shores Medical Center",
+    "description": "",
+    "x": 1838.96,
+    "y": 3693.68
+  },
+  {
+    "poi_id": 13776,
+    "title": "Air Field",
+    "description": "",
+    "x": 1411.35,
+    "y": 3166.11
+  },
+  {
+    "poi_id": 12723,
+    "title": "Sandy Shores Sheriff Station",
+    "description": "",
+    "x": 1861.7,
+    "y": 3713.01
+  },
+  {
+    "poi_id": 12785,
+    "title": "Convenience Store",
+    "description": "",
+    "x": 1406.8,
+    "y": 3628.87
+  },
+  {
+    "poi_id": 12786,
+    "title": "24/7 Supermarket",
+    "description": "- Average Take: $200\r\n- Cash Registers: 2",
+    "x": 1977.7,
+    "y": 3768.72
+  },
+  {
+    "poi_id": 13732,
+    "title": "Alamo Tattoo Studio: Tattoo Parlor",
+    "description": "",
+    "x": 1872.5,
+    "y": 3797.72
+  },
+  {
+    "poi_id": 12719,
+    "title": "Lakeside Splash",
+    "description": "**Offroad Race**",
+    "x": 1617.19,
+    "y": 3909.71
+  },
+  {
+    "poi_id": 12720,
+    "title": "Triathlon #3",
+    "description": "Unlocks after participating in [Triathlon #2](https://gta-5-map.com?locationIds=12699)",
+    "x": 1605.82,
+    "y": 3840.35
+  },
+  {
+    "poi_id": 13148,
+    "title": "Taxi Mission #3",
+    "description": "Your third passenger is waiting near the 24/7 Supermarket. He needs to get to Vinewood and he needs to get there fast. Forget about traditional routes in order to get a **Speed Bonus.**",
+    "x": 1986.23,
+    "y": 3762.47
+  },
+  {
+    "poi_id": 13980,
+    "title": "Nervous Ron",
+    "description": "**Gold Medal Requirements:**\n- Headshots - Kill 5 enemies with a headshot\n- Time - Complete within 12:30\n- Nervous Twitch - Win the race against Ron\n- 6 Bridges, 1 Plane - Fly under any 6 bridges found along the flight path\n- Death on a Wing - Kill all bikers whilst lying on the plane wing\n\n**Next Mission:** [Crystal Maze](https://gta-5-map.com?locationIds=13987)",
+    "x": 2031.72,
+    "y": 3906.87
+  },
+  {
+    "poi_id": 13986,
+    "title": "Trevor Philips Industries",
+    "description": "**Gold Medal Requirements:**\n- Body Count - Kill 32 enemies\n- Unmarked - Complete with minimal damage to health and armor\n- Scrap Man - Destroy 6 vehicles\n- Time - Complete within 4:30\n\n**Next Mission:** [Nervous Ron](https://gta-5-map.com?locationIds=13980)",
+    "x": 2007.84,
+    "y": 3078.56
+  },
+  {
+    "poi_id": 469959,
+    "title": "Paleto Score Setup",
+    "description": "**Gold Medal Requirements:**\n- Leisurely Drive - Drive to the bank within 3:30\n- Winner - Win the race back to the meth lab\n\n**Next Mission:** [Predator](https://gta-5-map.com?locationIds=471241)",
+    "x": 1411.35,
+    "y": 3591.35
+  },
+  {
+    "poi_id": 469960,
+    "title": "Derailed",
+    "description": "**Gold Medal Requirements:**\n- Time - Complete within 11:30\n- Fastest Speed - Reach top speed on the Sanchez\n- Better than CJ - Land on the train using the 1st jump\n\n**Next Mission:** [Monkey Business](https://gta-5-map.com?locationIds=471589)",
+    "x": 2032.93,
+    "y": 3867.78
+  },
+  {
+    "poi_id": 471586,
+    "title": "The Paleto Score",
+    "description": "**Gold Medal Requirements:**\n- Let it Rain - Fire over 4000 bullets\r\n- Accuracy - Finish with a shooting accuracy of at least 50%\r\n- Time - Complete within 16:00\r\n- Collateral Damage - Cause $1,000,000 damage in Paleto Bay\n\n**Next Mission:** [Derailed](https://gta-5-map.com?locationIds=469960)",
+    "x": 1445.18,
+    "y": 3600.38
+  },
+  {
+    "poi_id": 13611,
+    "title": "Drunk Driver 2",
+    "description": "**Available to all characters.**\n\nTalk to the couple in front of the restaurant on Armadillo Avenue. Drive them home in their car for $80.\n\nIf you're playing as Trevor, you can deliver them to the Altruist Camp for a cash reward.",
+    "x": 1869.09,
+    "y": 3776.68
+  },
+  {
+    "poi_id": 13364,
+    "title": "Cletus (1) - Target Practice",
+    "description": "**Character:** Trevor\n\n**Gold Medal Requirements:**\n- 2 for 1 - Kill 2 coyotes with one shot\r\n- Pop! Pop! - Shoot all 3 tires with an accuracy of at least 75%\r\n- Bad Signal - Shoot all 3 satellite dishes without missing",
+    "x": 1709.88,
+    "y": 3927.86
+  },
+  {
+    "poi_id": 13393,
+    "title": "Rampage (1) - Rednecks",
+    "description": "**Character:** Trevor\n\n**Gold Medal Requirements:**\n- Get 45 Kills\r\n- Get 3 Headshots\r\n- Destroy 2 Vehicles",
+    "x": 1434.09,
+    "y": 3707.31
+  },
+  {
+    "poi_id": 12806,
+    "title": "Letter Scrap",
+    "description": "In the swimming pool behind the run-down motel.",
+    "x": 1580.23,
+    "y": 3597.04
+  },
+  {
+    "poi_id": 14300,
+    "title": "Mosaic",
+    "description": "Small shack behind the barber shop, in the backyard of the restaurant.",
+    "x": 1932.21,
+    "y": 3769.86
+  },
+  {
+    "poi_id": 14301,
+    "title": "Mosaic",
+    "description": "Upper floor, in the first room next to the stairs.",
+    "x": 1529.62,
+    "y": 3610.68
+  },
+  {
+    "poi_id": 13506,
+    "title": "Spaceship Part",
+    "description": "Under water. In about the center of the \"Cove\"",
+    "x": 1511.43,
+    "y": 3886.97
+  },
+  {
+    "poi_id": 13532,
+    "title": "Spaceship Part",
+    "description": "Spaceship part under the east of the large rock, on a ledge.",
+    "x": 1931.64,
+    "y": 3504.37
+  },
+  {
+    "poi_id": 13021,
+    "title": "Stunt Jump #29",
+    "description": "Jump from the sand dune to the landing strip.\n\n**Preferred Vehicle:** Any",
+    "x": 1684.86,
+    "y": 3181.46
+  },
+  {
+    "poi_id": 13024,
+    "title": "Stunt Jump #23",
+    "description": "Jump from the ramp on Panorama Drive and land in (or near) an empty pool on the west side of the Motel.",
+    "x": 1646.19,
+    "y": 3629.44
+  },
+  {
+    "poi_id": 928718,
+    "title": "Clinton",
+    "description": "",
+    "x": 1752.97,
+    "y": 3935.29
+  },
+  {
+    "poi_id": 12833,
+    "title": "Body Armor",
+    "description": "Behind hospital next to transformer and fire hose cabinet.",
+    "x": 1854.21,
+    "y": 3737.18
+  },
+  {
+    "poi_id": 13340,
+    "title": "Body Armor",
+    "description": "On the second floor balcony of the convenience store.",
+    "x": 1401.48,
+    "y": 3663.46
+  },
+  {
+    "poi_id": 13207,
+    "title": "Health Pack",
+    "description": "Near some boxes inside the warehouse.",
+    "x": 1746.45,
+    "y": 3339.37
+  },
+  {
+    "poi_id": 13273,
+    "title": "Health Pack",
+    "description": "In Trevor's trailer.",
+    "x": 1982.82,
+    "y": 3844.14
+  },
+  {
+    "poi_id": 13339,
+    "title": "Health Pack",
+    "description": "Downstairs, on the countertop in the store.",
+    "x": 1408.36,
+    "y": 3636.12
+  },
+  {
+    "poi_id": 13652,
+    "title": "Health Pack",
+    "description": "Next to the hospital's front door.",
+    "x": 1848.66,
+    "y": 3711.99
+  },
+  {
+    "poi_id": 12939,
+    "title": "Muscle: Rat-Loader",
+    "description": "",
+    "x": 1561.75,
+    "y": 3745.53
+  },
+  {
+    "poi_id": 13232,
+    "title": "ATV-type Car",
+    "description": "",
+    "x": 1991.06,
+    "y": 3875.17
+  },
+  {
+    "poi_id": 13385,
+    "title": "Dune Buggy",
+    "description": "Dune Buggy",
+    "x": 1758.78,
+    "y": 3100.17
+  },
+  {
+    "poi_id": 13387,
+    "title": "Muscle: Rat Loader",
+    "description": "",
+    "x": 1430.68,
+    "y": 3650.48
+  },
+  {
+    "poi_id": 13638,
+    "title": "Airfield",
+    "description": "Spawns aircraft",
+    "x": 1732.05,
+    "y": 3272.99
+  },
+  {
+    "poi_id": 13751,
+    "title": "Sultan RS",
+    "description": "",
+    "x": 1910.6,
+    "y": 3958.03
+  },
+  {
+    "poi_id": 13772,
+    "title": "Buzzard/Maverick",
+    "description": "",
+    "x": 1784.94,
+    "y": 3263.45
+  },
+  {
+    "poi_id": 13778,
+    "title": "Helicopters",
+    "description": "",
+    "x": 1679.74,
+    "y": 3247.98
+  },
+  {
+    "poi_id": 13829,
+    "title": "Submarine",
+    "description": "when you complete the story mode (or at least the missions involving stealing a cargobob and sub) a submarine will spawn in the fenced in area next to the hangar.\r\n**note:** If you don't want to spend time going to where you left off on the radar dock sub. cargobob the sub where you last left off and find the nuke waste or money stash or sub parts (yes you can pick up submarine parts in a sub)",
+    "x": 1768.52,
+    "y": 3362.74
+  },
+  {
+    "poi_id": 13830,
+    "title": "Towtruck",
+    "description": "A tow truck and a guy next to it on the side of the road\r\n*note: truck showed up all the time for me... your experience may differ* ",
+    "x": 1884.35,
+    "y": 3994.89
+  },
+  {
+    "poi_id": 14070,
+    "title": "sandy shores airfield",
+    "description": "come around 6.00 in the evening or 4.00 and a mammatus/cuban 800 and stunt plane will land",
+    "x": 1116.8,
+    "y": 3126.22
+  },
+  {
+    "poi_id": 14155,
+    "title": "Helicopters",
+    "description": "Helicopters now spawn in Trevors Airport",
+    "x": 1283.97,
+    "y": 3113.81
+  },
+  {
+    "poi_id": 14189,
+    "title": "Rare HotRod",
+    "description": "",
+    "x": 1857.15,
+    "y": 3859.68
+  },
+  {
+    "poi_id": 13004,
+    "title": "Jerry Can",
+    "description": "Between pumps at the gas station.\r\n\r\nCan of gasoline that can be used to leave a flammable trail. \r\n\r\n- Ignited by gunshot or Molotov Cocktail.\r\n- Will ignite other objects in its path.",
+    "x": 2013.52,
+    "y": 3817.05
+  },
+  {
+    "poi_id": 13456,
+    "title": "5x Molotov Cocktails",
+    "description": "On the back porch of the Boat House",
+    "x": 1558.05,
+    "y": 3792.96
+  },
+  {
+    "poi_id": 13480,
+    "title": "Illuminati Destroyed Church",
+    "description": "",
+    "x": 1038.33,
+    "y": 3610.68
+  },
+  {
+    "poi_id": 13481,
+    "title": "Illuminati Firepit",
+    "description": "",
+    "x": 1076.99,
+    "y": 3616.37
+  },
+  {
+    "poi_id": 13482,
+    "title": "Illuminati New World Order ",
+    "description": "",
+    "x": 1136.13,
+    "y": 3614.09
+  },
+  {
+    "poi_id": 14069,
+    "title": "Red Ded Redemption Reference",
+    "description": "Animal drawings found on RDR2 map on the walls of the bar.",
+    "x": 2023.64,
+    "y": 3094.58
+  },
+  {
+    "poi_id": 510854,
+    "title": "Serial Killer Newspaper",
+    "description": "A piece of newspaper reveals that the suspected Infinity Killer, Merle Abrahams, passed away in Bolingbroke Penitentiary while awaiting trial for abduction and torture.",
+    "x": 1662.75,
+    "y": 3694.82
+  },
+  {
+    "poi_id": 510902,
+    "title": "Merle Abraham's house",
+    "description": "Former home of Merle Abrahams, the suspected Infinity Killer responsible for the [Serial Killer Scrawlings](https://gta-5-map.com?locationIds=13208) and at least eight murders.",
+    "x": 1803.06,
+    "y": 3921.01
+  },
+  {
+    "poi_id": 12921,
+    "title": "Stunt Plane Time Trials",
+    "description": "Exclusive to the Special / Collector's / Enhanced editions of GTA V. Not required for 100% completion.\n\n**Trials:**\n- Bridge Binge\n- Vinewood Flyby\n- Engineered Bridgework\n- Airport Flyby\n- Altitude",
+    "x": 1677.46,
+    "y": 3308.24
+  },
+  {
+    "poi_id": 13527,
+    "title": "Trevor's Trailer",
+    "description": "Safehouse",
+    "x": 1982.82,
+    "y": 3869.35
+  },
+  {
+    "poi_id": 13561,
+    "title": "Sandy Shores",
+    "description": "Small town",
+    "x": 1803.13,
+    "y": 3802.22
+  },
+  {
+    "poi_id": 14358,
+    "title": "Sandy Shores Airfield",
+    "description": "Owned by **Trevor**. Unlocked once Trevor goes back to Los Santos.",
+    "x": 1711.58,
+    "y": 3274.13
+  },
+  {
+    "poi_id": 469922,
+    "title": "Stock Car Race",
+    "description": "Five races, exclusive to modern versions of the game. Not required for 100% completion.",
+    "x": 1973.15,
+    "y": 3132.08
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "poi_id": 13786,
+    "title": "Health Pack",
+    "description": "In the small cave by the beach.",
+    "x": 2864.76,
+    "y": -739.1
+  },
+  {
+    "poi_id": 13294,
+    "title": "Hippie Van",
+    "description": "located on the little beach in the open",
+    "x": 2823.82,
+    "y": -708.68
+  },
+  {
+    "poi_id": 13312,
+    "title": "Jetski spawn",
+    "description": "At least 2 jetskis spawn near the beach.",
+    "x": 2878.31,
+    "y": -686.6
+  },
+  {
+    "poi_id": 13313,
+    "title": "Speedboat - Shitzu Jetmax",
+    "description": "Some parked in the shallow water, some often boating about.",
+    "x": 2729.33,
+    "y": -925.38
+  },
+  {
+    "poi_id": 13920,
+    "title": "Karin Rebel (Clean)",
+    "description": "",
+    "x": 2803.35,
+    "y": -713.44
+  }
+]

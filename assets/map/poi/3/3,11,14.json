@@ -1,0 +1,219 @@
+[
+  {
+    "poi_id": 14362,
+    "title": "Hunting",
+    "description": "Exclusive to Trevor.",
+    "x": -1732.03,
+    "y": 4703.33
+  },
+  {
+    "poi_id": 12688,
+    "title": "Carving the Mountain",
+    "description": "Parachuting",
+    "x": -1402.23,
+    "y": 4407.71
+  },
+  {
+    "poi_id": 12689,
+    "title": "Falling Mouse",
+    "description": "",
+    "x": -1287.36,
+    "y": 4619.19
+  },
+  {
+    "poi_id": 12687,
+    "title": "Canyon Cliffs",
+    "description": "**Offroad Race**",
+    "x": -1949.25,
+    "y": 4489.57
+  },
+  {
+    "poi_id": 13627,
+    "title": "Deal Gone Wrong",
+    "description": "**Available to all characters.**\n\nWhen you get to this location, you'll see trucks and corpses on the ground. Follow the dots on the map and find the dying victim and the briefcase next to him containing $25,000. \n\n**Note:** You'll be attacked by a gang when trying to leave.",
+    "x": -1588.17,
+    "y": 4770.41
+  },
+  {
+    "poi_id": 13401,
+    "title": "Epsilon (1) - Seeking the Truth",
+    "description": "**Character:** Michael\n\n**Prerequisites:** *[Father/Son](https://gta-5-map.com?locationIds=13961) & [Pulling Favors](https://gta-5-map.com?locationIds=14363)* Missions, and completing the Epsilon Program Identity Evaluation on the epsilonprogram.com website.\r\n\n**Gold Medal Requirements:**\n- None",
+    "x": -1659.81,
+    "y": 4241.14
+  },
+  {
+    "poi_id": 471186,
+    "title": "The Last One",
+    "description": "**Character:** Franklin\n\n**Prerequisite:** Reach 100% completion\n\n**Gold Medal Requirements:**\n- Wounded - Shoot the Sasquatch 3 times before catching it\r\n- Hunter - Kill 4 animals whilst chasing the Sasquatch\r\n- Mr Green - Go to the scat site on foot",
+    "x": -1307.27,
+    "y": 4668.08
+  },
+  {
+    "poi_id": 13607,
+    "title": "Hidden Package #1",
+    "description": "Four briefcases holding $25,000 each.\n\nThese Hidden Packages can only be obtained at the Altruist camp after Trevor delivers four victims. Be sure to grab them all, as this is the ONLY time these packages spawn!",
+    "x": -1112.23,
+    "y": 4971.09
+  },
+  {
+    "poi_id": 13064,
+    "title": "Letter Scrap",
+    "description": "On a rocky outcropping, South of and overlooking the River.",
+    "x": -1610.34,
+    "y": 4316.75
+  },
+  {
+    "poi_id": 14306,
+    "title": "Mosaic",
+    "description": "Underneath the south side of the Route 1 bridge over Cassidy Creek in North Chumash.",
+    "x": -1985.07,
+    "y": 4551.54
+  },
+  {
+    "poi_id": 12865,
+    "title": "Spaceship Part",
+    "description": "On the underside of the bridge.\n\nThe part is just north of the center of the southernmost arch on the sea side of the bridge. if you are _very_ careful you can land a helicopter on the underside of the bridge beside the part. Otherwise you'll need to use a parachute.",
+    "x": -1944.7,
+    "y": 4630.56
+  },
+  {
+    "poi_id": 13086,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": -1877.03,
+    "y": 4688.55
+  },
+  {
+    "poi_id": 13087,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": -1050.25,
+    "y": 4797.7
+  },
+  {
+    "poi_id": 13706,
+    "title": "Body Armor",
+    "description": "body armor found as soon as you enter porch to left, before crates",
+    "x": -1146.91,
+    "y": 4973.36
+  },
+  {
+    "poi_id": 13708,
+    "title": "Body Armor",
+    "description": "just under houses covered porch & inside of its porch railing ",
+    "x": -1072.99,
+    "y": 4941.52
+  },
+  {
+    "poi_id": 13707,
+    "title": "Health Pack",
+    "description": "Inside a lookout tower. Climb the ladder to reach it.",
+    "x": -1045.7,
+    "y": 4964.26
+  },
+  {
+    "poi_id": 13788,
+    "title": "Scorcher Bike",
+    "description": "",
+    "x": -1747.86,
+    "y": 4990.36
+  },
+  {
+    "poi_id": 13996,
+    "title": "BF Surfer Van",
+    "description": "",
+    "x": -1745.68,
+    "y": 4896.61
+  },
+  {
+    "poi_id": 14156,
+    "title": "Sandking SWB",
+    "description": "Two door version of the sandking XL\r\nCan be found at the end of the trail just to the right",
+    "x": -1835.42,
+    "y": 4846.02
+  },
+  {
+    "poi_id": 12801,
+    "title": "RPG/Carbine Rifle/Heavy Armor",
+    "description": "RPG/Carbine Rifle/Heavy Armor in last cult building but be careful, these guys will open fire if you get physically close to them. The equipment respawns after you exit the building and run for 5 seconds.",
+    "x": -1142.93,
+    "y": 4980.61
+  },
+  {
+    "poi_id": 12989,
+    "title": "Assault Rifle",
+    "description": "Lying in the grass. Reliable weapon with average range.\n\n**Features:**\n\n- Clip (30 rounds)\n\n**Upgrades:** \n\n- Clip (60 rounds).\n- Grip\n- Flashlight\n- Suppressor\n- Scope\n\n**Customization:** \n\n- Tinted (black)\n- Army\n- LSPD",
+    "x": -1360.72,
+    "y": 4458.88
+  },
+  {
+    "poi_id": 12990,
+    "title": "RPG 3",
+    "description": "Powerful anti-vehicle weapon. Found near crates, under the porch.\n\n**Features:**\n\n- Fires slowly\n- Effective against tanks\n\n**Upgrades:**\n\n- Grip\n\n**Customization:** \n\n- Tinted (black)\n- Army\n- LSPD",
+    "x": -1119.62,
+    "y": 4987.57
+  },
+  {
+    "poi_id": 12991,
+    "title": "Assault Shotgun",
+    "description": "Powerful shotgun with good fire-rate.\r\n\r\n**Features:**\r\n\r\n- Fully automatic\r\n- Clip (8 rounds)\r\n\r\n**Upgrades:**\r\n\r\n- Clip (16 rounds)\r\n- Grip\r\n- Flashlight\r\n- Suppressor\r\n\r\n**Customization:** \r\n\r\n- Tinted (black)\r\n- Army\r\n- LSPD",
+    "x": -1087.06,
+    "y": 4967.67
+  },
+  {
+    "poi_id": 13710,
+    "title": "Baseball Bat",
+    "description": "On a rock near the back of the camp.",
+    "x": -1181.03,
+    "y": 4959.72
+  },
+  {
+    "poi_id": 12949,
+    "title": "Bigfoot",
+    "description": "Playing the [Predator](https://gta-5-map.com?locationIds=471241) mission as **Michael** allows you to look through your thermal sniper scope and spot Bigfoot.",
+    "x": -1156.58,
+    "y": 4577.12
+  },
+  {
+    "poi_id": 14111,
+    "title": "Thelma & Louise fly",
+    "description": "",
+    "x": -1115.64,
+    "y": 4701.05
+  },
+  {
+    "poi_id": 12966,
+    "title": "Altruist Cannibal Cult",
+    "description": "A bordered area were you can find armed men in birthday suits.",
+    "x": -1091.19,
+    "y": 4996.67
+  },
+  {
+    "poi_id": 13635,
+    "title": "Raton Canyon",
+    "description": "",
+    "x": -1225.67,
+    "y": 4540.17
+  },
+  {
+    "poi_id": 13636,
+    "title": "Cassidy Creek",
+    "description": "",
+    "x": -1225.1,
+    "y": 4425.9
+  },
+  {
+    "poi_id": 13742,
+    "title": "Altruist Cult Shootout",
+    "description": "**Trevor Only**\n\nAfter delivering four victims to the Altruists, you'll be taken inside and need to fight your way out. Be on the lookout for [four briefcases holding $25,000](https://gta-5-map.com?locationIds=13607) each, and  a machine gun to help even the odds.",
+    "x": -1121.39,
+    "y": 4960.36
+  },
+  {
+    "poi_id": 13906,
+    "title": "Small Cave",
+    "description": "In the cliff under the altruist camp. Easiest to find at night.\n\nInside, you'll find a fire, glyphs, and animal skulls.",
+    "x": -1102.35,
+    "y": 5006.05
+  }
+]

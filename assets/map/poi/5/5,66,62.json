@@ -1,0 +1,51 @@
+[
+  {
+    "poi_id": 13551,
+    "title": "Daily Globe Building",
+    "description": "Daily Globe News",
+    "x": -325.24,
+    "y": -634.73
+  },
+  {
+    "poi_id": 13174,
+    "title": "Gauntlet 1",
+    "description": "**Prerequisite:** Choose the Subtle Approach to The Big Score.\r\n\r\n**Gold Medal Requirements:**\r\n- Mapped - Deliver the Gauntlet pictured in the email\r\n- Not a Scratch - Deliver the Gauntlet with no damage\r\n- Pimped Out - Spend $17000 modifying the Gauntlet\r\n\r\n**Next Mission:** [Gauntlet 2](https://gta-5-map.com?locationIds=13080)",
+    "x": -282.6,
+    "y": -731.07
+  },
+  {
+    "poi_id": 13688,
+    "title": "Security Van 6",
+    "description": "**Available to all characters.**",
+    "x": -477.07,
+    "y": -646.93
+  },
+  {
+    "poi_id": 13173,
+    "title": "Stunt Jump #7",
+    "description": "Jump from the roof of the parking garage, using the beer sign as a ramp. Land near Alta Street.",
+    "x": -273.5,
+    "y": -709.59
+  },
+  {
+    "poi_id": 13202,
+    "title": "Stunt Jump #46",
+    "description": "Use the ramp on the south side of the highway  to jump eastbound traffic. Don't use too much speed or you will hit the underside of the overpass.",
+    "x": -436.13,
+    "y": -534.93
+  },
+  {
+    "poi_id": 13833,
+    "title": "Body Armor",
+    "description": "Under the building overhang by the locked doors - Turn left down the ramp then right, stop and look left to see the armor.",
+    "x": -511.75,
+    "y": -592.92
+  },
+  {
+    "poi_id": 13860,
+    "title": "Railway Station",
+    "description": "Little Seoul Railway Station; Underground",
+    "x": -479.34,
+    "y": -696.39
+  }
+]

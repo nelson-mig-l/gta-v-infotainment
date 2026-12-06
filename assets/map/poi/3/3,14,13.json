@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 14157,
+    "title": "Devin Weston's House",
+    "description": "",
+    "x": -2599.54,
+    "y": 1919.38
+  },
+  {
+    "poi_id": 12678,
+    "title": "Banham Canyon Mountain Peak",
+    "description": "",
+    "x": -2350.7,
+    "y": 1399.19
+  },
+  {
+    "poi_id": 12857,
+    "title": "Spaceship Part",
+    "description": "Located beside a telescope on a small pad outside of this house looking over the mountainside.",
+    "x": -2828.27,
+    "y": 1437.28
+  },
+  {
+    "poi_id": 12988,
+    "title": "Machine Gun",
+    "description": "Underneath the road.\n\nLarge weapon with high clip capacity.\n\n**Features:** \n- Clip (54 rounds)\n- High rate of fire\n- Good range\n- Armor penetration\n\n**Upgrades:**\n\n- Clip (100 rounds)\n- Scope\n\n**Customization:** \n\n- Tinted (black)\n- Army\n- LSPD",
+    "x": -2982.44,
+    "y": 1615.22
+  }
+]

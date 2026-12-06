@@ -1,0 +1,37 @@
+[
+  {
+    "poi_id": 13267,
+    "title": "ATM",
+    "description": "",
+    "x": -1315.79,
+    "y": -711.17
+  },
+  {
+    "poi_id": 13383,
+    "title": "Nigel (6) - Vinewood Souvenirs - Al Di Napoli",
+    "description": "**Character:** Trevor\n\n**Gold Medal Requirements:**\n- Stalker - Stay close to Al Di Napoli throughout the chase.\r\n- Accident and Emergency - Avoid hitting anyone in the hospital.\r\n- Not a Scratch - Complete with minimal damage to Nigel's car",
+    "x": -1353.04,
+    "y": -693.55
+  },
+  {
+    "poi_id": 13158,
+    "title": "Knife Flight #3",
+    "description": "",
+    "x": -1473.87,
+    "y": -582.68
+  },
+  {
+    "poi_id": 14330,
+    "title": "Mosaic",
+    "description": "Front of the building near the staircase",
+    "x": -1374.93,
+    "y": -519.58
+  },
+  {
+    "poi_id": 13743,
+    "title": "Bahama Mamas West Bar",
+    "description": "Can be visited while hanging out with another character in story mode.",
+    "x": -1400.24,
+    "y": -571.6
+  }
+]

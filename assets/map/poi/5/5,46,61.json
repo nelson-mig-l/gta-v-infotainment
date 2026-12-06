@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 12690,
+    "title": "Razor Rock Dive",
+    "description": "",
+    "x": -764.23,
+    "y": 4371.33
+  },
+  {
+    "poi_id": 13069,
+    "title": "Spaceship Part",
+    "description": "Cassidy Creek - Under the train bridge on an island in the river between the big waterfall and sloped rapids.",
+    "x": -530.09,
+    "y": 4470.17
+  },
+  {
+    "poi_id": 13088,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": -514.6,
+    "y": 4461.15
+  },
+  {
+    "poi_id": 13466,
+    "title": "Parachute",
+    "description": "On railroad bridge",
+    "x": -514.6,
+    "y": 4450.79
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "poi_id": 12748,
+    "title": "The Fall of the Alamo",
+    "description": "",
+    "x": 2567.94,
+    "y": 4987.57
+  },
+  {
+    "poi_id": 12699,
+    "title": "Triathlon #2",
+    "description": "Unlocks after participating in [Triathlon #1](https://gta-5-map.com?locationIds=12610).",
+    "x": 2457.62,
+    "y": 4357.68
+  },
+  {
+    "poi_id": 13268,
+    "title": "Arrests 1",
+    "description": "**Available to all characters.**\n\nA police officer is chasing a criminal. \n\n- Help the criminal by killing the police officer for a $250 reward and a 3 star wanted level.\n\n**OR**\n\n- Help the police officer by using a stun gun on the criminal.",
+    "x": 2494.58,
+    "y": 4940.39
+  },
+  {
+    "poi_id": 13617,
+    "title": "Hitch Lift 3",
+    "description": "**Available to all characters.**\n\nA woman asks you to take her to her boyfriend in Vinewood Hills. This will lead to a fight with her boyfriend and a guard, but you get 5 points added to your driving ability.\n\nIf you're playing as Trevor, you can deliver her to the Altruist Camp instead for a cash reward.",
+    "x": 2784.02,
+    "y": 4406.57
+  },
+  {
+    "poi_id": 13363,
+    "title": "Maude - Special Bonds",
+    "description": "**Character:** Trevor\n\n**Gold Medal Requirements:**\n- None\n\n\nMaude will provide you with the following Bail Bond Missions. Capture the targets alive for a better reward.\n- [Bail Bond Target #1](https://gta-5-map.com?locationIds=471187)\n- [Bail Bond Target #2](https://gta-5-map.com?locationIds=471188)\n- [Bail Bond Target #3](https://gta-5-map.com?locationIds=471189)\n- [Bail Bond Target #4](https://gta-5-map.com?locationIds=12890)",
+    "x": 2697.58,
+    "y": 4123.47
+  },
+  {
+    "poi_id": 12697,
+    "title": "Property: McKenzie Field Hangar",
+    "description": "- Cost: $150,000\r\n- Characters: Trevor\r\n- Income: $5,000 / ground shipment | $7,000 / air shipment\r\n\r\nThis property allows for Trevor to complete drug trafficking missions, either by air or land. Air shipments are worth considerably more than ground shipments, but can prove to be quite tricky.",
+    "x": 2148.29,
+    "y": 4804.52
+  },
+  {
+    "poi_id": 12881,
+    "title": "Spaceship Part",
+    "description": "Spaceship Part can be found in **Grapeseed**. The part is hidden out in the open near a cowshed on the ranch.",
+    "x": 2483.21,
+    "y": 4798.83
+  },
+  {
+    "poi_id": 13090,
+    "title": "Under the Bridge",
+    "description": "Helicopter recommended (but not a Maverick, as it's too big.)",
+    "x": 2687.35,
+    "y": 4895.48
+  },
+  {
+    "poi_id": 13091,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 2851.11,
+    "y": 4995.53
+  },
+  {
+    "poi_id": 13154,
+    "title": "Health Pack",
+    "description": "Near some wooden pallets and blue barrels next to the building.",
+    "x": 2465.12,
+    "y": 5041.65
+  },
+  {
+    "poi_id": 13155,
+    "title": "Health Pack",
+    "description": "",
+    "x": 2515.87,
+    "y": 5006.4
+  },
+  {
+    "poi_id": 13085,
+    "title": "BF Injection",
+    "description": "the VW-Buggy",
+    "x": 2113.6,
+    "y": 4795.99
+  },
+  {
+    "poi_id": 13573,
+    "title": "quad spawn",
+    "description": "",
+    "x": 2590.11,
+    "y": 4730.05
+  },
+  {
+    "poi_id": 13819,
+    "title": "Ratloader",
+    "description": "",
+    "x": 2268.84,
+    "y": 5055.22
+  },
+  {
+    "poi_id": 13871,
+    "title": "Helicopter Pad",
+    "description": "Random helicopters spawn here.",
+    "x": 2118.72,
+    "y": 4836.71
+  },
+  {
+    "poi_id": 13959,
+    "title": "Police Motorbike",
+    "description": "A police motorbike will be spawn until 11:00 / 20:00 .",
+    "x": 2786.16,
+    "y": 4440.11
+  },
+  {
+    "poi_id": 12994,
+    "title": "Sawed-Off Shotgun",
+    "description": "Next to a door and some train tracks.\n\nVery powerful Shotgun variant with low range, fire-rate and accuracy.\n\n**Features:**\n\n- Can be used in vehicle combat\n\n**Upgrades:**\n\n- None.\n\n**Customization:** \n\n- Tinted (black)\n- Army\n- LSPD",
+    "x": 2968.25,
+    "y": 4666.94
+  },
+  {
+    "poi_id": 12828,
+    "title": "O'Neill Brothers' Farm",
+    "description": "",
+    "x": 2463.74,
+    "y": 5005.67
+  },
+  {
+    "poi_id": 13291,
+    "title": "Cow Farm (Strength Training) ",
+    "description": "4 Kicks kill a cow, Kill 5 Cows to increase strength 1%. Run from cow to cow to build stamina, but don't bother chasing any of the cows that run away, they respawn pretty fast",
+    "x": 2463.31,
+    "y": 4798.83
+  },
+  {
+    "poi_id": 14357,
+    "title": "MacKenzie Airfield",
+    "description": "",
+    "x": 2149.43,
+    "y": 4840.9
+  }
+]

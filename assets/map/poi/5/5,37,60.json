@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 14288,
+    "title": "Peyote",
+    "description": "To the right of the plane wreck close to the pink corals near the rock arch.",
+    "x": -802.32,
+    "y": 6663.45
+  },
+  {
+    "poi_id": 13578,
+    "title": "Submarine Part #4",
+    "description": "Purchase the **Sonar Collections Dock** to start the hunt!",
+    "x": -899.56,
+    "y": 6741.33
+  },
+  {
+    "poi_id": 13579,
+    "title": "Submarine Part #3",
+    "description": "",
+    "x": -890.46,
+    "y": 6692.44
+  },
+  {
+    "poi_id": 13580,
+    "title": "Submarine Part #5",
+    "description": "On the ocean floor in front of a detached airplane tail",
+    "x": -976.89,
+    "y": 6769.76
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 13893,
+    "title": "Logistics WhareHouse",
+    "description": "",
+    "x": 162.96,
+    "y": -3234.54
+  },
+  {
+    "poi_id": 13868,
+    "title": "Helicopter",
+    "description": "",
+    "x": 228.6,
+    "y": -3293.1
+  },
+  {
+    "poi_id": 84694,
+    "title": "Bugstars Equipment",
+    "description": "**Prerequisite:** Choose the Smart Approach to the Jewel Heist.\n\n**Gold Medal Requirements:**\n- Sneaky Pest - Steal the Bugstars van without being detected\n\n**Next Mission:** [BZ Gas Grenades](https://gta-5-map.com?locationIds=84693) / [The Jewel Store Job](https://gta-5-map.com?locationIds=13967)",
+    "x": 145.58,
+    "y": -3120.64
+  },
+  {
+    "poi_id": 13192,
+    "title": "Stunt Jump #35",
+    "description": "Use trailer ramp to jump onto the roof of the warehouse.\n\nDon't take the ramp too fast and be careful of A/C units and vents on the roof when landing.\n\n**Preferred Vehicle:** Bike",
+    "x": 123.97,
+    "y": -3181.71
+  }
+]

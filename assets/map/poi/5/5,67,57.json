@@ -1,0 +1,37 @@
+[
+  {
+    "poi_id": 12623,
+    "title": "Lookout Point",
+    "description": "",
+    "x": -1668.34,
+    "y": -995.44
+  },
+  {
+    "poi_id": 85422,
+    "title": "Del Perro Police Station",
+    "description": "",
+    "x": -1573.02,
+    "y": -964.03
+  },
+  {
+    "poi_id": 13722,
+    "title": "Jesse",
+    "description": "Drops $12 in reference to the 12 disciples.",
+    "x": -1616.88,
+    "y": -970.85
+  },
+  {
+    "poi_id": 13828,
+    "title": "Parked Police Car",
+    "description": "**Not 100%, but most of the time a police car will be sitting right where you turn to the pier parking lot**",
+    "x": -1595.02,
+    "y": -933.81
+  },
+  {
+    "poi_id": 13499,
+    "title": "Del Perro Beach",
+    "description": "",
+    "x": -1758.19,
+    "y": -815.21
+  }
+]

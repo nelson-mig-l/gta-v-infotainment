@@ -1,0 +1,128 @@
+[
+  {
+    "poi_id": 13243,
+    "title": "Darnell Bros Textile Factory",
+    "description": "Lester's Garment Factory",
+    "x": 731.84,
+    "y": -968.29
+  },
+  {
+    "poi_id": 14113,
+    "title": "Casey's Diner",
+    "description": "",
+    "x": 812.01,
+    "y": -734.69
+  },
+  {
+    "poi_id": 13966,
+    "title": "Casing the Jewel Store",
+    "description": "**Gold Medal Requirements:**\n- Time - Complete within 8:00\n- Picture Perfect - Capture all 3 security features in one picture\n\n**Next Mission:** \n- [Bugstars Equipment](https://gta-5-map.com?locationIds=84694) and [BZ Gas Grenades](https://gta-5-map.com?locationIds=84693) (Smart Approach)\n- [Carbine Rifles](https://gta-5-map.com?locationIds=84692) (Loud Approach)",
+    "x": 660.97,
+    "y": -905.89
+  },
+  {
+    "poi_id": 13967,
+    "title": "The Jewel Store Job",
+    "description": "**Gold Medal Requirements:**\n- Quick Grab - Steal the jewelry within 50 seconds\n- Protégé Protected - Protect Franklin during the LS River chase\n- Clean Sweep - Steal the jewelry from all 20 glass cabinets\n\n**Next Mission:** [Mr. Philips](https://gta-5-map.com?locationIds=13964)",
+    "x": 693.95,
+    "y": -905.89
+  },
+  {
+    "poi_id": 84692,
+    "title": "Carbine Rifles",
+    "description": "**Prerequisite:** Choose the Loud Approach to the Jewel Heist.\n\n**Gold Medal Requirements:**\n- Swift Getaway- Lose the wanted level within 2:00\n\n**Next Mission:** [The Jewel Store Job](https://gta-5-map.com?locationIds=13967)",
+    "x": 761.89,
+    "y": -644.5
+  },
+  {
+    "poi_id": 471605,
+    "title": "Cleaning out the Bureau",
+    "description": "**Gold Medal Requirements:**\n- Eagle Eye - Check all license plates\n- He Missed a Spot - Follow the janitor without being spotted\n- Time - Complete within 9:00\n\n**Next Mission:** [Architect's Plans](https://gta-5-map.com?locationIds=471606)",
+    "x": 660.4,
+    "y": -942.85
+  },
+  {
+    "poi_id": 471608,
+    "title": "The Bureau Raid",
+    "description": "**Gold Medal Requirements:** (Fire Crew)\n- Time - Complete within 18:00\n- Out of Breath - Escape with 40% oxygen remaining\n- You Missed a Spot - Complete the mopping section within 03:00\n- Abseiler - Abseil down the elevator shaft within 30 seconds\n\n**Gold Medal Requirements:** (Rooftop)\n- No Innocents: Don't kill any innocent civilians\n- Headshots: Kill 20 enemies with a headshot\n- Accuracy: Finish with a shooting accuracy of at least 70%\n- Perfect Drop: Land perfectly on the main section of the roof\n- Hacker: Hack the system within 45 seconds\n- Time: Complete within 19:00\n\n**Next Mission:** [The Wrap Up](https://gta-5-map.com?locationIds=469547)",
+    "x": 696.51,
+    "y": -944.13
+  },
+  {
+    "poi_id": 309681,
+    "title": "Security Van 10",
+    "description": "**Available to all characters.**",
+    "x": 825.23,
+    "y": -717.28
+  },
+  {
+    "poi_id": 14336,
+    "title": "Mosaic",
+    "description": "On a graffitied rail boxcar.",
+    "x": 578.87,
+    "y": -543.45
+  },
+  {
+    "poi_id": 13185,
+    "title": "Stunt Jump #24",
+    "description": "Jump from the ramp on the right side of the road and land on the **flood control drain.**\n\n- **Preferred Vehicle:** Any",
+    "x": 580.01,
+    "y": -578.94
+  },
+  {
+    "poi_id": 13110,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 622.58,
+    "y": -608.84
+  },
+  {
+    "poi_id": 13111,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 599.84,
+    "y": -854.44
+  },
+  {
+    "poi_id": 13114,
+    "title": "Under the Bridge",
+    "description": "Right side under the overpass.",
+    "x": 1009.25,
+    "y": -845.34
+  },
+  {
+    "poi_id": 13444,
+    "title": "Muscle: Albany Buccaneer",
+    "description": "",
+    "x": 759.75,
+    "y": -1002.93
+  },
+  {
+    "poi_id": 13728,
+    "title": "Imponte Ruiner Online",
+    "description": "",
+    "x": 844.39,
+    "y": -802.07
+  },
+  {
+    "poi_id": 13259,
+    "title": "Jerry Can",
+    "description": "Between pumps at the gas station.\r\n\r\nCan of gasoline that can be used to leave a flammable trail. \r\n\r\n- Ignited by gunshot or Molotov Cocktail.\r\n- Will ignite other objects in its path.",
+    "x": 834.76,
+    "y": -1016.47
+  },
+  {
+    "poi_id": 14017,
+    "title": "Grenade Launcher",
+    "description": "On top of one of the bridge's arches.\n\n- 10 Rounds\r\n- Semi-Automatic\r\n\r\n**Upgrades:** \r\n\r\n- Grip\r\n- Flashlight\r\n- Scope\r\n\r\n**Customization:**\r\n\r\n- Tinted (black)\r\n- Army\r\n- LSPD",
+    "x": 557.27,
+    "y": -821.47
+  },
+  {
+    "poi_id": 13853,
+    "title": "Railway Station",
+    "description": "Street Level Railway Station",
+    "x": 535.09,
+    "y": -872.63
+  }
+]

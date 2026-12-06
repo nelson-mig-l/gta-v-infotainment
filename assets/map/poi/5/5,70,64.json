@@ -1,0 +1,58 @@
+[
+  {
+    "poi_id": 12667,
+    "title": "Barber",
+    "description": "",
+    "x": 146.72,
+    "y": -1723.16
+  },
+  {
+    "poi_id": 13647,
+    "title": "Davis Fire Dept.",
+    "description": "",
+    "x": 217.8,
+    "y": -1649.25
+  },
+  {
+    "poi_id": 14053,
+    "title": "Bishop's Chicken",
+    "description": "",
+    "x": 184.25,
+    "y": -1623.1
+  },
+  {
+    "poi_id": 309676,
+    "title": "Getaway Driver",
+    "description": "**Available to all characters.**\n\nBe ready for a 2-star wanted level when the thieves get into your car. Unlocks [Patrick \"Packie\" McReary](https://gta-5-map.com?locationIds=13241) for future heists.",
+    "x": 68.59,
+    "y": -1560.03
+  },
+  {
+    "poi_id": 13042,
+    "title": "Letter Scrap",
+    "description": "On top of the dumpster in the parking lot of the Mega Mall at the corner of Davis and Carson.",
+    "x": 10.82,
+    "y": -1741.36
+  },
+  {
+    "poi_id": 12955,
+    "title": "Emergency: Fire Truck",
+    "description": "",
+    "x": 224.62,
+    "y": -1639.59
+  },
+  {
+    "poi_id": 469599,
+    "title": "Molotov",
+    "description": "On the ground near a garage door.",
+    "x": 230.29,
+    "y": -1757.05
+  },
+  {
+    "poi_id": 13855,
+    "title": "Railway Station",
+    "description": "Davis Railway Station; Underground",
+    "x": 89.29,
+    "y": -1700.42
+  }
+]

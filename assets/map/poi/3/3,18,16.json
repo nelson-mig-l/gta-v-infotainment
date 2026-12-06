@@ -1,0 +1,408 @@
+[
+  {
+    "poi_id": 12670,
+    "title": "Ammu-Nation",
+    "description": "**10% Discount:** Successfully complete all Bronze Gun Range Challenges.\r\n\r\n**15% Discount:** Successfully complete all Silver Gun Range Challenges.\r\n\r\n**25% Discount:** Successfully complete all Gold Gun Range Challenges.\r\n\r\n*Note:* Discounts attached to character.",
+    "x": 818.84,
+    "y": -2167.76
+  },
+  {
+    "poi_id": 13577,
+    "title": "lot",
+    "description": "",
+    "x": 35.84,
+    "y": -2728.34
+  },
+  {
+    "poi_id": 12731,
+    "title": "Los Santos",
+    "description": "**Sea Race**",
+    "x": 656.21,
+    "y": -2104.08
+  },
+  {
+    "poi_id": 12732,
+    "title": "Shooting Range",
+    "description": "",
+    "x": 823.38,
+    "y": -2216.65
+  },
+  {
+    "poi_id": 85172,
+    "title": "By the Book",
+    "description": "**Gold Medal Requirements:**\n- Don't Stop Me Now - Complete without Mr K's heart stopping\n- Electrocutioner - Electrocute Mr K\n- The Tooth Hurts - Pull out Mr K's tooth\n- Wrenched - Hit Mr K with the wrench\n- It's Legal! - Use waterboarding on Mr K\n\n**Next Mission:** [Scouting the Port](https://gta-5-map.com?locationIds=13988)",
+    "x": 134.78,
+    "y": -2197.32
+  },
+  {
+    "poi_id": 13322,
+    "title": "Security Van 9",
+    "description": "**Available to all characters.**",
+    "x": 868.31,
+    "y": -2073.95
+  },
+  {
+    "poi_id": 12905,
+    "title": "Hidden Package #7",
+    "description": "Hidden Package Briefcase $7500.\r\n\r\n\r\n**Bug:** Recently, hidden packages haven't been appearing properly. If you don't see it, quick save and re-load the game and it will be there.\r\n\r\n**Tip**: Best way to collect packages is with the Nagasaki Dinghy, which has scuba equipment. Simply search for \"Dinghy\" using the search feature.",
+    "x": 267.84,
+    "y": -2283.17
+  },
+  {
+    "poi_id": 13044,
+    "title": "Letter Scrap",
+    "description": "Located on a service platform on the West side of the train tunnel beneath Popular Street, just down the way from an entrance to the South by the water.\n\nThe tunnel may be entered a short distance away with a car.",
+    "x": 753.44,
+    "y": -2321.27
+  },
+  {
+    "poi_id": 12842,
+    "title": "Spaceship Part",
+    "description": "Located behind one of the sculptures, on the base. It will be on the right side when going through the entrance.\n\n**Recommended Vehicle:** Foot, Car",
+    "x": 378.72,
+    "y": -2116.54
+  },
+  {
+    "poi_id": 13358,
+    "title": "Spaceship Part",
+    "description": "Found on top, center, of the black pipe running between the top of the two dome-like LS State Gas Company \"Coke Storage\" containers.",
+    "x": 349.15,
+    "y": -2769.28
+  },
+  {
+    "poi_id": 12818,
+    "title": "Stunt Jump #31",
+    "description": "Use a broken concrete ramp to jump west across Buccaneer Way.\n\nStop as soon as you land so you don't die running into barriers and other objects.\n\n**Preferred Vehicle:** Fast Car / Fully Tuned Bike",
+    "x": 807.46,
+    "y": -2921.65
+  },
+  {
+    "poi_id": 12965,
+    "title": "Stunt Jump #34",
+    "description": "Use trailer ramp to jump across the canal.\n\nStop as soon as you land so you don't run into the trailers or building.\n\n**Preferred Vehicle:** Bike",
+    "x": 118.29,
+    "y": -2825.0
+  },
+  {
+    "poi_id": 13183,
+    "title": "Stunt Jump #22",
+    "description": "Use a broken concrete ramp to jump over the outlet of the LS Storm Drain.",
+    "x": 96.11,
+    "y": -2190.17
+  },
+  {
+    "poi_id": 13191,
+    "title": "Stunt Jump #33",
+    "description": "Use gravel mound to jump East across Buccaneer Way.\n\nStop as soon as you land so you don't die running into barriers and other objects.\n\n**Preferred Vehicle:** Fast Car / Fully Tuned Bike",
+    "x": 651.66,
+    "y": -3016.83
+  },
+  {
+    "poi_id": 13193,
+    "title": "Stunt Jump #36",
+    "description": "Use trailer ramp to jump onto the roof of the warehouse.\n\nTake the ramp as fast as possible or you will slam into the side of the building.\n\n*NOTE: This can be a glitchy jump and not always mark as completed, even when you land on the roof cleanly. Keep trying until you get the completion notice.*\n\n\n**Preferred Vehicle:** Fast Car / Fully Tuned Bike",
+    "x": 126.25,
+    "y": -2973.63
+  },
+  {
+    "poi_id": 13194,
+    "title": "Stunt Jump #37",
+    "description": "Use trailer ramp to jump onto the La Puerta/Elysian Fields Freeway ramp.\n\nTake the trailer ramp as fast as possible or you won't clear the side of the freeway. When using a bike, stop quick after landing so you don't die in traffic.\n\n*NOTE: The wheels MUST touch the asphalt first - the freeway side barriers don't count.*\n\n- **Preferred Vehicle:** Fast Car / Fully Tuned Bike",
+    "x": 181.4,
+    "y": -2779.18
+  },
+  {
+    "poi_id": 13195,
+    "title": "Stunt Jump #38",
+    "description": "Use trailer ramp to jump onto the roof of the warehouse.\n\nDon't take the ramp too fast, and be careful of A/C units and vents on the roof when landing.\n\n*NOTE: Clear the construction cones in front of the ramp before attempting jump.*\n\n\n**Preferred Vehicle:** Bike",
+    "x": 175.72,
+    "y": -2956.57
+  },
+  {
+    "poi_id": 13196,
+    "title": "Stunt Jump #39",
+    "description": "Use ramp on East side of building to jump NorthWest over the building.\n\nYou only have to clear the building and land on the road on the other side of the building. Don't go too fast on this jump.\n\n**Preferred Vehicle:** Bike",
+    "x": 299.68,
+    "y": -2933.83
+  },
+  {
+    "poi_id": 13197,
+    "title": "Stunt Jump #40",
+    "description": "Use ramp between railroad tracks (to the North) and La Puerta/Elysian Fields freeway (to the South) to jump across the canal.\n\n\n**Preferred Vehicle:** Fast Car / Fully Tuned Bike",
+    "x": 365.64,
+    "y": -2634.77
+  },
+  {
+    "poi_id": 13206,
+    "title": "Stunt Jump #50",
+    "description": "Use dirt mound next to the Southern edge of Chum Street ramp and in front of some shipping containers to jump onto Chum Street water overpass.\n\n\n**Preferred Vehicle:** Any",
+    "x": 365.07,
+    "y": -2531.63
+  },
+  {
+    "poi_id": 13588,
+    "title": "Submarine Part #14",
+    "description": "Located under the dock, behind the yellow ladder.",
+    "x": 198.46,
+    "y": -2293.41
+  },
+  {
+    "poi_id": 13589,
+    "title": "Submarine Part #19",
+    "description": "Located under the highway overpass/bridge. Next to what appears to be a sunken crane arm or other trussed member.",
+    "x": 585.7,
+    "y": -2473.07
+  },
+  {
+    "poi_id": 13590,
+    "title": "Submarine Part #18",
+    "description": "Located up the canal, among steel beam wreckage next to the Ski-Doo races.",
+    "x": 631.19,
+    "y": -2150.13
+  },
+  {
+    "poi_id": 13591,
+    "title": "Submarine Part #20",
+    "description": "",
+    "x": 809.74,
+    "y": -2868.77
+  },
+  {
+    "poi_id": 13592,
+    "title": "Submarine Part #21",
+    "description": "",
+    "x": 962.13,
+    "y": -2849.44
+  },
+  {
+    "poi_id": 13118,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 629.41,
+    "y": -2062.01
+  },
+  {
+    "poi_id": 13119,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 359.31,
+    "y": -2318.99
+  },
+  {
+    "poi_id": 13120,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 225.11,
+    "y": -2325.81
+  },
+  {
+    "poi_id": 13122,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 825.58,
+    "y": -2637.38
+  },
+  {
+    "poi_id": 13123,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 739.15,
+    "y": -2599.85
+  },
+  {
+    "poi_id": 13124,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 677.74,
+    "y": -2596.44
+  },
+  {
+    "poi_id": 13125,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 595.86,
+    "y": -2513.43
+  },
+  {
+    "poi_id": 13126,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 67.03,
+    "y": -2051.78
+  },
+  {
+    "poi_id": 13341,
+    "title": "Jerome",
+    "description": "",
+    "x": 457.83,
+    "y": -2066.2
+  },
+  {
+    "poi_id": 12894,
+    "title": "Body Armor",
+    "description": "In the water in the middle of the sunken barge.",
+    "x": 257.6,
+    "y": -2317.14
+  },
+  {
+    "poi_id": 13343,
+    "title": "Body Armor",
+    "description": "In the middle of the unfinished silo",
+    "x": 477.66,
+    "y": -2656.55
+  },
+  {
+    "poi_id": 13350,
+    "title": "Health Pack",
+    "description": "On the south side of the sunken barge under water, dive deep.",
+    "x": 249.64,
+    "y": -2303.07
+  },
+  {
+    "poi_id": 13668,
+    "title": "health pack",
+    "description": "",
+    "x": 155.67,
+    "y": -3015.46
+  },
+  {
+    "poi_id": 13429,
+    "title": "Vapid Bobcat XL",
+    "description": "",
+    "x": 219.82,
+    "y": -2931.49
+  },
+  {
+    "poi_id": 13430,
+    "title": "Commercial: JoBuilt Phantom",
+    "description": "",
+    "x": 580.33,
+    "y": -3033.63
+  },
+  {
+    "poi_id": 13431,
+    "title": "Commercial: JoBuilt Hauler",
+    "description": "",
+    "x": 856.69,
+    "y": -2992.7
+  },
+  {
+    "poi_id": 13432,
+    "title": "Sedan: Vapid Stanier",
+    "description": "",
+    "x": 797.55,
+    "y": -2967.68
+  },
+  {
+    "poi_id": 13434,
+    "title": "Industrial: JoBuilt Rubble",
+    "description": "",
+    "x": 410.18,
+    "y": -2499.95
+  },
+  {
+    "poi_id": 13435,
+    "title": "Utility: Docktug",
+    "description": "",
+    "x": 607.74,
+    "y": -2498.26
+  },
+  {
+    "poi_id": 13436,
+    "title": "Commercial: MTL Pounder",
+    "description": "",
+    "x": 736.25,
+    "y": -2374.24
+  },
+  {
+    "poi_id": 13437,
+    "title": "Commercial: MTL Packer",
+    "description": "",
+    "x": 801.69,
+    "y": -2064.95
+  },
+  {
+    "poi_id": 13768,
+    "title": "Bobcat",
+    "description": "",
+    "x": 219.82,
+    "y": -2931.49
+  },
+  {
+    "poi_id": 13769,
+    "title": "stainer",
+    "description": "",
+    "x": 797.55,
+    "y": -2967.68
+  },
+  {
+    "poi_id": 13904,
+    "title": "Vapid Benson",
+    "description": "[Online]",
+    "x": 538.5,
+    "y": -3039.91
+  },
+  {
+    "poi_id": 14075,
+    "title": "Big Rigs & BGG Trailers",
+    "description": "",
+    "x": 333.23,
+    "y": -2665.8
+  },
+  {
+    "poi_id": 14171,
+    "title": "Security Patrol Vehicle",
+    "description": "On the Docks, at Night, you may find the Security Vehicle, which is a white Karin Dilettante, but costumized by Merryweather.\r\n\r\nThis is a very rare Vehicle.",
+    "x": 431.03,
+    "y": -2805.66
+  },
+  {
+    "poi_id": 12895,
+    "title": "Sub-Machine Gun",
+    "description": "Sub-Machine Gun on the sunken barge.",
+    "x": 272.38,
+    "y": -2334.2
+  },
+  {
+    "poi_id": 12902,
+    "title": "Sticky Bombs",
+    "description": "5 sticky bombs in the water.\r\n\r\n- Attach to **buildings and vehicles**\r\n- Blow doors off **security vans**\r\n- Use them in a **Drive-By**",
+    "x": 241.68,
+    "y": -2295.13
+  },
+  {
+    "poi_id": 13290,
+    "title": "Crowbar",
+    "description": "Close to the hidden package.",
+    "x": 308.78,
+    "y": -2315.37
+  },
+  {
+    "poi_id": 14163,
+    "title": "Grenade",
+    "description": "2 pickups of 5 grenades just south of the sunken barge.",
+    "x": 307.64,
+    "y": -2284.03
+  },
+  {
+    "poi_id": 14164,
+    "title": "Shotgun",
+    "description": "Shotgun almost enclosed to north east of the sunken barge, ",
+    "x": 283.76,
+    "y": -2289.73
+  },
+  {
+    "poi_id": 14034,
+    "title": "Elysian Fields Freeway",
+    "description": "",
+    "x": 825.66,
+    "y": -2630.55
+  },
+  {
+    "poi_id": 471604,
+    "title": "Slaughterhouse",
+    "description": "You'll find Michael here during the [Fresh Meat](https://gta-5-map.com?locationIds=13999) mission.",
+    "x": 968.31,
+    "y": -2170.18
+  }
+]

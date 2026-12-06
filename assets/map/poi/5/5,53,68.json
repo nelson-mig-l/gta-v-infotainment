@@ -1,0 +1,72 @@
+[
+  {
+    "poi_id": 13215,
+    "title": "ATM",
+    "description": "",
+    "x": 1187.88,
+    "y": 2717.0
+  },
+  {
+    "poi_id": 12745,
+    "title": "Los Santos Customs",
+    "description": "",
+    "x": 1155.46,
+    "y": 2679.47
+  },
+  {
+    "poi_id": 12744,
+    "title": "Discount Store",
+    "description": "",
+    "x": 1231.66,
+    "y": 2752.24
+  },
+  {
+    "poi_id": 12784,
+    "title": "Convenience Store",
+    "description": "",
+    "x": 1182.76,
+    "y": 2726.09
+  },
+  {
+    "poi_id": 309687,
+    "title": "Chase Thieves Country 2",
+    "description": "**Available to all characters.**\n\nKill the bikers and return the stolen money or keep it for yourself.",
+    "x": 1267.2,
+    "y": 2759.35
+  },
+  {
+    "poi_id": 471053,
+    "title": "Duel",
+    "description": "**Available to all characters - but only in next-gen versions of the game.**\n\nHere, you'll find a unique armored muscle car - the Duke o' Death. Attempting to steal it triggers an ambush; two large trucks block the road, and as you drive away, you'll be chased by numerous enemies.",
+    "x": 1062.78,
+    "y": 2693.97
+  },
+  {
+    "poi_id": 12746,
+    "title": "Property: Los Santos Customs",
+    "description": "- Cost: $349,000\n- Characters: Franklin\n- Income: $1,600 / week\n\nThis garage does not provide a spectacular weekly income, but it has something more rewarding than that. All car upgrades at this garage are free for Franklin after purchase.",
+    "x": 1191.86,
+    "y": 2659.01
+  },
+  {
+    "poi_id": 928719,
+    "title": "Griff",
+    "description": "",
+    "x": 1242.84,
+    "y": 2717.0
+  },
+  {
+    "poi_id": 13292,
+    "title": "Larry's RV Sales",
+    "description": "Larry's RV Sales is inaccessible.\r\nThe Brute Camper can spawn out front in the parking lot. The number of Campers is random. There is also a random SUV spawn towards the front of the building.",
+    "x": 1243.63,
+    "y": 2726.7
+  },
+  {
+    "poi_id": 13002,
+    "title": "Jerry Can",
+    "description": "Between pumps at the gas station.\n\nCan of gasoline that can be used to leave a flammable trail. \n\n- Ignited by gunshot or Molotov Cocktail.\n- Will ignite other objects in its path.",
+    "x": 1054.82,
+    "y": 2700.51
+  }
+]

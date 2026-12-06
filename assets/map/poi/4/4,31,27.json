@@ -1,0 +1,58 @@
+[
+  {
+    "poi_id": 12868,
+    "title": "ATM",
+    "description": "Inside the building.",
+    "x": -2304.07,
+    "y": 374.72
+  },
+  {
+    "poi_id": 13496,
+    "title": "Kortz Center",
+    "description": "",
+    "x": -2248.35,
+    "y": 296.83
+  },
+  {
+    "poi_id": 469547,
+    "title": "The Wrap Up",
+    "description": "**Gold Medal Requirements:**\n- Time - Complete within 7:00\n- Headshots - Kill 18 enemies with a headshot\n- Buzz Off! - Shoot down the pursuing helicopter\n\n**Next Mission:** [The Ballad of Rocco](https://gta-5-map.com?locationIds=469955)",
+    "x": -2316.21,
+    "y": 433.91
+  },
+  {
+    "poi_id": 12917,
+    "title": "Letter Scrap",
+    "description": "Inside the topiary maze on the south side of the Kortz Center.",
+    "x": -2344.44,
+    "y": 294.55
+  },
+  {
+    "poi_id": 13211,
+    "title": "Health Pack",
+    "description": "On the first floor of Kotz Center (Bell Building), left side. Near a sculpture.",
+    "x": -2277.76,
+    "y": 375.11
+  },
+  {
+    "poi_id": 13240,
+    "title": "Voltic/Infernus/Cheetah/Etc.",
+    "description": "The Coil Voltic, Grotti Infernus, Pegassi Cheetah,  Vapid Bullet, and other exotic/super cars often spawn at this location.",
+    "x": -2343.31,
+    "y": 308.77
+  },
+  {
+    "poi_id": 13752,
+    "title": "Super cars",
+    "description": "",
+    "x": -2343.31,
+    "y": 308.77
+  },
+  {
+    "poi_id": 14001,
+    "title": "Hedge Maze",
+    "description": "",
+    "x": -2286.44,
+    "y": 212.12
+  }
+]

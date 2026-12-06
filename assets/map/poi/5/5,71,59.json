@@ -1,0 +1,51 @@
+[
+  {
+    "poi_id": 12611,
+    "title": "Los Santos Customs",
+    "description": "",
+    "x": -1148.62,
+    "y": -1999.47
+  },
+  {
+    "poi_id": 14314,
+    "title": "Mosaic",
+    "description": "On the top-left corner of a rusty shipping container's back doors. You'll find the container behind the Los Santos Customs building, beneath a crane's claw.",
+    "x": -1169.09,
+    "y": -2040.41
+  },
+  {
+    "poi_id": 14272,
+    "title": "Peyote",
+    "description": "On the side of the bus, between the iron beams and the forklift.",
+    "x": -1164.54,
+    "y": -1996.63
+  },
+  {
+    "poi_id": 13841,
+    "title": "Body Armor",
+    "description": "At the very end of the railed walkway",
+    "x": -1276.06,
+    "y": -1922.29
+  },
+  {
+    "poi_id": 13419,
+    "title": "Albany Washington",
+    "description": "",
+    "x": -1129.16,
+    "y": -1993.35
+  },
+  {
+    "poi_id": 13421,
+    "title": "Dashhound",
+    "description": "",
+    "x": -1058.65,
+    "y": -2043.38
+  },
+  {
+    "poi_id": 14112,
+    "title": "Utility Towtruck",
+    "description": "Large version outside Los Santos Customs.",
+    "x": -1150.42,
+    "y": -1971.71
+  }
+]

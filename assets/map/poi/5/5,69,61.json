@@ -1,0 +1,58 @@
+[
+  {
+    "poi_id": 12621,
+    "title": "Property: Vespucci Helipad",
+    "description": "- Cost: $419,850\r\n- Characters: Franklin, Micheal\r\n- Income: N/A\r\n\r\nThis property grants each character a single helipad for any purchased or stolen helicopters. When standing near the helipad, press RIGHT on the D-pad to select which helicopter to use.",
+    "x": -749.44,
+    "y": -1471.87
+  },
+  {
+    "poi_id": 13189,
+    "title": "Stunt Jump #30",
+    "description": "Jump over the narrow canal.\r\n\r\n- **Preferred Vehicle:** Any",
+    "x": -574.3,
+    "y": -1497.67
+  },
+  {
+    "poi_id": 13130,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": -621.01,
+    "y": -1513.94
+  },
+  {
+    "poi_id": 13131,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": -661.95,
+    "y": -1516.21
+  },
+  {
+    "poi_id": 12877,
+    "title": "Helicopter: Frogger",
+    "description": "Occasionally a Frogger will land at the Vespucci Helipads. Sometimes the pilot will exit and walk away, or it will touch down and take off again.",
+    "x": -761.64,
+    "y": -1478.49
+  },
+  {
+    "poi_id": 13665,
+    "title": "Annihilator Helicopter [O]",
+    "description": "Annihilator Helicopter spawn. (Character level unknown)",
+    "x": -732.95,
+    "y": -1463.91
+  },
+  {
+    "poi_id": 13695,
+    "title": "Boating Pier #1",
+    "description": "",
+    "x": -746.03,
+    "y": -1284.42
+  },
+  {
+    "poi_id": 14216,
+    "title": "Aqueduct Entrance",
+    "description": "",
+    "x": -521.99,
+    "y": -1304.72
+  }
+]

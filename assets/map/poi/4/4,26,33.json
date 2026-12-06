@@ -1,0 +1,65 @@
+[
+  {
+    "poi_id": 13216,
+    "title": "ATM",
+    "description": "",
+    "x": 563.52,
+    "y": 2688.57
+  },
+  {
+    "poi_id": 12742,
+    "title": "Suburban",
+    "description": "",
+    "x": 635.74,
+    "y": 2762.48
+  },
+  {
+    "poi_id": 12783,
+    "title": "Convenience Store",
+    "description": "",
+    "x": 551.58,
+    "y": 2680.61
+  },
+  {
+    "poi_id": 471897,
+    "title": "Mrs. Philips (2) - Damaged Goods",
+    "description": "**Character:** Trevor\n\n**Gold Medal Requirements:**\n- None\n\n_Note: Deludamol vans can be found in numerous spots throughout Los Santos. If you don't find one here, check hospitals._",
+    "x": 592.88,
+    "y": 2745.35
+  },
+  {
+    "poi_id": 14304,
+    "title": "Mosaic",
+    "description": "Back side of the buidling between stacks of wooden pallets",
+    "x": 567.5,
+    "y": 2835.24
+  },
+  {
+    "poi_id": 14292,
+    "title": "Peyote",
+    "description": "Near some cacti.",
+    "x": 518.03,
+    "y": 3044.45
+  },
+  {
+    "poi_id": 12954,
+    "title": "Spaceship Part",
+    "description": "Spaceship part located on ground next to boat (port side).",
+    "x": 868.35,
+    "y": 2887.58
+  },
+  {
+    "poi_id": 1097580,
+    "title": "Duke O'Death",
+    "description": "One of the two locations where you can find the Duke O'Death permanently. By the oil derricks west of the airstrip in Grand Senora Desert.\n\n**Note:** Only appears after completing the [Duel](https://gta-5-map.com?locationIds=471053) random event.",
+    "x": 656.88,
+    "y": 3038.11
+  },
+  {
+    "poi_id": 13000,
+    "title": "Pistol",
+    "description": "On the ground next to a blue dumpster and 'REBEL' sign.\n\n**Features:**\n\n- Clip (12 bullets)\n\n**Upgrades:**\n\n\n\n- Clip (16 bullets) - $387\n- Flashlight\n- Suppressor\n\n**Customization:**\n\n\n\n- Tinted (black)\n- Army\n- LSPD",
+    "x": 743.78,
+    "y": 2610.68
+  }
+]

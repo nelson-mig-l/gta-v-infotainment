@@ -1,0 +1,44 @@
+[
+  {
+    "poi_id": 13470,
+    "title": "Los Santos Country Club",
+    "description": "",
+    "x": -1175.91,
+    "y": 31.33
+  },
+  {
+    "poi_id": 13394,
+    "title": "Nigel (5) - Vinewood Souvenirs - Mark",
+    "description": "**Character:** Trevor\n\nAvailable between 7:00 and 20:00.\n\n**Gold Medal Requirements:**\n- Under Par - Collect the golf club within 30 seconds.\n- Hole in One - Kill Mark with a headshot.\n- Four! - Kill Mark and his 3 security guards.",
+    "x": -1118.48,
+    "y": 36.44
+  },
+  {
+    "poi_id": 13182,
+    "title": "Stunt Jump #21",
+    "description": "Jump the broken bridge over the water. \n\n- **Preferred Vehicle:** Any (even golf cart).\n\n**Note:** Start from the west side or it won't count.",
+    "x": -1070.72,
+    "y": 13.46
+  },
+  {
+    "poi_id": 13410,
+    "title": "Lawn Mower",
+    "description": "Come around sunset (before 21:00) and you'll see a slow lawnmower in the middle of the golf course. The blades don't work.\r\n\r\nYou'll gain 2 stars of notoriety!",
+    "x": -1186.99,
+    "y": 76.09
+  },
+  {
+    "poi_id": 13455,
+    "title": "Sports: Obey 9F",
+    "description": "",
+    "x": -1271.53,
+    "y": 254.66
+  },
+  {
+    "poi_id": 13903,
+    "title": "Golf Club",
+    "description": "Kill or scare one of the golf players to make them drop their golf club.",
+    "x": -1214.58,
+    "y": 23.37
+  }
+]

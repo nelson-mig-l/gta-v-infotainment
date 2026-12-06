@@ -1,0 +1,184 @@
+[
+  {
+    "poi_id": 595903,
+    "title": "ATM",
+    "description": "",
+    "x": -811.49,
+    "y": -1067.5
+  },
+  {
+    "poi_id": 595904,
+    "title": "ATM",
+    "description": "",
+    "x": -522.63,
+    "y": -1218.73
+  },
+  {
+    "poi_id": 595905,
+    "title": "ATM",
+    "description": "",
+    "x": -590.86,
+    "y": -1148.23
+  },
+  {
+    "poi_id": 12626,
+    "title": "Binco Clothing",
+    "description": "",
+    "x": -815.4,
+    "y": -1115.97
+  },
+  {
+    "poi_id": 14066,
+    "title": "Wigwam Burger",
+    "description": "",
+    "x": -852.08,
+    "y": -1137.57
+  },
+  {
+    "poi_id": 12619,
+    "title": "Pacific Tour",
+    "description": "",
+    "x": -837.01,
+    "y": -1268.33
+  },
+  {
+    "poi_id": 12618,
+    "title": "Tennis Courts",
+    "description": "",
+    "x": -927.99,
+    "y": -1239.91
+  },
+  {
+    "poi_id": 13684,
+    "title": "Security Van 4",
+    "description": "**Available to all characters.**",
+    "x": -581.7,
+    "y": -1103.96
+  },
+  {
+    "poi_id": 14348,
+    "title": "Drunk Driver 1",
+    "description": "**Available to all characters.**\n\nIf you're playing as Trevor, you can deliver them to the Altruist Camp for a cash reward.",
+    "x": -933.68,
+    "y": -1289.37
+  },
+  {
+    "poi_id": 471170,
+    "title": "ATM Robbery",
+    "description": "**Available to all characters.**\n\nKill the thief to return their victim's money or keep it for yourself.",
+    "x": -833.31,
+    "y": -1081.0
+  },
+  {
+    "poi_id": 14327,
+    "title": "Mosaic",
+    "description": "Behind a wall near the Puerta Del Sol Marina. The giant shrubbery blocks the way of the mosaic.",
+    "x": -814.26,
+    "y": -1256.39
+  },
+  {
+    "poi_id": 12620,
+    "title": "Property: Puerto del Sol Marina Slip",
+    "description": "- Cost: $75,000\r\n- Characters: Franklin, Michael, Trevor\r\n- Income: N/A\r\n\r\nThis property offers each character a single marina slip to park any purchased or stolen vessels.\r\n\r\nNote: The marina slip functions like hangars or helipads, allowing each character to stow multiple vessels. When standing near the slip, press RIGHT on the D-pad to select which vessel to use.",
+    "x": -830.19,
+    "y": -1341.11
+  },
+  {
+    "poi_id": 12621,
+    "title": "Property: Vespucci Helipad",
+    "description": "- Cost: $419,850\r\n- Characters: Franklin, Micheal\r\n- Income: N/A\r\n\r\nThis property grants each character a single helipad for any purchased or stolen helicopters. When standing near the helipad, press RIGHT on the D-pad to select which helicopter to use.",
+    "x": -749.44,
+    "y": -1471.87
+  },
+  {
+    "poi_id": 12846,
+    "title": "Spaceship Part",
+    "description": "Located on the topmost scaffolding between two vertical billboards next to the Liquor Hole store, at the southeast edge of the Vespucci Canals. Access via a ladder in the back of the store.",
+    "x": -899.56,
+    "y": -1151.34
+  },
+  {
+    "poi_id": 13189,
+    "title": "Stunt Jump #30",
+    "description": "Jump over the narrow canal.\r\n\r\n- **Preferred Vehicle:** Any",
+    "x": -574.3,
+    "y": -1497.67
+  },
+  {
+    "poi_id": 13200,
+    "title": "Stunt Jump #44",
+    "description": "Jump from the ramp and land on the west side of Palomino Avenue.\r\n\r\n- **Preferred Vehicle:** Any",
+    "x": -629.46,
+    "y": -1052.29
+  },
+  {
+    "poi_id": 13130,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": -621.01,
+    "y": -1513.94
+  },
+  {
+    "poi_id": 13131,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": -661.95,
+    "y": -1516.21
+  },
+  {
+    "poi_id": 13977,
+    "title": "Health Pack",
+    "description": "On a tiled walkway, near some railings.",
+    "x": -785.26,
+    "y": -1342.81
+  },
+  {
+    "poi_id": 12877,
+    "title": "Helicopter: Frogger",
+    "description": "Occasionally a Frogger will land at the Vespucci Helipads. Sometimes the pilot will exit and walk away, or it will touch down and take off again.",
+    "x": -761.64,
+    "y": -1478.49
+  },
+  {
+    "poi_id": 13418,
+    "title": "Dinka Marquis",
+    "description": "",
+    "x": -862.24,
+    "y": -1486.22
+  },
+  {
+    "poi_id": 13665,
+    "title": "Annihilator Helicopter [O]",
+    "description": "Annihilator Helicopter spawn. (Character level unknown)",
+    "x": -732.95,
+    "y": -1463.91
+  },
+  {
+    "poi_id": 14167,
+    "title": "Boat trailer",
+    "description": "Towable trailer spawns here",
+    "x": -772.23,
+    "y": -1502.65
+  },
+  {
+    "poi_id": 13695,
+    "title": "Boating Pier #1",
+    "description": "",
+    "x": -746.03,
+    "y": -1284.42
+  },
+  {
+    "poi_id": 13848,
+    "title": "Puerto Delsol Railway Station",
+    "description": "Railway Station; Underground",
+    "x": -549.85,
+    "y": -1269.47
+  },
+  {
+    "poi_id": 14216,
+    "title": "Aqueduct Entrance",
+    "description": "",
+    "x": -521.99,
+    "y": -1304.72
+  }
+]

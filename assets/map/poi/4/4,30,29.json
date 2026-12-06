@@ -1,0 +1,93 @@
+[
+  {
+    "poi_id": 13953,
+    "title": "Rehab",
+    "description": "",
+    "x": -1497.06,
+    "y": 838.6
+  },
+  {
+    "poi_id": 14040,
+    "title": "Martin Madrazo's House",
+    "description": "",
+    "x": -1025.23,
+    "y": 698.21
+  },
+  {
+    "poi_id": 13730,
+    "title": "Lookout Point",
+    "description": "",
+    "x": -1375.69,
+    "y": 747.55
+  },
+  {
+    "poi_id": 14068,
+    "title": "Lookout Point",
+    "description": "",
+    "x": -1176.1,
+    "y": 936.98
+  },
+  {
+    "poi_id": 13618,
+    "title": "Snatched",
+    "description": "**Available to all characters.**\n\nA woman is being dragged into a van by two kidnappers. Shoot the tires and then kill the two men without hurting the woman. Drive her home and fight off more attackers on the way.\n\nIf you're playing as Trevor, you can take her to the Altruist Camp for a cash reward.",
+    "x": -1075.27,
+    "y": 603.83
+  },
+  {
+    "poi_id": 471220,
+    "title": "Nigel (1) - Nigel and Mrs. Thornhill",
+    "description": "**Character:** Trevor\n\n**Gold Medal Requirements:**\n- None",
+    "x": -1120.19,
+    "y": 821.29
+  },
+  {
+    "poi_id": 14277,
+    "title": "Peyote",
+    "description": "In front of a drainage pipe.",
+    "x": -1043.99,
+    "y": 918.79
+  },
+  {
+    "poi_id": 13288,
+    "title": "Real Estate - Lenny Avery #7",
+    "description": "",
+    "x": -1368.11,
+    "y": 630.55
+  },
+  {
+    "poi_id": 13362,
+    "title": "Real Estate - Lenny Avery #9",
+    "description": "",
+    "x": -1105.4,
+    "y": 605.54
+  },
+  {
+    "poi_id": 12855,
+    "title": "Spaceship Part",
+    "description": "Located next to a tree in front of the main house of the drug recovery facility.",
+    "x": -1503.37,
+    "y": 877.29
+  },
+  {
+    "poi_id": 13575,
+    "title": "Health Pack",
+    "description": "Located next door to Professor W. BURTON's main drug recovery center home.",
+    "x": -1484.03,
+    "y": 876.34
+  },
+  {
+    "poi_id": 469597,
+    "title": "Pistol",
+    "description": "On top of a cargo crate by the roadside.",
+    "x": -1090.34,
+    "y": 698.21
+  },
+  {
+    "poi_id": 469598,
+    "title": "Pistol",
+    "description": "In front of the storm drain.",
+    "x": -1096.52,
+    "y": 868.72
+  }
+]

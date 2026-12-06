@@ -1,0 +1,23 @@
+.freebuff
+.idea
+.env
+
+*.bat
+*.log
+
+local.properties
+
+target
+
+__pycache__
+
+android/.gradle
+android/build
+android/app/build
+
+# gtaDb.org map tiles, fetched with fetch_map_tiles.py
+/assets/map/hybrid
+/assets/map/radar
+/assets/map/roadmap
+/assets/map/satellite
+/assets/map/terrain

@@ -1,0 +1,44 @@
+[
+  {
+    "poi_id": 14082,
+    "title": "Prosperity Street Promenade",
+    "description": "Shopping Center in Del Perro. \n\nHome to Entertainment: \n- Astro Theaters\n- Dionysia Theaters. \n\nEating Establishments:\n- Al Dente's\n- The Fish Net\n- Lettuce Be\n- Nutsaki\n- Taco Bomb. \n\nShopping: \n- Alphabetz\n- Derriere\n- DidierSachs\n- Double Denim\n- Heroin Chic\n- Lârs&Elbö\n- Lézard\n- Miss T\n- Peckerwood\n- Pharaoh\n- Ranch Jeans\n- Scarper\n- Spines Bookstore\n- [Suburban](https://gta-5-map.com?locationIds=12625)\n- White Widow\n- UniversalUniform\n- ZiP \n\nBased on real-life shopping center, Third Street Promenade, in Santa Monica, CA.",
+    "x": -1253.25,
+    "y": -751.82
+  },
+  {
+    "poi_id": 14110,
+    "title": "Del Perro Car Park",
+    "description": "",
+    "x": -1224.81,
+    "y": -643.94
+  },
+  {
+    "poi_id": 12625,
+    "title": "Suburban",
+    "description": "",
+    "x": -1208.89,
+    "y": -752.11
+  },
+  {
+    "poi_id": 12849,
+    "title": "Spaceship Part",
+    "description": "In the back lot of the Richards Majestic Movie Studio, just NorthEast of the Stage 13/14 building. Part is on the third floor roof (fourth floor balcony) of one of the Spanish villas, next to a pile of lumber, accessible via stairway most of the way and a wall climb for the last portion.\n\n*Note: If you have not completed certain missions, you will get a 2 Star wanted level for entering the lot.*\n\n\n**Recommended Vehicle:** Foot",
+    "x": -1182.74,
+    "y": -519.58
+  },
+  {
+    "poi_id": 13416,
+    "title": "Shitzu Vader",
+    "description": "",
+    "x": -1227.09,
+    "y": -697.53
+  },
+  {
+    "poi_id": 14022,
+    "title": "Rockford Hills Drive",
+    "description": "Street",
+    "x": -1248.49,
+    "y": -558.24
+  }
+]

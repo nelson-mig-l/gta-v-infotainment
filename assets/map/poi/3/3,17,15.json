@@ -1,0 +1,485 @@
+[
+  {
+    "poi_id": 13212,
+    "title": "ATM",
+    "description": "Near [Limited LTD Gasoline](https://gta-5-map.com?locationIds=12795)",
+    "x": -47.75,
+    "y": -1788.54
+  },
+  {
+    "poi_id": 595903,
+    "title": "ATM",
+    "description": "",
+    "x": -811.49,
+    "y": -1067.5
+  },
+  {
+    "poi_id": 595904,
+    "title": "ATM",
+    "description": "",
+    "x": -522.63,
+    "y": -1218.73
+  },
+  {
+    "poi_id": 595905,
+    "title": "ATM",
+    "description": "",
+    "x": -590.86,
+    "y": -1148.23
+  },
+  {
+    "poi_id": 13337,
+    "title": "Southern Tile",
+    "description": "General Building",
+    "x": -241.66,
+    "y": -1321.9
+  },
+  {
+    "poi_id": 13509,
+    "title": "Denise & Franklin's House",
+    "description": "Franklin's first safehouse in story mode.",
+    "x": -23.02,
+    "y": -1446.82
+  },
+  {
+    "poi_id": 13739,
+    "title": "Mors Mutual Insurance",
+    "description": "",
+    "x": -217.2,
+    "y": -1157.82
+  },
+  {
+    "poi_id": 14052,
+    "title": "Banner Hotel and Spa",
+    "description": "",
+    "x": -307.62,
+    "y": -1049.45
+  },
+  {
+    "poi_id": 12626,
+    "title": "Binco Clothing",
+    "description": "",
+    "x": -815.4,
+    "y": -1115.97
+  },
+  {
+    "poi_id": 12961,
+    "title": "Cluckin' Bell",
+    "description": "A Cluckin' Bell Fast food shack. Kill the waitress and see what happens",
+    "x": -183.09,
+    "y": -1438.32
+  },
+  {
+    "poi_id": 13336,
+    "title": "Long Pig Mini Market",
+    "description": "",
+    "x": -298.52,
+    "y": -1335.55
+  },
+  {
+    "poi_id": 14066,
+    "title": "Wigwam Burger",
+    "description": "",
+    "x": -852.08,
+    "y": -1137.57
+  },
+  {
+    "poi_id": 12795,
+    "title": "Limited LTD Gasoline",
+    "description": "- Average Take: $1,000\r\n- Cash Registers: 2\r\n\r\nIf escaping on foot, jump a fence and hide behind a residential house.",
+    "x": -46.62,
+    "y": -1760.69
+  },
+  {
+    "poi_id": 12619,
+    "title": "Pacific Tour",
+    "description": "",
+    "x": -837.01,
+    "y": -1268.33
+  },
+  {
+    "poi_id": 12668,
+    "title": "Shift Work",
+    "description": "**Street Race** - part of the [Shift Work](https://gta-5-map.com?locationIds=13374) side mission.",
+    "x": -178.54,
+    "y": -1604.91
+  },
+  {
+    "poi_id": 12618,
+    "title": "Tennis Courts",
+    "description": "",
+    "x": -927.99,
+    "y": -1239.91
+  },
+  {
+    "poi_id": 13982,
+    "title": "Repossession",
+    "description": "**Gold Medal Requirements:**\n- Time - Complete within 06:30\n- Trail Blazer - Shoot the gasoline trail\n- Headshots - Kill 6 enemies with a headshot\n- Accuracy - Finish with a shooting accuracy of at least 70%\n\n**Next Mission:** [Complications](https://gta-5-map.com?locationIds=13983)",
+    "x": -35.81,
+    "y": -1095.5
+  },
+  {
+    "poi_id": 13983,
+    "title": "Complications",
+    "description": "**Gold Medal Requirements:** \n- Time - Complete within 05:00\n- Can't Touch This - Take no damage during the fight with Simeon\n- Dirt Nap - Knock out the gardener with a stealth attack\n\n**Next Mission:** [Father/Son](https://gta-5-map.com?locationIds=13961)",
+    "x": -23.3,
+    "y": -1111.42
+  },
+  {
+    "poi_id": 471603,
+    "title": "Pack Man",
+    "description": "**Gold Medal Requirements:**\n- Time - Complete within 12:00\r\n- Not a Scratch - Complete with minimal damage to the JB 700\r\n- Shredder - Take out 3 cop cars using the spikes\n\n**Next Mission:** [Fresh Meat](https://gta-5-map.com?locationIds=13999)",
+    "x": -73.06,
+    "y": -1467.89
+  },
+  {
+    "poi_id": 13683,
+    "title": "Security Van 1",
+    "description": "**Available to all characters.**",
+    "x": -238.24,
+    "y": -1407.48
+  },
+  {
+    "poi_id": 13684,
+    "title": "Security Van 4",
+    "description": "**Available to all characters.**",
+    "x": -581.7,
+    "y": -1103.96
+  },
+  {
+    "poi_id": 14348,
+    "title": "Drunk Driver 1",
+    "description": "**Available to all characters.**\n\nIf you're playing as Trevor, you can deliver them to the Altruist Camp for a cash reward.",
+    "x": -933.68,
+    "y": -1289.37
+  },
+  {
+    "poi_id": 14350,
+    "title": "Simeon Yetarian",
+    "description": "**Available to Michael and Franklin exclusively.**\n\nCan only be triggered between [Friend Request](https://gta-5-map.com?locationIds=13984) & [The Jewel Store Job](https://gta-5-map.com?locationIds=13967) missions by entering the dealership.",
+    "x": -44.91,
+    "y": -1104.03
+  },
+  {
+    "poi_id": 14354,
+    "title": "Mugging 1",
+    "description": "**Available to all characters.**\n\nKill the thief and return their victim's money, or keep it for yourself.",
+    "x": -118.83,
+    "y": -1616.85
+  },
+  {
+    "poi_id": 471170,
+    "title": "ATM Robbery",
+    "description": "**Available to all characters.**\n\nKill the thief to return their victim's money or keep it for yourself.",
+    "x": -833.31,
+    "y": -1081.0
+  },
+  {
+    "poi_id": 13374,
+    "title": "Hao - Shift Work",
+    "description": "**Character:** Franklin\n\n**Gold Medal Requirements:**\n- Fastest Lap - Complete a lap within 01:20\n- Underdog - Finish the race within 02:50\n- Clean Race - Finish the race with less than 5 collisions\n\n_Completing this mission unlocks Street Races._",
+    "x": -76.47,
+    "y": -1269.9
+  },
+  {
+    "poi_id": 13384,
+    "title": "Nigel (7) - The Last Act",
+    "description": "**Character:** Trevor\r\n\r\n**Gold Medal Requirements:**\r\n- Skin of your Teeth - Exit the car just before the train hits.\r\n- Locomotivation - Kill Al Di Napoli using the train.",
+    "x": -47.75,
+    "y": -1367.97
+  },
+  {
+    "poi_id": 13391,
+    "title": "Barry (5) - Grass Roots - The Drag",
+    "description": "**Character:** Franklin\n\n**Gold Medal Requirements:**\n- Hooked - Keep the stash car hooked until delivery\r\n- Mission Time - Complete within 1:30",
+    "x": -475.36,
+    "y": -1741.92
+  },
+  {
+    "poi_id": 13397,
+    "title": "Rampage (3) - Ballas",
+    "description": "**Character:** Trevor\n\n**Gold Medal Requirements:**\n- Get 50 Kills\n- Get 6 Headshots\n- Destroy 2 Vehicles",
+    "x": -174.56,
+    "y": -1660.05
+  },
+  {
+    "poi_id": 14363,
+    "title": "Tonya (1) - Pulling Favors",
+    "description": "**Character:** Franklin\n\n**Gold Medal Requirements:**\n- Mission Time - Complete within 5:00\n- Unhook Bonus - Keep the vehicle hooked until delivery",
+    "x": -44.2,
+    "y": -1488.92
+  },
+  {
+    "poi_id": 17728,
+    "title": "Tonya (2) - Pulling Another Favor",
+    "description": "**Character:** Franklin\n\n**Gold Medal Requirements:**\n- Mission Time - Complete within 5:30\r\n- Unhook Bonus - Keep the vehicle hooked until delivery",
+    "x": -17.69,
+    "y": -1488.43
+  },
+  {
+    "poi_id": 471179,
+    "title": "Tonya (3) - Pulling Favors Again",
+    "description": "**Character:** Franklin\n\nCall Tonya after completing [Pulling Another Favor](https://gta-5-map.com?locationIds=17728) to begin this mission.\n\n**Gold Medal Requirements:**\n- Mission Time - Complete within 7:00\n- Unhook Bonus - Keep the vehicle hooked until delivery",
+    "x": -67.66,
+    "y": -1522.54
+  },
+  {
+    "poi_id": 471180,
+    "title": "Tonya (4) - Still Pulling Favors",
+    "description": "**Character:** Franklin\n\nCall Tonya after completing [Pulling Favors Again](https://gta-5-map.com?locationIds=471179) to begin this mission.\n\n**Gold Medal Requirements:**\n- Mission Time - Complete within 6:00\n- Unhook Bonus - Keep the vehicle hooked until delivery",
+    "x": -29.56,
+    "y": -1525.31
+  },
+  {
+    "poi_id": 14326,
+    "title": "Mosaic",
+    "description": "On the base of the Maze Bank Arena billboard in La Puerta. A big piece of shrubbery blocks the view.",
+    "x": -462.85,
+    "y": -1438.32
+  },
+  {
+    "poi_id": 14327,
+    "title": "Mosaic",
+    "description": "Behind a wall near the Puerta Del Sol Marina. The giant shrubbery blocks the way of the mosaic.",
+    "x": -814.26,
+    "y": -1256.39
+  },
+  {
+    "poi_id": 14268,
+    "title": "Peyote",
+    "description": "On the baseball field at the community center, behind the backstop cage.",
+    "x": -312.73,
+    "y": -1651.53
+  },
+  {
+    "poi_id": 12620,
+    "title": "Property: Puerto del Sol Marina Slip",
+    "description": "- Cost: $75,000\r\n- Characters: Franklin, Michael, Trevor\r\n- Income: N/A\r\n\r\nThis property offers each character a single marina slip to park any purchased or stolen vessels.\r\n\r\nNote: The marina slip functions like hangars or helipads, allowing each character to stow multiple vessels. When standing near the slip, press RIGHT on the D-pad to select which vessel to use.",
+    "x": -830.19,
+    "y": -1341.11
+  },
+  {
+    "poi_id": 12621,
+    "title": "Property: Vespucci Helipad",
+    "description": "- Cost: $419,850\r\n- Characters: Franklin, Micheal\r\n- Income: N/A\r\n\r\nThis property grants each character a single helipad for any purchased or stolen helicopters. When standing near the helipad, press RIGHT on the D-pad to select which helicopter to use.",
+    "x": -749.44,
+    "y": -1471.87
+  },
+  {
+    "poi_id": 12728,
+    "title": "Property: Pillbox Hill Garage",
+    "description": "- Cost: $30,000\r\n- Characters: Trevor\r\n- Income: N/A\r\n\r\nThis garage allows for Trevor to store up to 4 cars.\r\n\r\nDrive up to the large door in the parking lot and press RIGHT on the D-pad to park your current vehicle inside. Alternatively, approach on foot and press RIGHT on the D-pad to enter on foot and select a vehicle.\r\n\r\nAdditionally, special vehicles, such as the Collector's Edition Hotknife and Carbon RS, and the Social Club Exclusive Elegy RH8, may be obtained by pressing RIGHT on the D-pad once inside.",
+    "x": -189.91,
+    "y": -1170.54
+  },
+  {
+    "poi_id": 12730,
+    "title": "Property: Grove Street Garage",
+    "description": "- Cost: $30,000\r\n- Characters: Franklin\r\n- Income: N/A\r\n\r\nThis garage allows for Franklin to store up to 4 cars.\r\n\r\nDrive up to the large door in the parking lot and press RIGHT on the D-pad to park your current vehicle inside. Alternatively, approach on foot and press RIGHT on the D-pad to enter on foot and select a vehicle.\r\n\r\nAdditionally, special vehicles, such as the Collector's Edition Hotknife and Carbon RS, and the Social Club Exclusive Elegy RH8, may be obtained by pressing RIGHT on the D-pad once inside.",
+    "x": -46.62,
+    "y": -1852.79
+  },
+  {
+    "poi_id": 12846,
+    "title": "Spaceship Part",
+    "description": "Located on the topmost scaffolding between two vertical billboards next to the Liquor Hole store, at the southeast edge of the Vespucci Canals. Access via a ladder in the back of the store.",
+    "x": -899.56,
+    "y": -1151.34
+  },
+  {
+    "poi_id": 13156,
+    "title": "Stunt Jump #2",
+    "description": "On the highway overpass. Jump from the northern off ramp to the southern off ramp, while heading south.",
+    "x": -434.99,
+    "y": -1188.74
+  },
+  {
+    "poi_id": 13187,
+    "title": "Stunt Jump #26",
+    "description": "Jump from the ramp between the roads and keep a left angle to land on the opposite side of the Freeway.\r\n\r\n- **Preferred Vehicle:** Any",
+    "x": -431.58,
+    "y": -1615.95
+  },
+  {
+    "poi_id": 13189,
+    "title": "Stunt Jump #30",
+    "description": "Jump over the narrow canal.\r\n\r\n- **Preferred Vehicle:** Any",
+    "x": -574.3,
+    "y": -1497.67
+  },
+  {
+    "poi_id": 13199,
+    "title": "Stunt Jump #43",
+    "description": "Go through the canal, jump over the railway and land on the helipad area.\n\n\n- Preferred Vehicle: Bike / Sports Car",
+    "x": -562.93,
+    "y": -1546.92
+  },
+  {
+    "poi_id": 13200,
+    "title": "Stunt Jump #44",
+    "description": "Jump from the ramp and land on the west side of Palomino Avenue.\r\n\r\n- **Preferred Vehicle:** Any",
+    "x": -629.46,
+    "y": -1052.29
+  },
+  {
+    "poi_id": 13201,
+    "title": "Stunt Jump #45",
+    "description": "Jump from the metal sheet on the gravel pile at the bottom of the off-ramp and land on the other side of the junction.\n\n- **Preferred Vehicle:** Any",
+    "x": -422.48,
+    "y": -1428.66
+  },
+  {
+    "poi_id": 13127,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": -201.36,
+    "y": -1805.03
+  },
+  {
+    "poi_id": 13128,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": -362.85,
+    "y": -1676.54
+  },
+  {
+    "poi_id": 13129,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": -443.59,
+    "y": -1590.12
+  },
+  {
+    "poi_id": 13130,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": -621.01,
+    "y": -1513.94
+  },
+  {
+    "poi_id": 13131,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": -661.95,
+    "y": -1516.21
+  },
+  {
+    "poi_id": 13132,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": -716.54,
+    "y": -1541.23
+  },
+  {
+    "poi_id": 13249,
+    "title": "Body Armor",
+    "description": "In the center of the southern unfinished building. Second floor. On a pile of cement bags.",
+    "x": -474.31,
+    "y": -1028.31
+  },
+  {
+    "poi_id": 13977,
+    "title": "Health Pack",
+    "description": "On a tiled walkway, near some railings.",
+    "x": -785.26,
+    "y": -1342.81
+  },
+  {
+    "poi_id": 12877,
+    "title": "Helicopter: Frogger",
+    "description": "Occasionally a Frogger will land at the Vespucci Helipads. Sometimes the pilot will exit and walk away, or it will touch down and take off again.",
+    "x": -761.64,
+    "y": -1478.49
+  },
+  {
+    "poi_id": 13418,
+    "title": "Dinka Marquis",
+    "description": "",
+    "x": -862.24,
+    "y": -1486.22
+  },
+  {
+    "poi_id": 13665,
+    "title": "Annihilator Helicopter [O]",
+    "description": "Annihilator Helicopter spawn. (Character level unknown)",
+    "x": -732.95,
+    "y": -1463.91
+  },
+  {
+    "poi_id": 14167,
+    "title": "Boat trailer",
+    "description": "Towable trailer spawns here",
+    "x": -772.23,
+    "y": -1502.65
+  },
+  {
+    "poi_id": 12970,
+    "title": "Pistol",
+    "description": "In the wrecked bus. Standard .45 calibre pistol.\n\n**Features:**\n \n- Clip (12 bullets)\n\n**Upgrades:** \n\n- Clip (16 bullets) - $387\n- Flashlight\n- Suppressor\n\n**Customization:** \n\n- Tinted (black)\n- Army\n- LSPD",
+    "x": -500.38,
+    "y": -1741.36
+  },
+  {
+    "poi_id": 12973,
+    "title": "Jerry Can",
+    "description": "Between pumps at the gas station.\r\n\r\nCan of gasoline that can be used to leave a flammable trail. \r\n\r\n- Ignited by gunshot or Molotov Cocktail.\r\n- Will ignite other objects in its path.",
+    "x": -52.87,
+    "y": -1751.02
+  },
+  {
+    "poi_id": 469549,
+    "title": "Crowbar",
+    "description": "Inside the security booth at the entrance to the parking lot.",
+    "x": -668.41,
+    "y": -1998.9
+  },
+  {
+    "poi_id": 13235,
+    "title": "LS River",
+    "description": "LS River Based on LA River ",
+    "x": -537.34,
+    "y": -1538.96
+  },
+  {
+    "poi_id": 13254,
+    "title": "Premium Deluxe Motorsport",
+    "description": "Premium Deluxe Motorsport is a vehicle dealership located in Los Santos, San Andreas. It is owned by Simeon Yetarian.\r\n\r\nThe garage mostly sells high-cost sports cars and tuned vehicles. Franklin and Lamar are the repo men that take high end vehicles. They got fired eventually, when Lamar steals a bike (Repossession) being repossessed, and when Michael orders Franklin is caught stealing Jimmy's Karin BeeJayXL, in the mission Complications. Premium Deluxe Motorsport is located just west (on the same block) as the Ammu-Nation with range in Pillbox Hill.",
+    "x": -33.88,
+    "y": -1099.36
+  },
+  {
+    "poi_id": 13335,
+    "title": "Larrys Lean Pork",
+    "description": "",
+    "x": -288.28,
+    "y": -1308.26
+  },
+  {
+    "poi_id": 13695,
+    "title": "Boating Pier #1",
+    "description": "",
+    "x": -746.03,
+    "y": -1284.42
+  },
+  {
+    "poi_id": 13815,
+    "title": "Alta Street Skatepark",
+    "description": "",
+    "x": -250.19,
+    "y": -1567.38
+  },
+  {
+    "poi_id": 13848,
+    "title": "Puerto Delsol Railway Station",
+    "description": "Railway Station; Underground",
+    "x": -549.85,
+    "y": -1269.47
+  },
+  {
+    "poi_id": 14216,
+    "title": "Aqueduct Entrance",
+    "description": "",
+    "x": -521.99,
+    "y": -1304.72
+  }
+]

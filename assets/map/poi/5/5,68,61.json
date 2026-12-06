@@ -1,0 +1,37 @@
+[
+  {
+    "poi_id": 595904,
+    "title": "ATM",
+    "description": "",
+    "x": -522.63,
+    "y": -1218.73
+  },
+  {
+    "poi_id": 595905,
+    "title": "ATM",
+    "description": "",
+    "x": -590.86,
+    "y": -1148.23
+  },
+  {
+    "poi_id": 13684,
+    "title": "Security Van 4",
+    "description": "**Available to all characters.**",
+    "x": -581.7,
+    "y": -1103.96
+  },
+  {
+    "poi_id": 13200,
+    "title": "Stunt Jump #44",
+    "description": "Jump from the ramp and land on the west side of Palomino Avenue.\r\n\r\n- **Preferred Vehicle:** Any",
+    "x": -629.46,
+    "y": -1052.29
+  },
+  {
+    "poi_id": 13848,
+    "title": "Puerto Delsol Railway Station",
+    "description": "Railway Station; Underground",
+    "x": -549.85,
+    "y": -1269.47
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "poi_id": 12730,
+    "title": "Property: Grove Street Garage",
+    "description": "- Cost: $30,000\r\n- Characters: Franklin\r\n- Income: N/A\r\n\r\nThis garage allows for Franklin to store up to 4 cars.\r\n\r\nDrive up to the large door in the parking lot and press RIGHT on the D-pad to park your current vehicle inside. Alternatively, approach on foot and press RIGHT on the D-pad to enter on foot and select a vehicle.\r\n\r\nAdditionally, special vehicles, such as the Collector's Edition Hotknife and Carbon RS, and the Social Club Exclusive Elegy RH8, may be obtained by pressing RIGHT on the D-pad once inside.",
+    "x": -46.62,
+    "y": -1852.79
+  },
+  {
+    "poi_id": 13127,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": -201.36,
+    "y": -1805.03
+  }
+]

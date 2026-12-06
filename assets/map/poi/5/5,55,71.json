@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 12704,
+    "title": "Eco Friendly",
+    "description": "**Offroad Race**",
+    "x": 1998.17,
+    "y": 2099.6
+  },
+  {
+    "poi_id": 13181,
+    "title": "Stunt Jump #20",
+    "description": "Jump from the ramp onto the dirt or Freeway below the overpass.\r\n\r\n- **Preferred Vehicle:** Bike",
+    "x": 1838.39,
+    "y": 2108.69
+  },
+  {
+    "poi_id": 13101,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 1839.45,
+    "y": 2066.62
+  }
+]

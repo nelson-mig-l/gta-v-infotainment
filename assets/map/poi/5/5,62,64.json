@@ -1,0 +1,79 @@
+[
+  {
+    "poi_id": 13679,
+    "title": "ATM",
+    "description": "",
+    "x": 224.05,
+    "y": 345.72
+  },
+  {
+    "poi_id": 13146,
+    "title": "Up-n-Atom Burger",
+    "description": "",
+    "x": 84.87,
+    "y": 292.02
+  },
+  {
+    "poi_id": 13147,
+    "title": "Taxi Mission #2",
+    "description": "Your second passenger is located near Up-n-Atom Burger. He's feeling a bit ill so make sure you drive carefully!",
+    "x": 64.4,
+    "y": 290.88
+  },
+  {
+    "poi_id": 471613,
+    "title": "Something Sensible",
+    "description": "**Prerequisite:** Choose Option A when playing as Franklin after [The Big Score](https://gta-5-map.com?locationIds=471611).\n\n**Gold Medal Requirements:**\n- Judas! - Kill [SPOILER]\n\n_Tip: You can 'replay' this mission and get its medal without choosing option A._",
+    "x": 24.32,
+    "y": 490.84
+  },
+  {
+    "poi_id": 471614,
+    "title": "The Time's Come",
+    "description": "**Prerequisite:** Choose Option B when playing as Franklin after [The Big Score](https://gta-5-map.com?locationIds=471611).\n\n**Gold Medal Requirements:**\n- Surpassed the Mentor - Kill [SPOILER]\n\n_Tip: You can 'replay' this mission and get its medal without choosing option B._",
+    "x": 58.44,
+    "y": 489.7
+  },
+  {
+    "poi_id": 471615,
+    "title": "The Third Way",
+    "description": "**Prerequisite:** Choose Option C when playing as Franklin after [The Big Score](https://gta-5-map.com?locationIds=471611).\r\n\r\n**Gold Medal Requirements:**\r\n- Time - Complete within 21:30\r\n- Headshots - Kill 20 enemies with a headshot\r\n- Accuracy - Finish with a shooting accuracy of at least 70%\r\n- Stick, Tick... Boom! - Kill Cheng with a Sticky Bomb\r\n- Lead Lobotomy - Kill Steve Haines with a headshot\r\n- Stretched Out - Kill Stretch with a melee attack\r\n\r\n_Tip: You can 'replay' this mission and get its medal without choosing option C._",
+    "x": 94.83,
+    "y": 497.66
+  },
+  {
+    "poi_id": 14353,
+    "title": "Bus Tour",
+    "description": "**Available to all characters.**\n\nApproach the area between 7:00 & 19:00 to find a tour bus. Pay the fee and watch (or skip) the ensuing tour to complete the event.",
+    "x": 83.6,
+    "y": 266.13
+  },
+  {
+    "poi_id": 12652,
+    "title": "Property: Pitchers",
+    "description": "- Cost: $750,000\n- Characters: Any\n- Income: $7,100 / week\n\nPitchers is a popular bar in Vinewood.\n\nOccasionally the purchaser will be called to defend the bar from attackers or to recover money after a robbery.",
+    "x": 217.23,
+    "y": 325.82
+  },
+  {
+    "poi_id": 13280,
+    "title": "Real Estate - Lenny Avery #12",
+    "description": "",
+    "x": 133.07,
+    "y": 485.01
+  },
+  {
+    "poi_id": 13827,
+    "title": "Health Pack",
+    "description": "Next to [Pitchers](https://gta-5-map.com?locationIds=12652).",
+    "x": 214.38,
+    "y": 354.25
+  },
+  {
+    "poi_id": 13744,
+    "title": "Singleton's Bar",
+    "description": "Can be visited while hanging out with another character in story mode.",
+    "x": 237.7,
+    "y": 305.92
+  }
+]

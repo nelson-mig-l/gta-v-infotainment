@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 12802,
+    "title": "Body Armor",
+    "description": "On top of the water tank. Use the yellow ladder to reach it.",
+    "x": -139.87,
+    "y": 1540.18
+  },
+  {
+    "poi_id": 13843,
+    "title": "Body Armor",
+    "description": "In the middle of the top of the water tank, behind the valve.",
+    "x": -187.73,
+    "y": 1570.75
+  },
+  {
+    "poi_id": 13874,
+    "title": "Body Armor",
+    "description": "On top of a storage tank.",
+    "x": -244.5,
+    "y": 1577.42
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "poi_id": 14088,
+    "title": "Vespucci Beach Police Station",
+    "description": "",
+    "x": -1322.62,
+    "y": -1523.33
+  },
+  {
+    "poi_id": 13032,
+    "title": "Letter Scrap",
+    "description": "In the skateboard park, close to the beach.",
+    "x": -1387.44,
+    "y": -1394.55
+  },
+  {
+    "poi_id": 1043002,
+    "title": "Health Pack",
+    "description": "",
+    "x": -1470.82,
+    "y": -1395.15
+  },
+  {
+    "poi_id": 12944,
+    "title": "Super: Pegassi Infernus",
+    "description": "Occasionally spawns here.",
+    "x": -1349.55,
+    "y": -1502.18
+  },
+  {
+    "poi_id": 12827,
+    "title": "Skate Park",
+    "description": "",
+    "x": -1377.08,
+    "y": -1390.0
+  },
+  {
+    "poi_id": 13798,
+    "title": "Lifeguard Tower",
+    "description": "",
+    "x": -1431.79,
+    "y": -1507.12
+  }
+]

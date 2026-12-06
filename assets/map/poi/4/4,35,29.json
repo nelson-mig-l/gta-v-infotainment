@@ -1,0 +1,128 @@
+[
+  {
+    "poi_id": 13461,
+    "title": "ATM",
+    "description": "",
+    "x": -1108.25,
+    "y": -1691.32
+  },
+  {
+    "poi_id": 12611,
+    "title": "Los Santos Customs",
+    "description": "",
+    "x": -1148.62,
+    "y": -1999.47
+  },
+  {
+    "poi_id": 14097,
+    "title": "Muscle Sands Gym",
+    "description": "",
+    "x": -1203.78,
+    "y": -1574.77
+  },
+  {
+    "poi_id": 12612,
+    "title": "Tennis Courts",
+    "description": "",
+    "x": -1167.95,
+    "y": -1662.9
+  },
+  {
+    "poi_id": 14314,
+    "title": "Mosaic",
+    "description": "On the top-left corner of a rusty shipping container's back doors. You'll find the container behind the Los Santos Customs building, beneath a crane's claw.",
+    "x": -1169.09,
+    "y": -2040.41
+  },
+  {
+    "poi_id": 14328,
+    "title": "Mosaic",
+    "description": "This mosaic is located at the racquetball stalls in Vespucci Beach.",
+    "x": -1283.95,
+    "y": -1614.57
+  },
+  {
+    "poi_id": 14272,
+    "title": "Peyote",
+    "description": "On the side of the bus, between the iron beams and the forklift.",
+    "x": -1164.54,
+    "y": -1996.63
+  },
+  {
+    "poi_id": 12613,
+    "title": "Property: Smoke on the Water",
+    "description": "- Cost: $204,000\r\n- Characters: Franklin\r\n- Income: $9,300 / week\r\n\r\nSmoke on the Water provides prescribed patients cannabis legally.\r\n\r\nOccasionally Franklin will be called and asked for help to retrieve shipments, recover stolen shipments, or evade police.",
+    "x": -1173.64,
+    "y": -1600.36
+  },
+  {
+    "poi_id": 13841,
+    "title": "Body Armor",
+    "description": "At the very end of the railed walkway",
+    "x": -1276.06,
+    "y": -1922.29
+  },
+  {
+    "poi_id": 13392,
+    "title": "Health Pack",
+    "description": "On the wall of the public bathrooms.",
+    "x": -1246.99,
+    "y": -1548.05
+  },
+  {
+    "poi_id": 13400,
+    "title": "Lifeguard Truck",
+    "description": "Cool yellow lifeguard truck",
+    "x": -1169.09,
+    "y": -1756.71
+  },
+  {
+    "poi_id": 13419,
+    "title": "Albany Washington",
+    "description": "",
+    "x": -1129.16,
+    "y": -1993.35
+  },
+  {
+    "poi_id": 13421,
+    "title": "Dashhound",
+    "description": "",
+    "x": -1058.65,
+    "y": -2043.38
+  },
+  {
+    "poi_id": 13755,
+    "title": "BMX",
+    "description": "",
+    "x": -1187.49,
+    "y": -1667.01
+  },
+  {
+    "poi_id": 14112,
+    "title": "Utility Towtruck",
+    "description": "Large version outside Los Santos Customs.",
+    "x": -1150.42,
+    "y": -1971.71
+  },
+  {
+    "poi_id": 30493,
+    "title": "Showroom",
+    "description": "",
+    "x": -1167.6,
+    "y": -1739.44
+  },
+  {
+    "poi_id": 13500,
+    "title": "Vespucci Beach",
+    "description": "",
+    "x": -1372.66,
+    "y": -1581.6
+  },
+  {
+    "poi_id": 13797,
+    "title": "Beach Patrol Base",
+    "description": "",
+    "x": -1196.38,
+    "y": -1789.11
+  }
+]

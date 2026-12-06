@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 471210,
+    "title": "Eclipse Medical Tower",
+    "description": "",
+    "x": -649.5,
+    "y": 322.07
+  },
+  {
+    "poi_id": 13395,
+    "title": "Nigel (2) - Vinewood Souvenirs - Willie",
+    "description": "**Character:** Trevor\n\n**Gold Medal Requirements:**\n- Entourage - Spend time with manager and groupies on the second floor of the club\n- Fist Fury - Take no damage during the fight with Willie",
+    "x": -554.4,
+    "y": 290.01
+  },
+  {
+    "poi_id": 12645,
+    "title": "Property: Tequi-La-La",
+    "description": "- Cost: $2,000,000\r\n- Characters: Any\r\n- Income: $16,500 / week\r\n\r\nTequi-La-La is a bar that also offers concerts.\r\n\r\nNote: This is one of the better investments to make, as it becomes profitable relatively quickly.",
+    "x": -583.4,
+    "y": 293.99
+  },
+  {
+    "poi_id": 13753,
+    "title": "Infernus",
+    "description": "",
+    "x": -706.79,
+    "y": 494.67
+  }
+]

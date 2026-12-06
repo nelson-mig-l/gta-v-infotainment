@@ -1,0 +1,37 @@
+[
+  {
+    "poi_id": 571377,
+    "title": "ATM",
+    "description": "",
+    "x": 300.81,
+    "y": -1277.36
+  },
+  {
+    "poi_id": 13080,
+    "title": "Gauntlet 2",
+    "description": "**Prerequisite:** Choose the Subtle Approach to The Big Score.\r\n\r\n**Gold Medal Requirements:**\r\n- Mapped - Deliver the Gauntlet pictured in the email\r\n- Not a Scratch - Deliver the Gauntlet with no damage\r\n- Pimped Out - Spend $17000 modifying the Gauntlet\r\n\r\n**Next Mission:** [Gauntlet 3](https://gta-5-map.com?locationIds=13081)",
+    "x": 328.11,
+    "y": -1084.13
+  },
+  {
+    "poi_id": 13178,
+    "title": "Stunt Jump #16",
+    "description": "Use the green stunt ramp in the Get Aweigh boat lot to jump onto the Olympic Freeway.",
+    "x": 377.01,
+    "y": -1151.22
+  },
+  {
+    "poi_id": 13560,
+    "title": "Police Heli",
+    "description": "On top of roof",
+    "x": 482.78,
+    "y": -1085.83
+  },
+  {
+    "poi_id": 13856,
+    "title": "Railway Station",
+    "description": "Strawberry Railway Station; Street Level",
+    "x": 311.05,
+    "y": -1204.66
+  }
+]

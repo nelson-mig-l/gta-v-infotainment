@@ -1,0 +1,58 @@
+[
+  {
+    "poi_id": 14345,
+    "title": "ATM",
+    "description": " ",
+    "x": -253.03,
+    "y": -682.18
+  },
+  {
+    "poi_id": 595900,
+    "title": "ATM",
+    "description": "",
+    "x": -23.87,
+    "y": -715.01
+  },
+  {
+    "poi_id": 13550,
+    "title": "Tinkle Mobile Building",
+    "description": "Corporate building for Tinkle, a cell phone company in San Andreas",
+    "x": -46.99,
+    "y": -641.37
+  },
+  {
+    "poi_id": 13168,
+    "title": "Knife Flight #13",
+    "description": "",
+    "x": -216.07,
+    "y": -761.2
+  },
+  {
+    "poi_id": 14334,
+    "title": "Mosaic",
+    "description": "Lower level above the planter in wall. Stand on vehicle to get clear shot.",
+    "x": -90.97,
+    "y": -745.85
+  },
+  {
+    "poi_id": 13175,
+    "title": "Stunt Jump #8",
+    "description": "Jump from the broken railing on Alta Street and land on La Puerta.\n\n**Preferred Vehicle:** Motorbike",
+    "x": -46.05,
+    "y": -522.42
+  },
+  {
+    "poi_id": 14038,
+    "title": "Arcadius Business Center Heist",
+    "description": "",
+    "x": -158.98,
+    "y": -607.18
+  },
+  {
+    "poi_id": 14049,
+    "title": "Tunnel Entrance",
+    "description": "Underneath the highway.\n\nThe Entrance to the Tunnel system leading from this area, through a incomplete Tunnel, past a small clearing by the Union Depository Vault area, through a pair of Pipes and into the Los Santos Metro Tunnels, through an Incomplete station and into the Sewers which leads to the LS Sewers.\n\nThis tunnel is most notably used in the Jewel Store Job and The Big Score [Obvious] as an Escape Tunnel in the former and the way into the Union Depository Tunnel via a Tunnel Bore into the Vault in the latter.",
+    "x": -56.28,
+    "y": -546.71
+  }
+]

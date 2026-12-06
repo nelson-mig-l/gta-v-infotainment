@@ -1,0 +1,37 @@
+[
+  {
+    "poi_id": 13358,
+    "title": "Spaceship Part",
+    "description": "Found on top, center, of the black pipe running between the top of the two dome-like LS State Gas Company \"Coke Storage\" containers.",
+    "x": 349.15,
+    "y": -2769.28
+  },
+  {
+    "poi_id": 13197,
+    "title": "Stunt Jump #40",
+    "description": "Use ramp between railroad tracks (to the North) and La Puerta/Elysian Fields freeway (to the South) to jump across the canal.\n\n\n**Preferred Vehicle:** Fast Car / Fully Tuned Bike",
+    "x": 365.64,
+    "y": -2634.77
+  },
+  {
+    "poi_id": 13343,
+    "title": "Body Armor",
+    "description": "In the middle of the unfinished silo",
+    "x": 477.66,
+    "y": -2656.55
+  },
+  {
+    "poi_id": 14075,
+    "title": "Big Rigs & BGG Trailers",
+    "description": "",
+    "x": 333.23,
+    "y": -2665.8
+  },
+  {
+    "poi_id": 14171,
+    "title": "Security Patrol Vehicle",
+    "description": "On the Docks, at Night, you may find the Security Vehicle, which is a white Karin Dilettante, but costumized by Merryweather.\r\n\r\nThis is a very rare Vehicle.",
+    "x": 431.03,
+    "y": -2805.66
+  }
+]

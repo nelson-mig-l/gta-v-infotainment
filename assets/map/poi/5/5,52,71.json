@@ -1,0 +1,44 @@
+[
+  {
+    "poi_id": 12725,
+    "title": "Darts",
+    "description": "",
+    "x": 1992.48,
+    "y": 3070.18
+  },
+  {
+    "poi_id": 13987,
+    "title": "Crystal Maze",
+    "description": "**Gold Medal Requirements:**\n- Headshots - Kill 10 enemies with a headshot\n- Unmarked - Complete with minimal damage to health and armor\n- 2 Birds 1 Stone - Kill 2 enemies with one shot\n- Accuracy - Finish with a shooting accuracy of at least 80%\n\n**Next Mission:** [Friends Reunited](https://gta-5-map.com?locationIds=13985)",
+    "x": 1996.47,
+    "y": 3054.12
+  },
+  {
+    "poi_id": 12892,
+    "title": "Spaceship Part",
+    "description": "Spaceship part on the western most dish, climb up and it's on the rampart.",
+    "x": 1992.48,
+    "y": 2956.9
+  },
+  {
+    "poi_id": 13671,
+    "title": "FIB Car & Jeep",
+    "description": "10am-11am Daily an FIB Car & Jeep spawns. There are some agents and scientists there. They don't always open fire.",
+    "x": 2015.87,
+    "y": 2942.31
+  },
+  {
+    "poi_id": 13747,
+    "title": "FIB Bravado Buffalo spawn ",
+    "description": "",
+    "x": 2013.6,
+    "y": 2948.71
+  },
+  {
+    "poi_id": 13765,
+    "title": "FIB Bravado Buffalo",
+    "description": "",
+    "x": 2010.18,
+    "y": 2961.81
+  }
+]

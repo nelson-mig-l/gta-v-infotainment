@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 12782,
+    "title": "Limited LTD Gasoline",
+    "description": "- **Average Take:** $1200\r\n- **Cash Registers:** 2\r\n\r\nRun for the hills!",
+    "x": -1809.36,
+    "y": 804.52
+  },
+  {
+    "poi_id": 13271,
+    "title": "Body Armor",
+    "description": "On a short wall behind a dumpster, near the gas pumps.",
+    "x": -1797.42,
+    "y": 828.4
+  },
+  {
+    "poi_id": 12983,
+    "title": "Pistol",
+    "description": "On the ground in a recessed walkway near some chain-link fences.\n\nStandard .45 caliber Pistol.\n\n**Features:**\n\n- Clip (12 bullets)\n\n**Upgrades:**\n\n- Clip (16 bullets) - $387\n- Flashlight\n- Suppressor\n\n**Customization:**\n\n- Tinted (black)\n- Army\n- LSPD",
+    "x": -1842.91,
+    "y": 805.66
+  },
+  {
+    "poi_id": 12984,
+    "title": "Jerry Can",
+    "description": "Between pumps at the gas station.\r\n\r\nCan of gasoline that can be used to leave a flammable trail. \r\n\r\n- Ignited by gunshot or Molotov Cocktail.\r\n- Will ignite other objects in its path.",
+    "x": -1803.11,
+    "y": 835.79
+  }
+]

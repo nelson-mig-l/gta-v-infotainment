@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 471612,
+    "title": "Sidetracked",
+    "description": "**Prerequisite:** Choose the Obvious Approach to The Big Score.\n\n**Gold Medal Requirements:**\n- Time - Complete within 4:30\r\n- Undetected - Steal the train without being detected\n\n**Next Mission:** [The Big Score](https://gta-5-map.com?locationIds=471611)",
+    "x": 2685.71,
+    "y": 3026.97
+  },
+  {
+    "poi_id": 12942,
+    "title": "Motorcycle: Maibatsu Sanchez",
+    "description": "",
+    "x": 2701.0,
+    "y": 2880.44
+  },
+  {
+    "poi_id": 13225,
+    "title": "Industrial: Dump",
+    "description": "The Dump, a rather large dump truck, can be found at the Davis Quartz quarry.\r\n\r\nThey may spawn at several different locations within the quarry, and they may be seen being driven by workers.",
+    "x": 2739.09,
+    "y": 2957.47
+  },
+  {
+    "poi_id": 13006,
+    "title": "SMG",
+    "description": "On a walkway outside of a small room. Fast-firing Submachine Gun.\n\n**Features:**\n\n- Longer range and better accuracy than the Micro-SMG.\n- Clip (16 rounds).\n\n**Upgrades:**\n\n- Clip (30 rounds)\n- Flashlight\n- Scope\n- Suppressor\n\n**Customization:**\n\n- Tinted (black)\n- Army\n- LSPD",
+    "x": 2702.7,
+    "y": 2830.7
+  }
+]

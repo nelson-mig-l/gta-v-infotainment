@@ -1,0 +1,72 @@
+[
+  {
+    "poi_id": 12648,
+    "title": "Ammu-Nation",
+    "description": "**10% Discount:** Successfully complete all Bronze Gun Range Challenges.\r\n\r\n**15% Discount:** Successfully complete all Silver Gun Range Challenges.\r\n\r\n**25% Discount:** Successfully complete all Gold Gun Range Challenges.\r\n\r\n*Note:* Discounts attached to character.",
+    "x": 279.78,
+    "y": -39.17
+  },
+  {
+    "poi_id": 14039,
+    "title": "Vinewood Plaza",
+    "description": "",
+    "x": 263.85,
+    "y": -52.25
+  },
+  {
+    "poi_id": 14089,
+    "title": "Callisto Apartments",
+    "description": "",
+    "x": 350.29,
+    "y": -31.72
+  },
+  {
+    "poi_id": 12649,
+    "title": "Tennis Courts",
+    "description": "",
+    "x": 485.62,
+    "y": -235.88
+  },
+  {
+    "poi_id": 13165,
+    "title": "Knife Flight #10",
+    "description": "",
+    "x": 368.29,
+    "y": -52.9
+  },
+  {
+    "poi_id": 13039,
+    "title": "Letter Scrap",
+    "description": "In the center of the large skateboard ramp at the skate park next to Power Street.",
+    "x": 272.95,
+    "y": -194.59
+  },
+  {
+    "poi_id": 12904,
+    "title": "Body Armor",
+    "description": "Body armor is next to the pool, on left-hand side when you walk in from the motel parking lot.",
+    "x": 331.24,
+    "y": -193.78
+  },
+  {
+    "poi_id": 13076,
+    "title": "Health Pack",
+    "description": "",
+    "x": 423.07,
+    "y": -205.18
+  },
+  {
+    "poi_id": 13723,
+    "title": "Stunt Ramps",
+    "description": "",
+    "x": 293.57,
+    "y": -196.72
+  },
+  {
+    "poi_id": 13813,
+    "title": "Vinewood Skatepark",
+    "description": "",
+    "x": 308.78,
+    "y": -119.33
+  }
+]

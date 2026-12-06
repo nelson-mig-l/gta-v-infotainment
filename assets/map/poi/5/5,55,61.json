@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 12682,
+    "title": "Ridge Run",
+    "description": "**Offroad Race**",
+    "x": -540.19,
+    "y": 2067.68
+  },
+  {
+    "poi_id": 13059,
+    "title": "Letter Scrap",
+    "description": "Down the dirt road a short way from the start of the Off Road Truck Race, at the entrance to the closed off mine.",
+    "x": -593.64,
+    "y": 2110.97
+  },
+  {
+    "poi_id": 13565,
+    "title": "Body Armor",
+    "description": "",
+    "x": -629.74,
+    "y": 2057.53
+  }
+]

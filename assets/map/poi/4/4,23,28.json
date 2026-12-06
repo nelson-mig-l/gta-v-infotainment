@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 12687,
+    "title": "Canyon Cliffs",
+    "description": "**Offroad Race**",
+    "x": -1949.25,
+    "y": 4489.57
+  },
+  {
+    "poi_id": 13401,
+    "title": "Epsilon (1) - Seeking the Truth",
+    "description": "**Character:** Michael\n\n**Prerequisites:** *[Father/Son](https://gta-5-map.com?locationIds=13961) & [Pulling Favors](https://gta-5-map.com?locationIds=14363)* Missions, and completing the Epsilon Program Identity Evaluation on the epsilonprogram.com website.\r\n\n**Gold Medal Requirements:**\n- None",
+    "x": -1659.81,
+    "y": 4241.14
+  },
+  {
+    "poi_id": 13064,
+    "title": "Letter Scrap",
+    "description": "On a rocky outcropping, South of and overlooking the River.",
+    "x": -1610.34,
+    "y": 4316.75
+  },
+  {
+    "poi_id": 14306,
+    "title": "Mosaic",
+    "description": "Underneath the south side of the Route 1 bridge over Cassidy Creek in North Chumash.",
+    "x": -1985.07,
+    "y": 4551.54
+  }
+]

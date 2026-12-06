@@ -1,0 +1,44 @@
+[
+  {
+    "poi_id": 14102,
+    "title": "Cemetary",
+    "description": "",
+    "x": -1655.83,
+    "y": -244.41
+  },
+  {
+    "poi_id": 12631,
+    "title": "Lookout Point",
+    "description": "",
+    "x": -1779.8,
+    "y": -158.56
+  },
+  {
+    "poi_id": 13143,
+    "title": "Epsilon Tract #10",
+    "description": "Near a tombstone on the island in the cemetery.",
+    "x": -1729.19,
+    "y": -176.75
+  },
+  {
+    "poi_id": 13035,
+    "title": "Letter Scrap",
+    "description": "In the church graveyard, on a small island in the middle of the pond.",
+    "x": -1724.07,
+    "y": -190.4
+  },
+  {
+    "poi_id": 14310,
+    "title": "Mosaic",
+    "description": "On the foundation of a house next to the church",
+    "x": -1714.4,
+    "y": -254.64
+  },
+  {
+    "poi_id": 12981,
+    "title": "Pistol",
+    "description": "On the bottom of an open grave\n\nStandard .45 caliber Pistol.\n\n**Features:**\n\n- Clip (12 bullets)\n\n**Upgrades:**\n\n- Clip (16 bullets) - $387\n- Flashlight\n- Suppressor\n\n**Customization:**\n\n- Tinted (black)\n- Army\n- LSPD",
+    "x": -1764.44,
+    "y": -232.47
+  }
+]

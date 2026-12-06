@@ -1,0 +1,51 @@
+[
+  {
+    "poi_id": 13212,
+    "title": "ATM",
+    "description": "Near [Limited LTD Gasoline](https://gta-5-map.com?locationIds=12795)",
+    "x": -47.75,
+    "y": -1788.54
+  },
+  {
+    "poi_id": 12795,
+    "title": "Limited LTD Gasoline",
+    "description": "- Average Take: $1,000\r\n- Cash Registers: 2\r\n\r\nIf escaping on foot, jump a fence and hide behind a residential house.",
+    "x": -46.62,
+    "y": -1760.69
+  },
+  {
+    "poi_id": 12668,
+    "title": "Shift Work",
+    "description": "**Street Race** - part of the [Shift Work](https://gta-5-map.com?locationIds=13374) side mission.",
+    "x": -178.54,
+    "y": -1604.91
+  },
+  {
+    "poi_id": 14354,
+    "title": "Mugging 1",
+    "description": "**Available to all characters.**\n\nKill the thief and return their victim's money, or keep it for yourself.",
+    "x": -118.83,
+    "y": -1616.85
+  },
+  {
+    "poi_id": 13397,
+    "title": "Rampage (3) - Ballas",
+    "description": "**Character:** Trevor\n\n**Gold Medal Requirements:**\n- Get 50 Kills\n- Get 6 Headshots\n- Destroy 2 Vehicles",
+    "x": -174.56,
+    "y": -1660.05
+  },
+  {
+    "poi_id": 12973,
+    "title": "Jerry Can",
+    "description": "Between pumps at the gas station.\r\n\r\nCan of gasoline that can be used to leave a flammable trail. \r\n\r\n- Ignited by gunshot or Molotov Cocktail.\r\n- Will ignite other objects in its path.",
+    "x": -52.87,
+    "y": -1751.02
+  },
+  {
+    "poi_id": 13815,
+    "title": "Alta Street Skatepark",
+    "description": "",
+    "x": -250.19,
+    "y": -1567.38
+  }
+]

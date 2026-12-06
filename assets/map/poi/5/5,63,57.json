@@ -1,0 +1,37 @@
+[
+  {
+    "poi_id": 13508,
+    "title": "ULSA Campus",
+    "description": "",
+    "x": -1683.0,
+    "y": 215.53
+  },
+  {
+    "poi_id": 13151,
+    "title": "Taxi Mission #7",
+    "description": "Your seventh passenger is waiting near the Flagpole. Take him to his girl on Elgin Avenue.",
+    "x": -1597.83,
+    "y": 172.32
+  },
+  {
+    "poi_id": 14309,
+    "title": "Mosaic",
+    "description": "By the windows on the building's western side, near some stairs.",
+    "x": -1681.42,
+    "y": 176.3
+  },
+  {
+    "poi_id": 12982,
+    "title": "Pistol 8",
+    "description": "Standard .45 caliber Pistol.\r\n\r\n**Features:**\r\n\r\n- Clip (12 bullets)\r\n\r\n**Upgrades:**\r\n\r\n- Clip (16 bullets) - $387\r\n- Flashlight\r\n- Suppressor\r\n\r\n**Customization:**\r\n\r\n- Tinted (black)\r\n- Army\r\n- LSPD",
+    "x": -1780.36,
+    "y": 140.48
+  },
+  {
+    "poi_id": 13672,
+    "title": "Baseball bat",
+    "description": "Near the batter's box on the field.",
+    "x": -1772.5,
+    "y": 211.18
+  }
+]

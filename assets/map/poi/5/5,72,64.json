@@ -1,0 +1,44 @@
+[
+  {
+    "poi_id": 85172,
+    "title": "By the Book",
+    "description": "**Gold Medal Requirements:**\n- Don't Stop Me Now - Complete without Mr K's heart stopping\n- Electrocutioner - Electrocute Mr K\n- The Tooth Hurts - Pull out Mr K's tooth\n- Wrenched - Hit Mr K with the wrench\n- It's Legal! - Use waterboarding on Mr K\n\n**Next Mission:** [Scouting the Port](https://gta-5-map.com?locationIds=13988)",
+    "x": 134.78,
+    "y": -2197.32
+  },
+  {
+    "poi_id": 13183,
+    "title": "Stunt Jump #22",
+    "description": "Use a broken concrete ramp to jump over the outlet of the LS Storm Drain.",
+    "x": 96.11,
+    "y": -2190.17
+  },
+  {
+    "poi_id": 13588,
+    "title": "Submarine Part #14",
+    "description": "Located under the dock, behind the yellow ladder.",
+    "x": 198.46,
+    "y": -2293.41
+  },
+  {
+    "poi_id": 13126,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 67.03,
+    "y": -2051.78
+  },
+  {
+    "poi_id": 13350,
+    "title": "Health Pack",
+    "description": "On the south side of the sunken barge under water, dive deep.",
+    "x": 249.64,
+    "y": -2303.07
+  },
+  {
+    "poi_id": 12902,
+    "title": "Sticky Bombs",
+    "description": "5 sticky bombs in the water.\r\n\r\n- Attach to **buildings and vehicles**\r\n- Blow doors off **security vans**\r\n- Use them in a **Drive-By**",
+    "x": 241.68,
+    "y": -2295.13
+  }
+]

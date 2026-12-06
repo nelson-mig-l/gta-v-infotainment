@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 13289,
+    "title": "Fleeca Bank",
+    "description": "",
+    "x": -2983.01,
+    "y": 487.28
+  },
+  {
+    "poi_id": 12779,
+    "title": "Rob's Liquor",
+    "description": "- **Average Take:** $100\r\n- **Cash Registers:** 1\r\n\r\nLow payout, difficult clerk and a speedy response from the police. Escape vehicle necessary.",
+    "x": -2971.64,
+    "y": 430.43
+  },
+  {
+    "poi_id": 13724,
+    "title": "Crowbar",
+    "description": "On the ground near a table covered in paint cans.",
+    "x": -2956.29,
+    "y": 509.17
+  }
+]

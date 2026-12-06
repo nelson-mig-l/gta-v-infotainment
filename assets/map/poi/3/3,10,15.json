@@ -1,0 +1,142 @@
+[
+  {
+    "poi_id": 12712,
+    "title": "Ammu-Nation",
+    "description": "**10% Discount:** Successfully complete all Bronze Gun Range Challenges.\r\n\r\n**15% Discount:** Successfully complete all Silver Gun Range Challenges.\r\n\r\n**25% Discount:** Successfully complete all Gold Gun Range Challenges.\r\n\r\n*Note:* Discounts attached to character.",
+    "x": -325.24,
+    "y": 6125.67
+  },
+  {
+    "poi_id": 13825,
+    "title": "Paleto Forest Motel",
+    "description": "",
+    "x": -670.83,
+    "y": 5826.94
+  },
+  {
+    "poi_id": 12694,
+    "title": "Paleto Bay Police Station",
+    "description": "",
+    "x": -444.66,
+    "y": 6043.81
+  },
+  {
+    "poi_id": 12964,
+    "title": "Security Van 3",
+    "description": "**Available to all characters.**\n\nYou have to approach this spot after 9pm for this event to spawn. The guy will walk out of the building on the south corner of the block; just run him over and take the money. No real need to bother with the truck or the other guy.",
+    "x": -399.17,
+    "y": 6088.72
+  },
+  {
+    "poi_id": 13365,
+    "title": "Cletus (2) - Fair Game",
+    "description": "**Character:** Trevor\n\n**Gold Medal Requirements:**\n- Downwind - Don't get detected by any elk\r\n- Heart Hunter - Kill 3 elk with a heart shot",
+    "x": -682.91,
+    "y": 5840.23
+  },
+  {
+    "poi_id": 13066,
+    "title": "Letter Scrap",
+    "description": "Between two trees and next to a trio of boulders, just North of the road leading to the Lumber Yard.",
+    "x": -585.11,
+    "y": 5507.17
+  },
+  {
+    "poi_id": 12878,
+    "title": "Spaceship Part",
+    "description": "This spaceship part can be found inside the Fire Fighting Exercise Tower in Paleto Bay, on the third floor.",
+    "x": -364.48,
+    "y": 6126.81
+  },
+  {
+    "poi_id": 12879,
+    "title": "Spaceship Part",
+    "description": "Spaceship Part can be found in **Paleto Forest**. The part is hidden up a low, gentle slope near Highway One in a culvert.",
+    "x": -490.72,
+    "y": 5698.18
+  },
+  {
+    "poi_id": 12918,
+    "title": "Body Armor",
+    "description": "Between two dumpsters outside the police station.",
+    "x": -432.15,
+    "y": 6027.33
+  },
+  {
+    "poi_id": 13471,
+    "title": "Health Pack",
+    "description": "In front of a white door outside the police station.",
+    "x": -469.11,
+    "y": 6032.44
+  },
+  {
+    "poi_id": 13872,
+    "title": "Police Helicopter",
+    "description": "",
+    "x": -503.79,
+    "y": 6026.4
+  },
+  {
+    "poi_id": 13896,
+    "title": "Sanchez",
+    "description": "Near the train rails. Driving on the rails and you will find it. Only with day light.",
+    "x": -395.64,
+    "y": 5928.13
+  },
+  {
+    "poi_id": 13936,
+    "title": "Barrack",
+    "description": "",
+    "x": -449.21,
+    "y": 6047.79
+  },
+  {
+    "poi_id": 14094,
+    "title": "Bicycle Rentals",
+    "description": "",
+    "x": -772.19,
+    "y": 5601.95
+  },
+  {
+    "poi_id": 12978,
+    "title": "Baseball Bat",
+    "description": "Behind the lodge.",
+    "x": -677.79,
+    "y": 5850.61
+  },
+  {
+    "poi_id": 12992,
+    "title": "Pistol 5",
+    "description": "At the entrace to the water tunnel under the main road.\n\nStandard .45 caliber Pistol.\n\n**Features:**\n \n- Clip (12 bullets)\n\n**Upgrades:** \n\n- Clip (16 bullets) - $387\n- Flashlight\n- Suppressor\n\n**Customization:** \n\n- Tinted (black)\n- Army\n- LSPD",
+    "x": -860.89,
+    "y": 5454.87
+  },
+  {
+    "poi_id": 13697,
+    "title": "Bayview Lodge ",
+    "description": "",
+    "x": -715.32,
+    "y": 5842.4
+  },
+  {
+    "poi_id": 13973,
+    "title": "Nudist Camp (Online)",
+    "description": "Lumber camp with nudists and hippies",
+    "x": -516.87,
+    "y": 5384.37
+  },
+  {
+    "poi_id": 14014,
+    "title": "Paleto Bay Helipad",
+    "description": "Spawns helicopters outside the Police Station.",
+    "x": -562.36,
+    "y": 6035.1
+  },
+  {
+    "poi_id": 13667,
+    "title": "Tunnel Entrance",
+    "description": "",
+    "x": -517.01,
+    "y": 5217.34
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "poi_id": 12718,
+    "title": "Beeker's Garage",
+    "description": "",
+    "x": 64.83,
+    "y": 6687.33
+  },
+  {
+    "poi_id": 12717,
+    "title": "Discount Store",
+    "description": "",
+    "x": 4.56,
+    "y": 6552.03
+  },
+  {
+    "poi_id": 12946,
+    "title": "Burial",
+    "description": "**Available to all characters.**\n\nTwo men attempt to bury a woman alive.\n\nYou have to kill the two men, then take the lady for a ride home. It is recommended that the woman is returned home in one piece - the reward is quite nice ($60,000).\n\nIf you're playing as Trevor, she can also be delivered to the Altruist Camp for a much smaller reward.",
+    "x": 174.01,
+    "y": 6929.5
+  },
+  {
+    "poi_id": 471044,
+    "title": "ATM Robbery",
+    "description": "**Available to all characters.**\n\nKill the thief to return their victim's money or keep it for yourself.",
+    "x": 110.61,
+    "y": 6704.1
+  },
+  {
+    "poi_id": 13068,
+    "title": "Letter Scrap",
+    "description": "Inside an external room on the North side of the dilapidated house near the Procopio Drive turn.",
+    "x": 75.64,
+    "y": 6707.79
+  },
+  {
+    "poi_id": 14295,
+    "title": "Mosaic",
+    "description": "Behind Pop's Pills",
+    "x": 176.29,
+    "y": 6716.89
+  },
+  {
+    "poi_id": 14276,
+    "title": "Peyote",
+    "description": "Right side of the bench",
+    "x": 148.99,
+    "y": 6913.01
+  },
+  {
+    "poi_id": 13539,
+    "title": "Spaceship Part",
+    "description": "This Spaceship Part can be found in **Paleto Bay** at the **Donkey Punch farm**. The part is hidden at the back of a large dilapidated barn.",
+    "x": 443.54,
+    "y": 6508.26
+  },
+  {
+    "poi_id": 13018,
+    "title": "Stunt Jump #19",
+    "description": "Jump from the sand dune in the construction site to the alley.\r\n\r\n- **Preferred Vehicle:** Bike",
+    "x": 47.78,
+    "y": 6563.4
+  },
+  {
+    "poi_id": 13555,
+    "title": "Health Pack",
+    "description": "Underneath the monkey bars.",
+    "x": 123.97,
+    "y": 6970.43
+  },
+  {
+    "poi_id": 13347,
+    "title": "Utility: Tow Truck (Small)",
+    "description": "Small tow truck spawns here outside the Beeker's Garage.",
+    "x": 74.89,
+    "y": 6690.97
+  },
+  {
+    "poi_id": 13465,
+    "title": "Off-Road: Nagasaki Blazer",
+    "description": "",
+    "x": 193.91,
+    "y": 7071.61
+  },
+  {
+    "poi_id": 13972,
+    "title": "Utility: Vapid Sadler",
+    "description": "",
+    "x": 11.1,
+    "y": 6614.75
+  },
+  {
+    "poi_id": 14071,
+    "title": "Commercial: JoBuilt Phantom",
+    "description": "",
+    "x": 150.13,
+    "y": 6603.19
+  },
+  {
+    "poi_id": 14266,
+    "title": "Commercial: MTL Packer",
+    "description": "",
+    "x": 133.64,
+    "y": 6633.04
+  },
+  {
+    "poi_id": 12923,
+    "title": "Crowbar",
+    "description": "In front of a garage door.",
+    "x": 101.23,
+    "y": 6417.87
+  },
+  {
+    "poi_id": 12993,
+    "title": "Jerry Can",
+    "description": "Between pumps at the gas station.\r\n\r\nCan of gasoline that can be used to leave a flammable trail. \r\n\r\n- Ignited by gunshot or Molotov Cocktail.\r\n- Will ignite other objects in its path.",
+    "x": 167.21,
+    "y": 6651.53
+  },
+  {
+    "poi_id": 13263,
+    "title": "Molotov Cocktail",
+    "description": "On the ground between the silo and hut.",
+    "x": 763.67,
+    "y": 6513.03
+  },
+  {
+    "poi_id": 469600,
+    "title": "Assault Rifle",
+    "description": "On the ground in front of a bench overlooking the sea.",
+    "x": 75.66,
+    "y": 7084.91
+  },
+  {
+    "poi_id": 13619,
+    "title": "Procopio Beach",
+    "description": "",
+    "x": 864.89,
+    "y": 6644.03
+  }
+]

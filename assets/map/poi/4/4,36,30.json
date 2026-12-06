@@ -1,0 +1,72 @@
+[
+  {
+    "poi_id": 14124,
+    "title": "Crastenburg Hotel LS Airport",
+    "description": "",
+    "x": -890.75,
+    "y": -2194.85
+  },
+  {
+    "poi_id": 13048,
+    "title": "Letter Scrap",
+    "description": "Located on the flat, circular roof of the airport bar, accessible via helicopter.",
+    "x": -927.42,
+    "y": -2541.86
+  },
+  {
+    "poi_id": 14289,
+    "title": "Peyote",
+    "description": "Near some rocks under the sea",
+    "x": -551.56,
+    "y": -2475.34
+  },
+  {
+    "poi_id": 12834,
+    "title": "Stunt Jump #42",
+    "description": "Jump the sign that looks like an upwards bending piece of road. It's an advertisement for an airline.  You'll launch off the ramp and land on top of a multi-story car park.\n\n- **Preferred Vehicle:** Sports Car",
+    "x": -988.83,
+    "y": -2510.02
+  },
+  {
+    "poi_id": 13257,
+    "title": "Body Armor",
+    "description": "Within the National Office of \r\nSecurity Enforcement next to a pillar not too far from a cop car.",
+    "x": -887.62,
+    "y": -2371.3
+  },
+  {
+    "poi_id": 12896,
+    "title": "Emergency: Police Cruiser",
+    "description": "A police cruiser is always parked here.\r\n\r\nNote: Use caution, as an officer is standing nearby.",
+    "x": -911.85,
+    "y": -2400.47
+  },
+  {
+    "poi_id": 13420,
+    "title": "Taxi",
+    "description": "",
+    "x": -944.92,
+    "y": -2154.82
+  },
+  {
+    "poi_id": 13422,
+    "title": "Airport Bus",
+    "description": "",
+    "x": -1013.16,
+    "y": -2104.78
+  },
+  {
+    "poi_id": 14203,
+    "title": "Frogger (Helicopter)",
+    "description": "",
+    "x": -926.85,
+    "y": -2513.43
+  },
+  {
+    "poi_id": 13858,
+    "title": "Railway Station",
+    "description": "LSIA Parking Lot Railway Station; Underground",
+    "x": -893.3,
+    "y": -2329.23
+  }
+]

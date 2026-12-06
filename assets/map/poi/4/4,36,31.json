@@ -1,0 +1,72 @@
+[
+  {
+    "poi_id": 85168,
+    "title": "Tow Truck",
+    "description": "**Gold Medal Requirements:**\n- Time - Complete within 3:00\n- Not a Scratch - Deliver the Tow Truck with no damage\n- Truckin' - Reach top speed in the Tow Truck\n\n**Next Mission:** [Trash Truck](https://gta-5-map.com?locationIds=85167)",
+    "x": -395.75,
+    "y": -2155.25
+  },
+  {
+    "poi_id": 13681,
+    "title": "Car Theft 2",
+    "description": "**Available to Michael exclusively.**\n\nKill the thief and return the stolen car to its owner, or keep it for yourself.",
+    "x": -488.44,
+    "y": -2163.21
+  },
+  {
+    "poi_id": 14316,
+    "title": "Mosaic",
+    "description": "The mosaic is located on the right side of the building to the right just by the water.",
+    "x": -344.58,
+    "y": -2283.17
+  },
+  {
+    "poi_id": 13121,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": -369.67,
+    "y": -2362.2
+  },
+  {
+    "poi_id": 13250,
+    "title": "Dinghy",
+    "description": "",
+    "x": -354.88,
+    "y": -2440.22
+  },
+  {
+    "poi_id": 14205,
+    "title": "Buzzard",
+    "description": "",
+    "x": -251.32,
+    "y": -2500.93
+  },
+  {
+    "poi_id": 12969,
+    "title": "RPG",
+    "description": "Powerful anti-vehicle weapon found on top of the western column of the Suspension Bridge.\r\n\r\n**Features:**\r\n\r\n- Fires slowly\r\n- Effective against tanks\r\n\r\n**Upgrades:**\r\n\r\n- Grip\r\n\r\n**Customization:** \r\n\r\n- Tinted (black)\r\n- Army\r\n- LSPD",
+    "x": -487.3,
+    "y": -2271.23
+  },
+  {
+    "poi_id": 13303,
+    "title": "Baseball Bat",
+    "description": "On a wooden walkway near the water's edge.",
+    "x": -444.09,
+    "y": -2272.69
+  },
+  {
+    "poi_id": 12861,
+    "title": "Pier 400",
+    "description": "A government Pier under Merryweather Control.",
+    "x": -50.6,
+    "y": -2478.75
+  },
+  {
+    "poi_id": 14033,
+    "title": "La Puerta Freeway (Bridge)",
+    "description": "",
+    "x": -394.62,
+    "y": -2344.58
+  }
+]

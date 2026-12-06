@@ -1,0 +1,44 @@
+[
+  {
+    "poi_id": 13985,
+    "title": "Friends Reunited",
+    "description": "**Gold Medal Requirements:**\n- Headshots - Kill 5 enemies with a headshot\n- Mystery Gift - Destroy the trailers without being detected\n- Unmarked - Complete with minimal damage to health and armor\n- Perfect Gift - Destroy all trailers at once\n\n**Next Mission:** [Fame or Shame](https://gta-5-map.com?locationIds=85173)",
+    "x": 2069.25,
+    "y": 3906.3
+  },
+  {
+    "poi_id": 471896,
+    "title": "Mrs. Philips (1)",
+    "description": "**Character:** Trevor\n\n**Prerequisite:** Complete the main story with [ending B](https://gta-5-map.com?locationIds=471614) or [ending C.](https://gta-5-map.com?locationIds=471615)\n\n**Gold Medal Requirements:**\n- None",
+    "x": 2070.53,
+    "y": 3870.48
+  },
+  {
+    "poi_id": 13070,
+    "title": "Spaceship Part",
+    "description": "Located on top of the \"hippy hill\".",
+    "x": 2540.64,
+    "y": 3825.0
+  },
+  {
+    "poi_id": 13208,
+    "title": "Serial Killer Scrawlings",
+    "description": "Several '8's and a sinister rhyme can be found on a large rock here.\n\n*One is done*\n\n_Two was fun_\n\n_Three tried to run_\n\n_Four called mom_\n\n_Fives not alive_\n\n_Six is nix_\n\n_Seven's in heaven_\n\n_8 won't wait_",
+    "x": 2330.25,
+    "y": 3713.58
+  },
+  {
+    "poi_id": 13230,
+    "title": "Serial Killer Scrawlings 2",
+    "description": "From the [first rock formation](https://gta-5-map.com?locationIds=13208), look a little left off in the distance to find another rock formation with more scrawlings.\n\n_They want me they can have_    \n_But they'll never get my people_    \n_Even though I shall leave them sign enough_     \n_Where they put me_",
+    "x": 2414.76,
+    "y": 3625.04
+  },
+  {
+    "poi_id": 12860,
+    "title": "Alien Skate Park",
+    "description": "Lots of hippies and graffiti.",
+    "x": 2500.84,
+    "y": 3806.81
+  }
+]

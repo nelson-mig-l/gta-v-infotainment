@@ -1,0 +1,72 @@
+[
+  {
+    "poi_id": 13337,
+    "title": "Southern Tile",
+    "description": "General Building",
+    "x": -241.66,
+    "y": -1321.9
+  },
+  {
+    "poi_id": 13509,
+    "title": "Denise & Franklin's House",
+    "description": "Franklin's first safehouse in story mode.",
+    "x": -23.02,
+    "y": -1446.82
+  },
+  {
+    "poi_id": 12961,
+    "title": "Cluckin' Bell",
+    "description": "A Cluckin' Bell Fast food shack. Kill the waitress and see what happens",
+    "x": -183.09,
+    "y": -1438.32
+  },
+  {
+    "poi_id": 471603,
+    "title": "Pack Man",
+    "description": "**Gold Medal Requirements:**\n- Time - Complete within 12:00\r\n- Not a Scratch - Complete with minimal damage to the JB 700\r\n- Shredder - Take out 3 cop cars using the spikes\n\n**Next Mission:** [Fresh Meat](https://gta-5-map.com?locationIds=13999)",
+    "x": -73.06,
+    "y": -1467.89
+  },
+  {
+    "poi_id": 13683,
+    "title": "Security Van 1",
+    "description": "**Available to all characters.**",
+    "x": -238.24,
+    "y": -1407.48
+  },
+  {
+    "poi_id": 13384,
+    "title": "Nigel (7) - The Last Act",
+    "description": "**Character:** Trevor\r\n\r\n**Gold Medal Requirements:**\r\n- Skin of your Teeth - Exit the car just before the train hits.\r\n- Locomotivation - Kill Al Di Napoli using the train.",
+    "x": -47.75,
+    "y": -1367.97
+  },
+  {
+    "poi_id": 14363,
+    "title": "Tonya (1) - Pulling Favors",
+    "description": "**Character:** Franklin\n\n**Gold Medal Requirements:**\n- Mission Time - Complete within 5:00\n- Unhook Bonus - Keep the vehicle hooked until delivery",
+    "x": -44.2,
+    "y": -1488.92
+  },
+  {
+    "poi_id": 17728,
+    "title": "Tonya (2) - Pulling Another Favor",
+    "description": "**Character:** Franklin\n\n**Gold Medal Requirements:**\n- Mission Time - Complete within 5:30\r\n- Unhook Bonus - Keep the vehicle hooked until delivery",
+    "x": -17.69,
+    "y": -1488.43
+  },
+  {
+    "poi_id": 471179,
+    "title": "Tonya (3) - Pulling Favors Again",
+    "description": "**Character:** Franklin\n\nCall Tonya after completing [Pulling Another Favor](https://gta-5-map.com?locationIds=17728) to begin this mission.\n\n**Gold Medal Requirements:**\n- Mission Time - Complete within 7:00\n- Unhook Bonus - Keep the vehicle hooked until delivery",
+    "x": -67.66,
+    "y": -1522.54
+  },
+  {
+    "poi_id": 471180,
+    "title": "Tonya (4) - Still Pulling Favors",
+    "description": "**Character:** Franklin\n\nCall Tonya after completing [Pulling Favors Again](https://gta-5-map.com?locationIds=471179) to begin this mission.\n\n**Gold Medal Requirements:**\n- Mission Time - Complete within 6:00\n- Unhook Bonus - Keep the vehicle hooked until delivery",
+    "x": -29.56,
+    "y": -1525.31
+  }
+]

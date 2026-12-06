@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 12697,
+    "title": "Property: McKenzie Field Hangar",
+    "description": "- Cost: $150,000\r\n- Characters: Trevor\r\n- Income: $5,000 / ground shipment | $7,000 / air shipment\r\n\r\nThis property allows for Trevor to complete drug trafficking missions, either by air or land. Air shipments are worth considerably more than ground shipments, but can prove to be quite tricky.",
+    "x": 2148.29,
+    "y": 4804.52
+  },
+  {
+    "poi_id": 13085,
+    "title": "BF Injection",
+    "description": "the VW-Buggy",
+    "x": 2113.6,
+    "y": 4795.99
+  },
+  {
+    "poi_id": 13871,
+    "title": "Helicopter Pad",
+    "description": "Random helicopters spawn here.",
+    "x": 2118.72,
+    "y": 4836.71
+  },
+  {
+    "poi_id": 14357,
+    "title": "MacKenzie Airfield",
+    "description": "",
+    "x": 2149.43,
+    "y": 4840.9
+  }
+]

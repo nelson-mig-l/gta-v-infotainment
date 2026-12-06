@@ -1,0 +1,583 @@
+[
+  {
+    "poi_id": 12629,
+    "title": "Ammu-Nation",
+    "description": "**10% Discount:** Successfully complete all Bronze Gun Range Challenges.\r\n\r\n**15% Discount:** Successfully complete all Silver Gun Range Challenges.\r\n\r\n**25% Discount:** Successfully complete all Gold Gun Range Challenges.\r\n\r\n*Note:* Discounts attached to character.",
+    "x": -1327.17,
+    "y": -401.89
+  },
+  {
+    "poi_id": 12829,
+    "title": "ATM",
+    "description": "",
+    "x": -1215.15,
+    "y": -316.61
+  },
+  {
+    "poi_id": 13267,
+    "title": "ATM",
+    "description": "",
+    "x": -1315.79,
+    "y": -711.17
+  },
+  {
+    "poi_id": 13316,
+    "title": "ATM",
+    "description": "",
+    "x": -1413.08,
+    "y": -211.05
+  },
+  {
+    "poi_id": 595906,
+    "title": "ATM",
+    "description": "",
+    "x": -1325.75,
+    "y": -819.26
+  },
+  {
+    "poi_id": 595907,
+    "title": "ATM",
+    "description": "",
+    "x": -1594.21,
+    "y": -542.89
+  },
+  {
+    "poi_id": 595910,
+    "title": "ATM",
+    "description": "",
+    "x": -1422.55,
+    "y": -97.09
+  },
+  {
+    "poi_id": 13552,
+    "title": "Life Invader Building",
+    "description": "Life Invader Corporation. A social networking site in the world of San Andreas. ",
+    "x": -1066.17,
+    "y": -231.0
+  },
+  {
+    "poi_id": 13576,
+    "title": "Studio",
+    "description": "",
+    "x": -1117.77,
+    "y": -494.7
+  },
+  {
+    "poi_id": 14080,
+    "title": "The Jetty",
+    "description": "Luxury Condos/Apartments. Based on real life structure at 101 Ocean Ave, Santa Monica, CA 90402.",
+    "x": -2009.52,
+    "y": -341.63
+  },
+  {
+    "poi_id": 14082,
+    "title": "Prosperity Street Promenade",
+    "description": "Shopping Center in Del Perro. \n\nHome to Entertainment: \n- Astro Theaters\n- Dionysia Theaters. \n\nEating Establishments:\n- Al Dente's\n- The Fish Net\n- Lettuce Be\n- Nutsaki\n- Taco Bomb. \n\nShopping: \n- Alphabetz\n- Derriere\n- DidierSachs\n- Double Denim\n- Heroin Chic\n- Lârs&Elbö\n- Lézard\n- Miss T\n- Peckerwood\n- Pharaoh\n- Ranch Jeans\n- Scarper\n- Spines Bookstore\n- [Suburban](https://gta-5-map.com?locationIds=12625)\n- White Widow\n- UniversalUniform\n- ZiP \n\nBased on real-life shopping center, Third Street Promenade, in Santa Monica, CA.",
+    "x": -1253.25,
+    "y": -751.82
+  },
+  {
+    "poi_id": 14084,
+    "title": "The Archipelago",
+    "description": "Luxury Hotel, with Enema Store, in Rockford Hills. Based on real-life luxury hotel, The Peninsula, at 9882 S Santa Monica Blvd, Beverly Hills, CA 90212.",
+    "x": -1104.62,
+    "y": -343.06
+  },
+  {
+    "poi_id": 14086,
+    "title": "Crastenburg Hotel ",
+    "description": "Luxury Hotel in Pacific Bluffs. Based on real-life Ocean Towers at 201 Ocean Ave, Santa Monica CA 90401.",
+    "x": -1881.3,
+    "y": -376.66
+  },
+  {
+    "poi_id": 14102,
+    "title": "Cemetary",
+    "description": "",
+    "x": -1655.83,
+    "y": -244.41
+  },
+  {
+    "poi_id": 14110,
+    "title": "Del Perro Car Park",
+    "description": "",
+    "x": -1224.81,
+    "y": -643.94
+  },
+  {
+    "poi_id": 14126,
+    "title": "Von Crastenburg Richman",
+    "description": "The Von Crastenburg, Richman. Based on the real-life Beverly Hilton at 9876 Wilshire Blvd, Beverly Hills, CA 90210.",
+    "x": -1200.08,
+    "y": -194.95
+  },
+  {
+    "poi_id": 14127,
+    "title": "Hotel",
+    "description": "Luxury Hotel. Based on real-life Hotel Casa Del Mar at 1910 Ocean Way, Santa Monica, CA 90405.",
+    "x": -1413.6,
+    "y": -1003.4
+  },
+  {
+    "poi_id": 12737,
+    "title": "Tivoli Cinema",
+    "description": "Can be purchased as [Michael](https://gta-5-map.com?locationIds=12735).",
+    "x": -1436.34,
+    "y": -205.18
+  },
+  {
+    "poi_id": 12625,
+    "title": "Suburban",
+    "description": "",
+    "x": -1208.89,
+    "y": -752.11
+  },
+  {
+    "poi_id": 12736,
+    "title": "Ponsonbys",
+    "description": "",
+    "x": -1445.44,
+    "y": -268.85
+  },
+  {
+    "poi_id": 12864,
+    "title": "Burger Shot",
+    "description": "",
+    "x": -1178.76,
+    "y": -878.89
+  },
+  {
+    "poi_id": 14062,
+    "title": "Taco Bomb",
+    "description": "",
+    "x": -1507.14,
+    "y": -429.75
+  },
+  {
+    "poi_id": 14063,
+    "title": "Wigwam Burger",
+    "description": "",
+    "x": -1495.77,
+    "y": -428.61
+  },
+  {
+    "poi_id": 14064,
+    "title": "Bean Machine",
+    "description": "",
+    "x": -1528.75,
+    "y": -435.43
+  },
+  {
+    "poi_id": 12623,
+    "title": "Lookout Point",
+    "description": "",
+    "x": -1668.34,
+    "y": -995.44
+  },
+  {
+    "poi_id": 12631,
+    "title": "Lookout Point",
+    "description": "",
+    "x": -1779.8,
+    "y": -158.56
+  },
+  {
+    "poi_id": 12624,
+    "title": "Vespucci Police Department",
+    "description": "",
+    "x": -1081.52,
+    "y": -813.51
+  },
+  {
+    "poi_id": 85422,
+    "title": "Del Perro Police Station",
+    "description": "",
+    "x": -1573.02,
+    "y": -964.03
+  },
+  {
+    "poi_id": 12796,
+    "title": "Rob's Liquor",
+    "description": "- Average Take: $725\r\n- Cash Registers: 1\r\n\r\nAlley system is useful for hiding out when the police arrive. Otherwise, an escape vehicle is necessary.\r\n\r\n**Note:** Cashier is usually armed",
+    "x": -1198.66,
+    "y": -902.2
+  },
+  {
+    "poi_id": 12797,
+    "title": "Rob's Liquor",
+    "description": "- Average Take: $515 - $600\r\n- Cash Registers: 1\r\n\r\nPolice arrive quickly - escape vehicle necessary.",
+    "x": -1488.66,
+    "y": -387.11
+  },
+  {
+    "poi_id": 12630,
+    "title": "Tennis Courts",
+    "description": "",
+    "x": -1363.56,
+    "y": -97.16
+  },
+  {
+    "poi_id": 13979,
+    "title": "Franklin and Lamar",
+    "description": "**Gold Medal Requirements:**\n- Not a Scratch - Deliver the repo car with minimal damage\n- Focused Driver - Use Franklin's special ability for 7 seconds\n- Winner - Win the race against Lamar\n- We Come in Peace - Avoid hitting any aliens in the movie studio\n\n**Next Mission:** [Repossession](https://gta-5-map.com?locationIds=13982)",
+    "x": -1945.27,
+    "y": -542.32
+  },
+  {
+    "poi_id": 469957,
+    "title": "The Hotel Assassination",
+    "description": "_Tip: Invest in Betta Pharmaceuticals before completing this mission to make massive profit._\n\n**Gold Medal Requirements:**\n- Sniper Boy - Kill the target using a Sniper Rifle\n\n**Next Mission:** [The Multi-Target Assassination](https://gta-5-map.com?locationIds=471255)",
+    "x": -1515.6,
+    "y": -937.52
+  },
+  {
+    "poi_id": 469958,
+    "title": "Deep Inside",
+    "description": "**Gold Medal Requirements:**\n- Not a Scratch - Deliver the JB 700 with minimal damage\n- Fastest Speed - Reach top speed in the JB 700\n- Stealthy Recasting - Knock out the actor with a stealth attack\n- Premature Ejector - Use the ejector seat within 10 seconds\n- Second Strike - Run over the actor as you escape in the JB 700\n\n**Next Mission:** [Surveying the Score](https://gta-5-map.com?locationIds=471598)",
+    "x": -1098.78,
+    "y": -433.16
+  },
+  {
+    "poi_id": 471168,
+    "title": "Shop Robbery 2",
+    "description": "**Available to all characters.**\n\nKill the thieves and return their ill gotten gains or keep them for yourself.",
+    "x": -1204.63,
+    "y": -773.42
+  },
+  {
+    "poi_id": 13381,
+    "title": "Mary-Ann (1) - Exercising Demons - Michael",
+    "description": "**Character:** **Character:** Michael\r\n\n**Prerequisites:** Complete [Complications](https://gta-5-map.com?locationIds=13983) and [Tonya (1) - Pulling Favors](https://gta-5-map.com?locationIds=14363)\n\n**Gold Medal Requirements:**\n- Contender - Win the race without using shortcuts",
+    "x": -1866.8,
+    "y": -449.65
+  },
+  {
+    "poi_id": 13383,
+    "title": "Nigel (6) - Vinewood Souvenirs - Al Di Napoli",
+    "description": "**Character:** Trevor\n\n**Gold Medal Requirements:**\n- Stalker - Stay close to Al Di Napoli throughout the chase.\r\n- Accident and Emergency - Avoid hitting anyone in the hospital.\r\n- Not a Scratch - Complete with minimal damage to Nigel's car",
+    "x": -1353.04,
+    "y": -693.55
+  },
+  {
+    "poi_id": 13143,
+    "title": "Epsilon Tract #10",
+    "description": "Near a tombstone on the island in the cemetery.",
+    "x": -1729.19,
+    "y": -176.75
+  },
+  {
+    "poi_id": 13157,
+    "title": "Knife Flight #2",
+    "description": "",
+    "x": -1559.74,
+    "y": -547.43
+  },
+  {
+    "poi_id": 13158,
+    "title": "Knife Flight #3",
+    "description": "",
+    "x": -1473.87,
+    "y": -582.68
+  },
+  {
+    "poi_id": 13159,
+    "title": "Knife Flight #4",
+    "description": "",
+    "x": -1190.7,
+    "y": -374.6
+  },
+  {
+    "poi_id": 13209,
+    "title": "Knife Flight #1",
+    "description": "Perform a knife flight between the two tall buildings opposite the cemetery.",
+    "x": -1860.54,
+    "y": -335.94
+  },
+  {
+    "poi_id": 13034,
+    "title": "Letter Scrap",
+    "description": "On the upper stairwell, surrounded by air conditioning units, on the Northwest side of the Stage 13/14 building.\n\nBe ready to receive a wanted level if you're spotted.",
+    "x": -1249.83,
+    "y": -508.77
+  },
+  {
+    "poi_id": 13035,
+    "title": "Letter Scrap",
+    "description": "In the church graveyard, on a small island in the middle of the pond.",
+    "x": -1724.07,
+    "y": -190.4
+  },
+  {
+    "poi_id": 14310,
+    "title": "Mosaic",
+    "description": "On the foundation of a house next to the church",
+    "x": -1714.4,
+    "y": -254.64
+  },
+  {
+    "poi_id": 14311,
+    "title": "Mosaic",
+    "description": "On the staircase, on a step next to a street lamp",
+    "x": -1935.03,
+    "y": -401.32
+  },
+  {
+    "poi_id": 14313,
+    "title": "Mosaic",
+    "description": "North east top corner wall of Al Dente's italian restaurant",
+    "x": -1382.32,
+    "y": -894.81
+  },
+  {
+    "poi_id": 14330,
+    "title": "Mosaic",
+    "description": "Front of the building near the staircase",
+    "x": -1374.93,
+    "y": -519.58
+  },
+  {
+    "poi_id": 14331,
+    "title": "Mosaic",
+    "description": "Rooftop - behind the store's sign",
+    "x": -1381.19,
+    "y": -352.43
+  },
+  {
+    "poi_id": 12734,
+    "title": "Property: Los Santos Golf Club",
+    "description": "- Cost: $150,000,000\r\n- Characters: Any\r\n- Income: $264,500 / week\r\n\r\nThis property grants the purchaser the ability to play golf for free, and wear any clothing while golfing.\r\n\r\nNote: This property is potentially the worst investment to make, due to the sheer amount of time it takes to turn a profit.",
+    "x": -1393.13,
+    "y": -20.98
+  },
+  {
+    "poi_id": 12735,
+    "title": "Property: Tivoli Cinema",
+    "description": "- Cost: $30,000,000\r\n- Characters: Michael\r\n- Income: $142,300 / week\r\n\r\nTivoli Cinema provides the citizens of Los Santos with feature films.\r\n\r\nOccasionally Michael will be called to defend the theater from gang attacks, promote the theater by air-dropping flyers, or recovering cash after a robbery.",
+    "x": -1399.95,
+    "y": -252.94
+  },
+  {
+    "poi_id": 13276,
+    "title": "Real Estate - Lenny Avery #1",
+    "description": "",
+    "x": -1641.05,
+    "y": -410.99
+  },
+  {
+    "poi_id": 13277,
+    "title": "Real Estate - Lenny Avery #2",
+    "description": "",
+    "x": -1786.62,
+    "y": -433.73
+  },
+  {
+    "poi_id": 13278,
+    "title": "Real Estate - Lenny Avery #3",
+    "description": "",
+    "x": -1470.46,
+    "y": -3.92
+  },
+  {
+    "poi_id": 12849,
+    "title": "Spaceship Part",
+    "description": "In the back lot of the Richards Majestic Movie Studio, just NorthEast of the Stage 13/14 building. Part is on the third floor roof (fourth floor balcony) of one of the Spanish villas, next to a pile of lumber, accessible via stairway most of the way and a wall climb for the last portion.\n\n*Note: If you have not completed certain missions, you will get a 2 Star wanted level for entering the lot.*\n\n\n**Recommended Vehicle:** Foot",
+    "x": -1182.74,
+    "y": -519.58
+  },
+  {
+    "poi_id": 13356,
+    "title": "Spaceship Part",
+    "description": "On a small island in the long water pool running along the right side of the 7th Hole fairway of the LS Golf Club.",
+    "x": -1176.48,
+    "y": -56.83
+  },
+  {
+    "poi_id": 12936,
+    "title": "Stunt Jump #9",
+    "description": "Jump off the Freeway and don't hit any vehicles.\r\n\r\n- **Preferred Vehicle:** Bike or Sports Car.",
+    "x": -1625.13,
+    "y": -713.77
+  },
+  {
+    "poi_id": 13722,
+    "title": "Jesse",
+    "description": "Drops $12 in reference to the 12 disciples.",
+    "x": -1616.88,
+    "y": -970.85
+  },
+  {
+    "poi_id": 14103,
+    "title": "Body Armor",
+    "description": "Outside the police station, next to a metal statue.",
+    "x": -1120.09,
+    "y": -858.35
+  },
+  {
+    "poi_id": 469849,
+    "title": "Body Armor",
+    "description": "On the ground toward the end of the concrete structure near the steps of the building.",
+    "x": -1389.5,
+    "y": -508.28
+  },
+  {
+    "poi_id": 13648,
+    "title": "Health Pack",
+    "description": "Next to a trailer, to your left when you enter the movie studio from the lift gate.",
+    "x": -1043.64,
+    "y": -508.21
+  },
+  {
+    "poi_id": 1043003,
+    "title": "Health Pack",
+    "description": "",
+    "x": -1596.84,
+    "y": -586.59
+  },
+  {
+    "poi_id": 12891,
+    "title": "Dinka Double-T",
+    "description": "The Dinka Double-T motorbike required for the Epsilon Program mission [Assuming the Truth](https://gta-5-map.com?locationIds=13403)\n\nLocated in one of the parking spaces outside of the LifeInvader offices.",
+    "x": -1082.66,
+    "y": -219.96
+  },
+  {
+    "poi_id": 12928,
+    "title": "Helicopter: Police Maverick",
+    "description": "",
+    "x": -1098.58,
+    "y": -832.27
+  },
+  {
+    "poi_id": 13012,
+    "title": "Sports: Comet",
+    "description": "Near the Shrink's office.",
+    "x": -1943.56,
+    "y": -525.83
+  },
+  {
+    "poi_id": 13354,
+    "title": "Chariot Romero Hearse",
+    "description": "In God's parking lot",
+    "x": -1661.53,
+    "y": -258.27
+  },
+  {
+    "poi_id": 13414,
+    "title": "Motorcycle: Western Bagger",
+    "description": "",
+    "x": -1509.13,
+    "y": -367.78
+  },
+  {
+    "poi_id": 13416,
+    "title": "Shitzu Vader",
+    "description": "",
+    "x": -1227.09,
+    "y": -697.53
+  },
+  {
+    "poi_id": 13417,
+    "title": "Pegassi Bati 801",
+    "description": "",
+    "x": -1117.06,
+    "y": -913.13
+  },
+  {
+    "poi_id": 13828,
+    "title": "Parked Police Car",
+    "description": "**Not 100%, but most of the time a police car will be sitting right where you turn to the pier parking lot**",
+    "x": -1595.02,
+    "y": -933.81
+  },
+  {
+    "poi_id": 13869,
+    "title": "Police Riot",
+    "description": "",
+    "x": -1031.48,
+    "y": -870.36
+  },
+  {
+    "poi_id": 13905,
+    "title": "Police/Ambulance/Buzzard Helicopter",
+    "description": "**Occasionally, three types of helicopters (The Police Maverick, The Ambulance Maverick, and The Buzzard) Will spawn here. Note: Sometimes none of them will appear at all but if you leave the area and come back they will eventually appear.**",
+    "x": -1090.05,
+    "y": -841.36
+  },
+  {
+    "poi_id": 14200,
+    "title": "Armored Truck",
+    "description": "Tuesday 16:00-17:00",
+    "x": -1367.54,
+    "y": -793.61
+  },
+  {
+    "poi_id": 12976,
+    "title": "Sawed-Off Shotgun",
+    "description": "On a covered walkway inside the building, up the stairs.\n\nVery powerful Shotgun variant with low range, fire-rate and accuracy.\n\n**Features:**\n\n- Can be used in vehicle combat\n\n**Upgrades:**\n\n- None.\n\n**Customization:** \n\n- Tinted (black)\n- Army\n- LSPD",
+    "x": -1040.01,
+    "y": -827.15
+  },
+  {
+    "poi_id": 12981,
+    "title": "Pistol",
+    "description": "On the bottom of an open grave\n\nStandard .45 caliber Pistol.\n\n**Features:**\n\n- Clip (12 bullets)\n\n**Upgrades:**\n\n- Clip (16 bullets) - $387\n- Flashlight\n- Suppressor\n\n**Customization:**\n\n- Tinted (black)\n- Army\n- LSPD",
+    "x": -1764.44,
+    "y": -232.47
+  },
+  {
+    "poi_id": 13078,
+    "title": "Sticky Bomb",
+    "description": "On second floor of the unfinished building. Up the stairs, near a table with a bluebrint and some tools.",
+    "x": -1130.71,
+    "y": -935.87
+  },
+  {
+    "poi_id": 12943,
+    "title": "Hitchhiker - Airport Ride - Tinkle stock option",
+    "description": "This is where you can be lucky and find the guy who wants a ride to the airport. Make it in time and he will give you stock trading tip. Invest in Tinkle (TNK) on BAWSAQ and then later sell them once the peak starts straightening out.\n\n*Tip:* don't pick up this guy unless you've finished the game and have the money from the last heist.",
+    "x": -1370.95,
+    "y": -829.43
+  },
+  {
+    "poi_id": 13236,
+    "title": "Del Perro Pier",
+    "description": "A Cool Pier with Rollercoasters, Ferris Weels etc. Is a good place to enjoy and relax and is very cool to make bike rides.",
+    "x": -1476.72,
+    "y": -791.9
+  },
+  {
+    "poi_id": 13499,
+    "title": "Del Perro Beach",
+    "description": "",
+    "x": -1758.19,
+    "y": -815.21
+  },
+  {
+    "poi_id": 13743,
+    "title": "Bahama Mamas West Bar",
+    "description": "Can be visited while hanging out with another character in story mode.",
+    "x": -1400.24,
+    "y": -571.6
+  },
+  {
+    "poi_id": 13850,
+    "title": "Del Perro Railway Station",
+    "description": "Underground Railway Station",
+    "x": -1358.44,
+    "y": -495.13
+  },
+  {
+    "poi_id": 13992,
+    "title": "Bertolt Beach House",
+    "description": "",
+    "x": -1766.09,
+    "y": -697.81
+  },
+  {
+    "poi_id": 14022,
+    "title": "Rockford Hills Drive",
+    "description": "Street",
+    "x": -1248.49,
+    "y": -558.24
+  }
+]

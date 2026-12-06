@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 14355,
+    "title": "Bike Thief City 1",
+    "description": "**Available to all characters.**\n\nKill the thief and return the bike to increase your driving ability, or keep it for yourself.\n\nReturning the bike is much more profitable, as you'll receive $100,000 worth of Animal Ark stocks a few days later.",
+    "x": 452.07,
+    "y": -1915.9
+  },
+  {
+    "poi_id": 13396,
+    "title": "Rampage (2) - Vagos",
+    "description": "**Trevor's Mission**\n\n**Gold Medal Requirements:**\n- Get 45 Kills\n- Get 6 Headshots\n- Destroy 2 Vehicles",
+    "x": 472.54,
+    "y": -1848.6
+  },
+  {
+    "poi_id": 14036,
+    "title": "Jamestown St.",
+    "description": "",
+    "x": 341.19,
+    "y": -1969.34
+  },
+  {
+    "poi_id": 14037,
+    "title": "Little Bighorn Ave.",
+    "description": "",
+    "x": 478.8,
+    "y": -1922.72
+  }
+]

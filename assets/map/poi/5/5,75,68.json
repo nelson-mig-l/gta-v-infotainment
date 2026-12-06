@@ -1,0 +1,37 @@
+[
+  {
+    "poi_id": 85170,
+    "title": "Minisub",
+    "description": "**Prerequisite:** Choose either option (Offshore or Freighter) for the Merryweather Heist.\n\n**Gold Medal Requirements:**\n- Time - Complete within 8:30\n- No Boarding - Steal the Submersible without boarding the boat\n\n**Next Mission:**\n- [Cargobob](https://gta-5-map.com?locationIds=85169) (Offshore)\n- [The Merryweather Heist](https://gta-5-map.com?locationIds=85165) (Freighter)",
+    "x": 1267.48,
+    "y": -3053.55
+  },
+  {
+    "poi_id": 13045,
+    "title": "Letter Scrap",
+    "description": "On top of a mid-level shipping container resting between two higher level containers. Can be reached via helicopter or using parkour skills via the crane.",
+    "x": 1026.39,
+    "y": -3038.77
+  },
+  {
+    "poi_id": 13593,
+    "title": "Submarine Part #22",
+    "description": "",
+    "x": 1169.11,
+    "y": -2846.03
+  },
+  {
+    "poi_id": 13433,
+    "title": "SUV: Canis Mesa",
+    "description": "",
+    "x": 1183.86,
+    "y": -2947.02
+  },
+  {
+    "poi_id": 14154,
+    "title": "Daisy-Lee",
+    "description": "A Cargo Vessel carrying a Submarine used for the Merryweather Heist",
+    "x": 1254.97,
+    "y": -2989.7
+  }
+]

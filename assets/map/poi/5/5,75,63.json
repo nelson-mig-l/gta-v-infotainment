@@ -1,0 +1,51 @@
+[
+  {
+    "poi_id": 12906,
+    "title": "Hidden Package #8",
+    "description": "Hidden Package Briefcase $11,000.\nThe case is located inside a wrecked tanker ship just south of the LS Docks. Swim inside the wreckage to find the case sitting on the ocean floor.\n\n**Bug:** Recently, hidden packages haven't been appearing properly. If you don't see it, quick save and re-load the game and it will be there.\n\n**Tip**: Best way to collect packages is with the Nagasaki Dinghy, which has scuba equipment. Simply search for \"Dinghy\" using the search feature.",
+    "x": -88.13,
+    "y": -2847.74
+  },
+  {
+    "poi_id": 12926,
+    "title": "Armor",
+    "description": "",
+    "x": -154.09,
+    "y": -2872.18
+  },
+  {
+    "poi_id": 12927,
+    "title": "Health Pack",
+    "description": "",
+    "x": -200.71,
+    "y": -2880.14
+  },
+  {
+    "poi_id": 13304,
+    "title": "Sawed-Off Shotgun",
+    "description": "On the seabed.\n\nVery powerful Shotgun variant with low range, fire-rate and accuracy.\r\n\r\n**Features:**\r\n\r\n- Can be used in vehicle combat\r\n\r\n**Upgrades:**\r\n\r\n- None.\r\n\r\n**Customization:** \r\n\r\n- Tinted (black)\r\n- Army\r\n- LSPD",
+    "x": -114.09,
+    "y": -2863.3
+  },
+  {
+    "poi_id": 13305,
+    "title": "Hand Grenade",
+    "description": "",
+    "x": -225.54,
+    "y": -2826.91
+  },
+  {
+    "poi_id": 13307,
+    "title": "Pistol",
+    "description": "Very close to the body armor on the seabed.",
+    "x": -165.26,
+    "y": -2876.94
+  },
+  {
+    "poi_id": 13785,
+    "title": "RPG",
+    "description": "Under boat on far side",
+    "x": -157.31,
+    "y": -2893.49
+  }
+]

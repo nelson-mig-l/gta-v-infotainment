@@ -1,0 +1,37 @@
+[
+  {
+    "poi_id": 12635,
+    "title": "Barber",
+    "description": "",
+    "x": -819.95,
+    "y": -165.38
+  },
+  {
+    "poi_id": 471173,
+    "title": "Shop Robbery 1",
+    "description": "**Available to all characters.**\r\n\r\nKill the thieves and return their ill gotten gains or keep them for yourself.",
+    "x": -835.87,
+    "y": -181.3
+  },
+  {
+    "poi_id": 14332,
+    "title": "Mosaic",
+    "description": "On the edge of a stone bench that's near the fountain.",
+    "x": -1021.81,
+    "y": -168.23
+  },
+  {
+    "poi_id": 13279,
+    "title": "Real Estate - Lenny Avery #4",
+    "description": "",
+    "x": -829.05,
+    "y": -19.84
+  },
+  {
+    "poi_id": 13851,
+    "title": "Portola Drive Railway Station",
+    "description": "Underground Railway Station",
+    "x": -828.48,
+    "y": -108.53
+  }
+]

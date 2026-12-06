@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 12791,
+    "title": "Rob's Liquor",
+    "description": "- Average Take: $250 - $700\r\n- Cash Registers: 1\r\n\r\nRiver is useful for getaway if no vehicle is available.",
+    "x": 1142.95,
+    "y": -1011.36
+  },
+  {
+    "poi_id": 471066,
+    "title": "ATM Robbery",
+    "description": "**Available to all characters.**\n\nKill the thief to return their victim's money or keep it for yourself.",
+    "x": 1095.19,
+    "y": -769.73
+  },
+  {
+    "poi_id": 13115,
+    "title": "Under the Bridge",
+    "description": "Right side under the overpass.",
+    "x": 1052.47,
+    "y": -981.79
+  }
+]

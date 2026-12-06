@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 12709,
+    "title": "Mount Zonah Medical Center",
+    "description": "",
+    "x": -473.09,
+    "y": -337.08
+  },
+  {
+    "poi_id": 13145,
+    "title": "Taxi Mission #1",
+    "description": "Pick your passenger up at the entrance of the medical center. He enjoys an adrenaline rush so feel free to drive like a maniac (without crashing!).",
+    "x": -455.9,
+    "y": -357.24
+  },
+  {
+    "poi_id": 14333,
+    "title": "Mosaic",
+    "description": "On one of the brick wall's supports near the Del Perro Freeway.",
+    "x": -494.13,
+    "y": -450.22
+  },
+  {
+    "poi_id": 13662,
+    "title": "Health Pack",
+    "description": "",
+    "x": -471.38,
+    "y": -440.27
+  }
+]

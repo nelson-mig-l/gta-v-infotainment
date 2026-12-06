@@ -1,0 +1,93 @@
+[
+  {
+    "poi_id": 12670,
+    "title": "Ammu-Nation",
+    "description": "**10% Discount:** Successfully complete all Bronze Gun Range Challenges.\r\n\r\n**15% Discount:** Successfully complete all Silver Gun Range Challenges.\r\n\r\n**25% Discount:** Successfully complete all Gold Gun Range Challenges.\r\n\r\n*Note:* Discounts attached to character.",
+    "x": 818.84,
+    "y": -2167.76
+  },
+  {
+    "poi_id": 12731,
+    "title": "Los Santos",
+    "description": "**Sea Race**",
+    "x": 656.21,
+    "y": -2104.08
+  },
+  {
+    "poi_id": 12732,
+    "title": "Shooting Range",
+    "description": "",
+    "x": 823.38,
+    "y": -2216.65
+  },
+  {
+    "poi_id": 13322,
+    "title": "Security Van 9",
+    "description": "**Available to all characters.**",
+    "x": 868.31,
+    "y": -2073.95
+  },
+  {
+    "poi_id": 13044,
+    "title": "Letter Scrap",
+    "description": "Located on a service platform on the West side of the train tunnel beneath Popular Street, just down the way from an entrance to the South by the water.\n\nThe tunnel may be entered a short distance away with a car.",
+    "x": 753.44,
+    "y": -2321.27
+  },
+  {
+    "poi_id": 13589,
+    "title": "Submarine Part #19",
+    "description": "Located under the highway overpass/bridge. Next to what appears to be a sunken crane arm or other trussed member.",
+    "x": 585.7,
+    "y": -2473.07
+  },
+  {
+    "poi_id": 13590,
+    "title": "Submarine Part #18",
+    "description": "Located up the canal, among steel beam wreckage next to the Ski-Doo races.",
+    "x": 631.19,
+    "y": -2150.13
+  },
+  {
+    "poi_id": 13118,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 629.41,
+    "y": -2062.01
+  },
+  {
+    "poi_id": 13125,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 595.86,
+    "y": -2513.43
+  },
+  {
+    "poi_id": 13435,
+    "title": "Utility: Docktug",
+    "description": "",
+    "x": 607.74,
+    "y": -2498.26
+  },
+  {
+    "poi_id": 13436,
+    "title": "Commercial: MTL Pounder",
+    "description": "",
+    "x": 736.25,
+    "y": -2374.24
+  },
+  {
+    "poi_id": 13437,
+    "title": "Commercial: MTL Packer",
+    "description": "",
+    "x": 801.69,
+    "y": -2064.95
+  },
+  {
+    "poi_id": 471604,
+    "title": "Slaughterhouse",
+    "description": "You'll find Michael here during the [Fresh Meat](https://gta-5-map.com?locationIds=13999) mission.",
+    "x": 968.31,
+    "y": -2170.18
+  }
+]

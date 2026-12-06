@@ -1,0 +1,44 @@
+[
+  {
+    "poi_id": 14109,
+    "title": "GWC and Golfing Society",
+    "description": "",
+    "x": -1299.87,
+    "y": 341.1
+  },
+  {
+    "poi_id": 14125,
+    "title": "The Richman Hotel",
+    "description": "The Richman Hotel. Based on the real-life Beverly Hills Hotel at 9641 Sunset Blvd, Beverly Hills, CA 90210.",
+    "x": -1321.48,
+    "y": 283.75
+  },
+  {
+    "poi_id": 13152,
+    "title": "Taxi Mission #8",
+    "description": "Your eighth passenger waits at the **Richman Hotel.** You'll need a 4-seater for this one.",
+    "x": -1287.36,
+    "y": 261.01
+  },
+  {
+    "poi_id": 13373,
+    "title": "A Starlet in Vinewood",
+    "description": "**Character:** Franklin, after finding all 50 Letter Scraps \r\n\r\n**Gold Medal Requirements:**\r\n- Cut! - Kill Dreyfuss",
+    "x": -1495.2,
+    "y": 472.06
+  },
+  {
+    "poi_id": 12867,
+    "title": "Stunt Jump #11",
+    "description": "Try to land in the intersection of the streets below without hitting a tree or any traffic.\r\n\r\n- **Preferred Vehicle:** Any",
+    "x": -1450.56,
+    "y": 421.9
+  },
+  {
+    "poi_id": 13454,
+    "title": "Sports: Invetero Coquette",
+    "description": "",
+    "x": -1318.16,
+    "y": 292.18
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 13776,
+    "title": "Air Field",
+    "description": "",
+    "x": 1411.35,
+    "y": 3166.11
+  },
+  {
+    "poi_id": 14070,
+    "title": "sandy shores airfield",
+    "description": "come around 6.00 in the evening or 4.00 and a mammatus/cuban 800 and stunt plane will land",
+    "x": 1116.8,
+    "y": 3126.22
+  },
+  {
+    "poi_id": 14155,
+    "title": "Helicopters",
+    "description": "Helicopters now spawn in Trevors Airport",
+    "x": 1283.97,
+    "y": 3113.81
+  }
+]

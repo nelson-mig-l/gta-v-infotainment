@@ -1,0 +1,16 @@
+[
+  {
+    "poi_id": 12898,
+    "title": "Jerry Can",
+    "description": "Between pumps at the gas station.\r\n\r\nCan of gasoline that can be used to leave a flammable trail. \r\n\r\n- Ignited by gunshot or Molotov Cocktail.\r\n- Will ignite other objects in its path.",
+    "x": 58.51,
+    "y": 2796.16
+  },
+  {
+    "poi_id": 469925,
+    "title": "Grenade",
+    "description": "Lying on the ground near some dumpsters. Highly explosive device.\r\n\r\n- High cluster damage\r\n- Can trigger chain explosions\r\n- Can kill in one hit",
+    "x": 253.05,
+    "y": 2604.57
+  }
+]

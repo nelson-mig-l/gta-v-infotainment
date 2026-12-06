@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 12632,
+    "title": "Los Santos Golf Club",
+    "description": "",
+    "x": -1352.19,
+    "y": 64.3
+  },
+  {
+    "poi_id": 13453,
+    "title": "Sports: Grotti Carbonizzare",
+    "description": "",
+    "x": -1353.41,
+    "y": 255.8
+  },
+  {
+    "poi_id": 12924,
+    "title": "Playboy Mansion (Richman)",
+    "description": "Complete with rocky grotto and topless girls.\n\nCome at night and there's a party going on in the back.",
+    "x": -1524.2,
+    "y": 143.27
+  },
+  {
+    "poi_id": 13329,
+    "title": "Gate Glitch",
+    "description": "Throttle in direction of the gate until it opens fully and you'll be launched.",
+    "x": -1454.54,
+    "y": 39.29
+  }
+]

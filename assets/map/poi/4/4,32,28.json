@@ -1,0 +1,100 @@
+[
+  {
+    "poi_id": 14080,
+    "title": "The Jetty",
+    "description": "Luxury Condos/Apartments. Based on real life structure at 101 Ocean Ave, Santa Monica, CA 90402.",
+    "x": -2009.52,
+    "y": -341.63
+  },
+  {
+    "poi_id": 14086,
+    "title": "Crastenburg Hotel ",
+    "description": "Luxury Hotel in Pacific Bluffs. Based on real-life Ocean Towers at 201 Ocean Ave, Santa Monica CA 90401.",
+    "x": -1881.3,
+    "y": -376.66
+  },
+  {
+    "poi_id": 14102,
+    "title": "Cemetary",
+    "description": "",
+    "x": -1655.83,
+    "y": -244.41
+  },
+  {
+    "poi_id": 12631,
+    "title": "Lookout Point",
+    "description": "",
+    "x": -1779.8,
+    "y": -158.56
+  },
+  {
+    "poi_id": 13381,
+    "title": "Mary-Ann (1) - Exercising Demons - Michael",
+    "description": "**Character:** **Character:** Michael\r\n\n**Prerequisites:** Complete [Complications](https://gta-5-map.com?locationIds=13983) and [Tonya (1) - Pulling Favors](https://gta-5-map.com?locationIds=14363)\n\n**Gold Medal Requirements:**\n- Contender - Win the race without using shortcuts",
+    "x": -1866.8,
+    "y": -449.65
+  },
+  {
+    "poi_id": 13143,
+    "title": "Epsilon Tract #10",
+    "description": "Near a tombstone on the island in the cemetery.",
+    "x": -1729.19,
+    "y": -176.75
+  },
+  {
+    "poi_id": 13209,
+    "title": "Knife Flight #1",
+    "description": "Perform a knife flight between the two tall buildings opposite the cemetery.",
+    "x": -1860.54,
+    "y": -335.94
+  },
+  {
+    "poi_id": 13035,
+    "title": "Letter Scrap",
+    "description": "In the church graveyard, on a small island in the middle of the pond.",
+    "x": -1724.07,
+    "y": -190.4
+  },
+  {
+    "poi_id": 14310,
+    "title": "Mosaic",
+    "description": "On the foundation of a house next to the church",
+    "x": -1714.4,
+    "y": -254.64
+  },
+  {
+    "poi_id": 14311,
+    "title": "Mosaic",
+    "description": "On the staircase, on a step next to a street lamp",
+    "x": -1935.03,
+    "y": -401.32
+  },
+  {
+    "poi_id": 13276,
+    "title": "Real Estate - Lenny Avery #1",
+    "description": "",
+    "x": -1641.05,
+    "y": -410.99
+  },
+  {
+    "poi_id": 13277,
+    "title": "Real Estate - Lenny Avery #2",
+    "description": "",
+    "x": -1786.62,
+    "y": -433.73
+  },
+  {
+    "poi_id": 13354,
+    "title": "Chariot Romero Hearse",
+    "description": "In God's parking lot",
+    "x": -1661.53,
+    "y": -258.27
+  },
+  {
+    "poi_id": 12981,
+    "title": "Pistol",
+    "description": "On the bottom of an open grave\n\nStandard .45 caliber Pistol.\n\n**Features:**\n\n- Clip (12 bullets)\n\n**Upgrades:**\n\n- Clip (16 bullets) - $387\n- Flashlight\n- Suppressor\n\n**Customization:**\n\n- Tinted (black)\n- Army\n- LSPD",
+    "x": -1764.44,
+    "y": -232.47
+  }
+]

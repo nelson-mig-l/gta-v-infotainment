@@ -1,0 +1,37 @@
+[
+  {
+    "poi_id": 12748,
+    "title": "The Fall of the Alamo",
+    "description": "",
+    "x": 2567.94,
+    "y": 4987.57
+  },
+  {
+    "poi_id": 13090,
+    "title": "Under the Bridge",
+    "description": "Helicopter recommended (but not a Maverick, as it's too big.)",
+    "x": 2687.35,
+    "y": 4895.48
+  },
+  {
+    "poi_id": 13091,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 2851.11,
+    "y": 4995.53
+  },
+  {
+    "poi_id": 13573,
+    "title": "quad spawn",
+    "description": "",
+    "x": 2590.11,
+    "y": 4730.05
+  },
+  {
+    "poi_id": 12994,
+    "title": "Sawed-Off Shotgun",
+    "description": "Next to a door and some train tracks.\n\nVery powerful Shotgun variant with low range, fire-rate and accuracy.\n\n**Features:**\n\n- Can be used in vehicle combat\n\n**Upgrades:**\n\n- None.\n\n**Customization:** \n\n- Tinted (black)\n- Army\n- LSPD",
+    "x": 2968.25,
+    "y": 4666.94
+  }
+]

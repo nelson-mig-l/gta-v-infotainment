@@ -1,0 +1,37 @@
+[
+  {
+    "poi_id": 13720,
+    "title": "Del Pierro Park",
+    "description": "Del Pierro Park",
+    "x": -1836.37,
+    "y": -1206.65
+  },
+  {
+    "poi_id": 13031,
+    "title": "Letter Scrap",
+    "description": "On the upper balcony of the Pearls Seafood Restaurant, at the end of the Del Perro Pier.",
+    "x": -1827.56,
+    "y": -1198.97
+  },
+  {
+    "poi_id": 14312,
+    "title": "Mosaic",
+    "description": "Side of last bench to the left on the lower pier",
+    "x": -1829.27,
+    "y": -1262.08
+  },
+  {
+    "poi_id": 12765,
+    "title": "Nuclear Waste",
+    "description": "Found on the sea floor at a depth of around 105 ft.",
+    "x": -1969.72,
+    "y": -1144.39
+  },
+  {
+    "poi_id": 14273,
+    "title": "Peyote",
+    "description": "In the water. A tiny white capsule to the left of the nuclear waste.",
+    "x": -1845.19,
+    "y": -1261.51
+  }
+]

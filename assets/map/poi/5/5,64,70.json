@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 13877,
+    "title": "Armor",
+    "description": "Inside the small lodge in the corner behind the door.",
+    "x": 1678.03,
+    "y": -18.7
+  },
+  {
+    "poi_id": 13834,
+    "title": "Health Pack",
+    "description": "in a technical room inside the damm is a health pack",
+    "x": 1664.95,
+    "y": -0.51
+  },
+  {
+    "poi_id": 13630,
+    "title": "Land Act Dam",
+    "description": "",
+    "x": 1683.36,
+    "y": -52.25
+  }
+]

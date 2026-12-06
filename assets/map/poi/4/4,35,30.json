@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 13199,
+    "title": "Stunt Jump #43",
+    "description": "Go through the canal, jump over the railway and land on the helipad area.\n\n\n- Preferred Vehicle: Bike / Sports Car",
+    "x": -562.93,
+    "y": -1546.92
+  },
+  {
+    "poi_id": 13132,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": -716.54,
+    "y": -1541.23
+  },
+  {
+    "poi_id": 469549,
+    "title": "Crowbar",
+    "description": "Inside the security booth at the entrance to the parking lot.",
+    "x": -668.41,
+    "y": -1998.9
+  },
+  {
+    "poi_id": 13235,
+    "title": "LS River",
+    "description": "LS River Based on LA River ",
+    "x": -537.34,
+    "y": -1538.96
+  }
+]

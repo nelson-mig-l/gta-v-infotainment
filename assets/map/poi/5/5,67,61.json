@@ -1,0 +1,93 @@
+[
+  {
+    "poi_id": 12627,
+    "title": "Ammu-Nation",
+    "description": "**10% Discount:** Successfully complete all Bronze Gun Range Challenges.\n\n**15% Discount:** Successfully complete all Silver Gun Range Challenges.\n\n**25% Discount:** Successfully complete all Gold Gun Range Challenges.\n\n*Note:* Discounts attached to character.",
+    "x": -668.7,
+    "y": -938.58
+  },
+  {
+    "poi_id": 12798,
+    "title": "ATM",
+    "description": "",
+    "x": -707.36,
+    "y": -816.06
+  },
+  {
+    "poi_id": 13238,
+    "title": "ATM",
+    "description": "",
+    "x": -539.62,
+    "y": -856.15
+  },
+  {
+    "poi_id": 595902,
+    "title": "ATM",
+    "description": "",
+    "x": -673.53,
+    "y": -854.65
+  },
+  {
+    "poi_id": 13299,
+    "title": "Weazel News Building",
+    "description": "",
+    "x": -612.97,
+    "y": -934.04
+  },
+  {
+    "poi_id": 12628,
+    "title": "Car Wash",
+    "description": "",
+    "x": -724.42,
+    "y": -936.31
+  },
+  {
+    "poi_id": 13297,
+    "title": "The Bean Machine",
+    "description": "",
+    "x": -663.01,
+    "y": -814.64
+  },
+  {
+    "poi_id": 14060,
+    "title": "Lucky Plucker",
+    "description": "",
+    "x": -594.21,
+    "y": -871.5
+  },
+  {
+    "poi_id": 12922,
+    "title": "Limited LTD Gasoline",
+    "description": "- Average Take: $550 - $800\r\n- Cash Registers: 2\r\n\r\nPolice arrive on the scene quickly - escape vehicle necessary.",
+    "x": -712.62,
+    "y": -910.16
+  },
+  {
+    "poi_id": 471255,
+    "title": "The Multi-Target Assassination",
+    "description": "_Tip: Invest in Debonaire (DEB) before completing this mission to make massive profit._\n\n**Gold Medal Requirements:**\n- Speedy Killer - Kill all targets as quickly as possible\n\n**Next Mission:** [Did Somebody Say Yoga?](https://gta-5-map.com?locationIds=85171)",
+    "x": -698.37,
+    "y": -936.32
+  },
+  {
+    "poi_id": 14175,
+    "title": "Security Van 2",
+    "description": "**Available to all characters.**",
+    "x": -576.58,
+    "y": -904.47
+  },
+  {
+    "poi_id": 1097578,
+    "title": "ATM Robbery",
+    "description": "**Available to all characters.**\n\nKill the thief to return their victim's money or keep it for yourself.",
+    "x": -696.15,
+    "y": -821.79
+  },
+  {
+    "poi_id": 12975,
+    "title": "Jerry Can",
+    "description": "Between petrol pumps at the gas station.\n\nCan of gasoline that can be used to leave a flammable trail\n\n- Ignited by gunshot or Molotov Cocktail.\n- Will ignite other objects in its path.",
+    "x": -731.03,
+    "y": -931.05
+  }
+]

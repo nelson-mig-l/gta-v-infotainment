@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 13191,
+    "title": "Stunt Jump #33",
+    "description": "Use gravel mound to jump East across Buccaneer Way.\n\nStop as soon as you land so you don't die running into barriers and other objects.\n\n**Preferred Vehicle:** Fast Car / Fully Tuned Bike",
+    "x": 651.66,
+    "y": -3016.83
+  },
+  {
+    "poi_id": 13430,
+    "title": "Commercial: JoBuilt Phantom",
+    "description": "",
+    "x": 580.33,
+    "y": -3033.63
+  },
+  {
+    "poi_id": 13904,
+    "title": "Vapid Benson",
+    "description": "[Online]",
+    "x": 538.5,
+    "y": -3039.91
+  }
+]

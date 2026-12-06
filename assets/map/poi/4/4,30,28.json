@@ -1,0 +1,44 @@
+[
+  {
+    "poi_id": 12782,
+    "title": "Limited LTD Gasoline",
+    "description": "- **Average Take:** $1200\r\n- **Cash Registers:** 2\r\n\r\nRun for the hills!",
+    "x": -1809.36,
+    "y": 804.52
+  },
+  {
+    "poi_id": 13270,
+    "title": "Body Armor",
+    "description": "found on the third floor of this home under construction, site. Look by blue tarp used for a side wall & also a ceiling.",
+    "x": -2011.23,
+    "y": 554.37
+  },
+  {
+    "poi_id": 13271,
+    "title": "Body Armor",
+    "description": "On a short wall behind a dumpster, near the gas pumps.",
+    "x": -1797.42,
+    "y": 828.4
+  },
+  {
+    "poi_id": 12983,
+    "title": "Pistol",
+    "description": "On the ground in a recessed walkway near some chain-link fences.\n\nStandard .45 caliber Pistol.\n\n**Features:**\n\n- Clip (12 bullets)\n\n**Upgrades:**\n\n- Clip (16 bullets) - $387\n- Flashlight\n- Suppressor\n\n**Customization:**\n\n- Tinted (black)\n- Army\n- LSPD",
+    "x": -1842.91,
+    "y": 805.66
+  },
+  {
+    "poi_id": 12984,
+    "title": "Jerry Can",
+    "description": "Between pumps at the gas station.\r\n\r\nCan of gasoline that can be used to leave a flammable trail. \r\n\r\n- Ignited by gunshot or Molotov Cocktail.\r\n- Will ignite other objects in its path.",
+    "x": -1803.11,
+    "y": 835.79
+  },
+  {
+    "poi_id": 12986,
+    "title": "SMG",
+    "description": "Outside the building, beneath some arches a few steps away from the pool.\n\nFast-firing Submachine Gun.\n\n**Features:**\n\n- Longer range and better accuracy than the Micro-SMG.\n- Clip (16 rounds).\n\n**Upgrades:**\n\n- Clip (30 rounds)\n- Flashlight\n- Scope\n- Suppressor\n\n**Customization:**\n\n- Tinted (black)\n- Army\n- LSPD",
+    "x": -1600.83,
+    "y": 760.74
+  }
+]

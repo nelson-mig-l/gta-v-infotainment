@@ -1,0 +1,65 @@
+[
+  {
+    "poi_id": 13970,
+    "title": "Cosy cove",
+    "description": "Cool beach with nice view onto the light house.",
+    "x": 3265.93,
+    "y": 5367.27
+  },
+  {
+    "poi_id": 12698,
+    "title": "North East Coast",
+    "description": "**Sea Race**",
+    "x": 3456.13,
+    "y": 5220.65
+  },
+  {
+    "poi_id": 12913,
+    "title": "Letter Scrap",
+    "description": "On the lighthouse deck (north side of the lighthouse rock).",
+    "x": 3464.66,
+    "y": 5203.6
+  },
+  {
+    "poi_id": 13023,
+    "title": "Stunt Jump #12",
+    "description": "Jump from the house driveway to lighthouse on the island.\n\n**Preferred Vehicle:** Anything you're not too fond of. You'll probably lose it to the ocean.",
+    "x": 3377.09,
+    "y": 5199.62
+  },
+  {
+    "poi_id": 13721,
+    "title": "Health Pack",
+    "description": "Next to a picnic table outside a house growing pumpkins.",
+    "x": 3312.34,
+    "y": 5226.26
+  },
+  {
+    "poi_id": 13255,
+    "title": "Quad Bike",
+    "description": "",
+    "x": 3250.29,
+    "y": 5335.48
+  },
+  {
+    "poi_id": 13256,
+    "title": "Speedboats",
+    "description": "Two boats ",
+    "x": 3330.72,
+    "y": 5331.64
+  },
+  {
+    "poi_id": 13264,
+    "title": "Old Tractor",
+    "description": "Old and rusty tractor will spawn in the bush near the house.",
+    "x": 3341.84,
+    "y": 5196.21
+  },
+  {
+    "poi_id": 13969,
+    "title": "Jet Ski (Online)",
+    "description": "",
+    "x": 3435.38,
+    "y": 5217.17
+  }
+]

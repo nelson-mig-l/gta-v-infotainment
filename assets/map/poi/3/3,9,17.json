@@ -1,0 +1,121 @@
+[
+  {
+    "poi_id": 14065,
+    "title": "Up-n-Atom",
+    "description": "",
+    "x": 1666.95,
+    "y": 6465.05
+  },
+  {
+    "poi_id": 12789,
+    "title": "24/7 Supermarket",
+    "description": "- **Average Take:** $950\r\n- **Cash Registers:** 2\r\n\r\nRun into the wilderness to escape the police.",
+    "x": 1716.13,
+    "y": 6457.66
+  },
+  {
+    "poi_id": 12838,
+    "title": "Crash Rescue",
+    "description": "**Available to all characters.**\n\nOnly appears after completing the first heist. Drive the woman home quickly before she bleeds out - when you get there, she'll ask to join your crew as a getaway driver.\n\nBenefits include her excellent driving skills and high composure, while vehicle choice is her lowest stat. Despite her skill, she only asks for a 5% cut - making her a perfect choice as a getaway driver for players wanting to save money while also having a good driver.",
+    "x": 1975.43,
+    "y": 6308.15
+  },
+  {
+    "poi_id": 12873,
+    "title": "Letter Scrap",
+    "description": "Entrance to the Men's Restroom, on the East side of the dirt loop, just North of Dignity Village across Great Ocean Highway.",
+    "x": 1482.99,
+    "y": 6596.37
+  },
+  {
+    "poi_id": 12874,
+    "title": "Letter Scrap",
+    "description": "Inside Dignity Village, at the entrance of one of the white tents towards the southwest corner.",
+    "x": 1463.66,
+    "y": 6382.63
+  },
+  {
+    "poi_id": 12749,
+    "title": "Nuclear Waste",
+    "description": "At the bottom of an underwater cliff at a depth of 435ft",
+    "x": 1770.72,
+    "y": 7002.26
+  },
+  {
+    "poi_id": 12750,
+    "title": "Nuclear Waste",
+    "description": "Inside stone archway at a depth of 120ft",
+    "x": 1395.42,
+    "y": 6915.85
+  },
+  {
+    "poi_id": 12751,
+    "title": "Nuclear Waste",
+    "description": "In a ravine at a depth of 445ft",
+    "x": 1293.07,
+    "y": 7090.94
+  },
+  {
+    "poi_id": 13092,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 1970.88,
+    "y": 6259.83
+  },
+  {
+    "poi_id": 13310,
+    "title": "Health Pack",
+    "description": "On the shelves inside a tent near the letter scrap.",
+    "x": 1435.23,
+    "y": 6395.7
+  },
+  {
+    "poi_id": 12901,
+    "title": "Police Motorcycle ",
+    "description": "",
+    "x": 1476.17,
+    "y": 6476.99
+  },
+  {
+    "poi_id": 13511,
+    "title": "Towtruck",
+    "description": "",
+    "x": 1457.41,
+    "y": 6427.53
+  },
+  {
+    "poi_id": 13867,
+    "title": "Towtruck",
+    "description": "",
+    "x": 1565.44,
+    "y": 6387.17
+  },
+  {
+    "poi_id": 469601,
+    "title": "Jerry Can",
+    "description": "Between pumps at the gas station.\r\n\r\nCan of gasoline that can be used to leave a flammable trail. \r\n\r\n- Ignited by gunshot or Molotov Cocktail.\r\n- Will ignite other objects in its path.",
+    "x": 1687.53,
+    "y": 6475.38
+  },
+  {
+    "poi_id": 12890,
+    "title": "Bail Bond Target #4",
+    "description": "Maude Bail Jumper target 4 \"Curtis Weaver\". \n\n- **Live Target:** $10,000\r\n- **Dead Target:** $5,000",
+    "x": 1538.72,
+    "y": 6383.76
+  },
+  {
+    "poi_id": 13477,
+    "title": "Paleto Cove",
+    "description": "",
+    "x": 1543.84,
+    "y": 6664.59
+  },
+  {
+    "poi_id": 13702,
+    "title": "Dignity Village",
+    "description": "",
+    "x": 1495.5,
+    "y": 6408.81
+  }
+]

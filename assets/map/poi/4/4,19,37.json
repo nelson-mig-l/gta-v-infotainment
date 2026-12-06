@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 12754,
+    "title": "Nuclear Waste",
+    "description": "Beside a small rock at a depth of 75ft",
+    "x": 2937.54,
+    "y": 6635.03
+  },
+  {
+    "poi_id": 14271,
+    "title": "Peyote",
+    "description": "Near the tree that is closest to the lake",
+    "x": 2619.11,
+    "y": 6206.97
+  },
+  {
+    "poi_id": 13503,
+    "title": "Heart Attacks Beach",
+    "description": "",
+    "x": 2879.54,
+    "y": 6358.18
+  }
+]

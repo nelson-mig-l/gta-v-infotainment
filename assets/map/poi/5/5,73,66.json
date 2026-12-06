@@ -1,0 +1,37 @@
+[
+  {
+    "poi_id": 13044,
+    "title": "Letter Scrap",
+    "description": "Located on a service platform on the West side of the train tunnel beneath Popular Street, just down the way from an entrance to the South by the water.\n\nThe tunnel may be entered a short distance away with a car.",
+    "x": 753.44,
+    "y": -2321.27
+  },
+  {
+    "poi_id": 13589,
+    "title": "Submarine Part #19",
+    "description": "Located under the highway overpass/bridge. Next to what appears to be a sunken crane arm or other trussed member.",
+    "x": 585.7,
+    "y": -2473.07
+  },
+  {
+    "poi_id": 13125,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 595.86,
+    "y": -2513.43
+  },
+  {
+    "poi_id": 13435,
+    "title": "Utility: Docktug",
+    "description": "",
+    "x": 607.74,
+    "y": -2498.26
+  },
+  {
+    "poi_id": 13436,
+    "title": "Commercial: MTL Pounder",
+    "description": "",
+    "x": 736.25,
+    "y": -2374.24
+  }
+]

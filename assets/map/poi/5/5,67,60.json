@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 13689,
+    "title": "Real Safe House",
+    "description": "You can climb over the front door to the inside of this house. Cops can see but not hurt you.",
+    "x": -955.28,
+    "y": -901.63
+  },
+  {
+    "poi_id": 12937,
+    "title": "Stunt Jump #15",
+    "description": "Jump from the ramp in the pagoda at the intersection of Vespucci Boulevard and Decker Street and land on Rockford Drive.\n\n- **Preferred Vehicle:** Any",
+    "x": -889.32,
+    "y": -852.49
+  },
+  {
+    "poi_id": 13812,
+    "title": "Vespucci Canals Skatepark",
+    "description": "",
+    "x": -949.6,
+    "y": -787.35
+  }
+]

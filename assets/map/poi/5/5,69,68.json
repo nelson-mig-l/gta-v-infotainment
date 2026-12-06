@@ -1,0 +1,37 @@
+[
+  {
+    "poi_id": 13650,
+    "title": "Fire Station 7",
+    "description": "Opposite the petrol station.",
+    "x": 1208.91,
+    "y": -1469.59
+  },
+  {
+    "poi_id": 471208,
+    "title": "St Fiacre Hospital",
+    "description": "",
+    "x": 1169.65,
+    "y": -1530.77
+  },
+  {
+    "poi_id": 12956,
+    "title": "Barry (4) - Grass Roots - The Pickup",
+    "description": "**Character:** Franklin\n\n**Gold Medal Requirements:**\n- Mission Time - Complete within 02:45\r\n- Unwanted Outcome - Complete without gaining a wanted level",
+    "x": 1170.82,
+    "y": -1325.19
+  },
+  {
+    "poi_id": 12870,
+    "title": "Body Armor",
+    "description": "In the back yard of the Fire Station at the bottom of the training tower.",
+    "x": 1185.6,
+    "y": -1497.81
+  },
+  {
+    "poi_id": 13535,
+    "title": "Gas can",
+    "description": "",
+    "x": 1210.62,
+    "y": -1397.96
+  }
+]

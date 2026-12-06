@@ -1,0 +1,44 @@
+[
+  {
+    "poi_id": 13615,
+    "title": "Hitch Lift 2",
+    "description": "**Available to all characters.**\n\nPick up Ursula on North Calafia Way. Take her home to improve your driving ability by 5 points and her phone number as a bonus.\n\nIf you're playing as Trevor, you can drop her off at the Altruist Camp instead for a cash reward.",
+    "x": 204.72,
+    "y": 4474.79
+  },
+  {
+    "poi_id": 13015,
+    "title": "Letter Scrap",
+    "description": "On a small peninsula in the North Alamo Sea, there is a row boat on the south shore. Walk around to the left to find the scrap laying on the shore.",
+    "x": 6.82,
+    "y": 4362.03
+  },
+  {
+    "poi_id": 14269,
+    "title": "Peyote",
+    "description": "In the water to the west of the peninsula with the row boat",
+    "x": 97.82,
+    "y": 4352.0
+  },
+  {
+    "poi_id": 13022,
+    "title": "Stunt Jump #3",
+    "description": "Use the flat rock as a ramp and land on the dirt road. (Works both ways).\r\n\r\n- **Preferred Vehicle:** Any",
+    "x": 470.27,
+    "y": 4363.94
+  },
+  {
+    "poi_id": 12996,
+    "title": "Grenades",
+    "description": "Highly explosive devices (5) found at end of dock.\r\n\r\n- High cluster damage\r\n- Can trigger chain explosions\r\n- Can kill in one hit",
+    "x": 721.6,
+    "y": 4128.01
+  },
+  {
+    "poi_id": 13942,
+    "title": "Angled Mnt. Ranges",
+    "description": "Perfect Angled Mountain Ranges for cars going down hill",
+    "x": 851.82,
+    "y": 5062.61
+  }
+]

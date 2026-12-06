@@ -1,0 +1,37 @@
+[
+  {
+    "poi_id": 12946,
+    "title": "Burial",
+    "description": "**Available to all characters.**\n\nTwo men attempt to bury a woman alive.\n\nYou have to kill the two men, then take the lady for a ride home. It is recommended that the woman is returned home in one piece - the reward is quite nice ($60,000).\n\nIf you're playing as Trevor, she can also be delivered to the Altruist Camp for a much smaller reward.",
+    "x": 174.01,
+    "y": 6929.5
+  },
+  {
+    "poi_id": 14276,
+    "title": "Peyote",
+    "description": "Right side of the bench",
+    "x": 148.99,
+    "y": 6913.01
+  },
+  {
+    "poi_id": 13555,
+    "title": "Health Pack",
+    "description": "Underneath the monkey bars.",
+    "x": 123.97,
+    "y": 6970.43
+  },
+  {
+    "poi_id": 13465,
+    "title": "Off-Road: Nagasaki Blazer",
+    "description": "",
+    "x": 193.91,
+    "y": 7071.61
+  },
+  {
+    "poi_id": 469600,
+    "title": "Assault Rifle",
+    "description": "On the ground in front of a bench overlooking the sea.",
+    "x": 75.66,
+    "y": 7084.91
+  }
+]

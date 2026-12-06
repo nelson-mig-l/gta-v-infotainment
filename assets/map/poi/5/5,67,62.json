@@ -1,0 +1,65 @@
+[
+  {
+    "poi_id": 595901,
+    "title": "ATM",
+    "description": "",
+    "x": -320.7,
+    "y": -824.17
+  },
+  {
+    "poi_id": 13332,
+    "title": "LS Quick",
+    "description": "The building name is 'Quik House' ",
+    "x": -293.97,
+    "y": -813.65
+  },
+  {
+    "poi_id": 13333,
+    "title": "Wraps Fresh",
+    "description": "",
+    "x": -263.26,
+    "y": -877.31
+  },
+  {
+    "poi_id": 13334,
+    "title": "The Bean Machine",
+    "description": "",
+    "x": -274.64,
+    "y": -971.69
+  },
+  {
+    "poi_id": 14349,
+    "title": "Construction Accident",
+    "description": "**Available to all characters.**\n\nTubes fell on top of a truck that had a worker inside. Use the excavator to remove the tubes **on the side of the driver's door** before the fire reaches him.",
+    "x": -452.05,
+    "y": -977.81
+  },
+  {
+    "poi_id": 471062,
+    "title": "Mugging 3",
+    "description": "**Available to all characters.**\n\nKill the thief and return their victim's money, or keep it for yourself.",
+    "x": -297.38,
+    "y": -845.34
+  },
+  {
+    "poi_id": 13166,
+    "title": "Knife Flight #11",
+    "description": "",
+    "x": -279.75,
+    "y": -835.11
+  },
+  {
+    "poi_id": 13167,
+    "title": "Knife Flight #12",
+    "description": "",
+    "x": -294.54,
+    "y": -775.98
+  },
+  {
+    "poi_id": 12824,
+    "title": "Molotov Cocktail",
+    "description": "On the top of the unfinished building, next to the yellow generator.",
+    "x": -462.28,
+    "y": -919.68
+  }
+]

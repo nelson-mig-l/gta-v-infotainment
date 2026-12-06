@@ -1,0 +1,37 @@
+[
+  {
+    "poi_id": 12914,
+    "title": "Hidden Package #10",
+    "description": "Hidden Package Briefcase $9000 on top of sunken tugboat. Lots of weapons and armor on the sea floor nearby. Occasional sharks.\r\n\r\n- Package respawns every time you collect it, save the game and re-load.\r\n\r\n**Bug:** Recently, hidden packages haven't been appearing properly. If you don't see it, quick save and re-load the game and it will be there.\r\n\r\n**Tip**: Best way to collect packages is with the Nagasaki Dinghy, which has scuba equipment. Simply search for \"Dinghy\" using the search feature.",
+    "x": -3168.95,
+    "y": 3076.29
+  },
+  {
+    "poi_id": 12773,
+    "title": "Nuclear Waste",
+    "description": "175ft",
+    "x": -3323.05,
+    "y": 3494.71
+  },
+  {
+    "poi_id": 13581,
+    "title": "Submarine Part #6",
+    "description": "",
+    "x": -3147.92,
+    "y": 3583.39
+  },
+  {
+    "poi_id": 13583,
+    "title": "Submarine Part #7",
+    "description": "",
+    "x": -3243.44,
+    "y": 3556.11
+  },
+  {
+    "poi_id": 13248,
+    "title": "Lots of Weapons",
+    "description": "Lots of weapons scattered around an old boat. Found Assault Rifle, Sticky bombs, Grenades, SMG and Pump Shotgun. Also Health and Armor.",
+    "x": -3182.6,
+    "y": 3100.17
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "poi_id": 13614,
+    "title": "Abandoned Vehicle 1",
+    "description": "**Available to all characters.**\n\nApproach the vehicle and you'll be shot in the face with a stun gun, waking up in front of a train soon after. Kill your attacker to complete the event.\n\n_Note: Your car will be exactly where you left it before being kidnapped._",
+    "x": 1418.29,
+    "y": 2990.69
+  },
+  {
+    "poi_id": 13062,
+    "title": "Letter Scrap",
+    "description": "On top of the big rock.",
+    "x": 1307.86,
+    "y": 3027.4
+  }
+]

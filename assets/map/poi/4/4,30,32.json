@@ -1,0 +1,58 @@
+[
+  {
+    "poi_id": 13910,
+    "title": "Franklin's Place",
+    "description": "Safehouse (3671 Whispymound Drive)",
+    "x": 12.38,
+    "y": 545.84
+  },
+  {
+    "poi_id": 13325,
+    "title": "Beaver Bush Ranger Station",
+    "description": "Suburban Park Ranger Vehicle is found here",
+    "x": 384.69,
+    "y": 791.8
+  },
+  {
+    "poi_id": 471609,
+    "title": "Lamar Down",
+    "description": "**Gold Medal Requirements:**\n- Headshots - Kill 18 enemies with a headshot\r\n- Accuracy - Finish with a shooting accuracy of at least 70%\r\n- Three Way - Kill an enemy with all 3 characters\r\n- Time - Complete within 13:30\n\n**Next Mission:** [Meltdown](https://gta-5-map.com?locationIds=469953)",
+    "x": 50.33,
+    "y": 525.94
+  },
+  {
+    "poi_id": 14284,
+    "title": "Peyote",
+    "description": "Near the large rocks with a view of the Ranger building.",
+    "x": 448.09,
+    "y": 809.63
+  },
+  {
+    "poi_id": 12853,
+    "title": "Spaceship Part",
+    "description": "Located underwater, next to the support column of the Vinewood Lake Dam.",
+    "x": 28.51,
+    "y": 657.27
+  },
+  {
+    "poi_id": 13239,
+    "title": "Spaceship Part",
+    "description": "On the roof of the little tower overlooking Vinewood Lake. Helicopter is easiest way to access - there's no access to the roof from the from the barricaded walkway leading to the tower.\n\n_Tip: Use a motorcycle, ATV, bike, or small car as seen in the screenshot and push it up against the tower to climb up. Cars like that can spawn in the neighbourhood to the south._",
+    "x": 90.42,
+    "y": 831.24
+  },
+  {
+    "poi_id": 13669,
+    "title": "Body Armor",
+    "description": "Located in a Outhouse shed near a small park with benches.",
+    "x": 289.44,
+    "y": 985.88
+  },
+  {
+    "poi_id": 13554,
+    "title": "Hidden Cop Car Spawn 2",
+    "description": "",
+    "x": 357.11,
+    "y": 867.06
+  }
+]

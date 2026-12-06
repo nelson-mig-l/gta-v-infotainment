@@ -1,0 +1,16 @@
+[
+  {
+    "poi_id": 13615,
+    "title": "Hitch Lift 2",
+    "description": "**Available to all characters.**\n\nPick up Ursula on North Calafia Way. Take her home to improve your driving ability by 5 points and her phone number as a bonus.\n\nIf you're playing as Trevor, you can drop her off at the Altruist Camp instead for a cash reward.",
+    "x": 204.72,
+    "y": 4474.79
+  },
+  {
+    "poi_id": 13015,
+    "title": "Letter Scrap",
+    "description": "On a small peninsula in the North Alamo Sea, there is a row boat on the south shore. Walk around to the left to find the scrap laying on the shore.",
+    "x": 6.82,
+    "y": 4362.03
+  }
+]

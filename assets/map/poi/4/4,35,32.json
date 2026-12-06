@@ -1,0 +1,170 @@
+[
+  {
+    "poi_id": 12667,
+    "title": "Barber",
+    "description": "",
+    "x": 146.72,
+    "y": -1723.16
+  },
+  {
+    "poi_id": 13647,
+    "title": "Davis Fire Dept.",
+    "description": "",
+    "x": 217.8,
+    "y": -1649.25
+  },
+  {
+    "poi_id": 14053,
+    "title": "Bishop's Chicken",
+    "description": "",
+    "x": 184.25,
+    "y": -1623.1
+  },
+  {
+    "poi_id": 12666,
+    "title": "Davis Sheriff's Station",
+    "description": "",
+    "x": 378.72,
+    "y": -1604.91
+  },
+  {
+    "poi_id": 471607,
+    "title": "Fire Truck",
+    "description": "**Prerequisite:** Choose the Covert Setup approach to The Bureau Raid at the end of [Architect's Plans](https://gta-5-map.com?locationIds=471606).\n\n**Gold Medal Requirements:**\n- What is your Emergency? - Call 911 to contact the fire department\n- Not a Scratch - Deliver the Fire Truck with no damage\n\n**Next Mission:** [The Bureau Raid](https://gta-5-map.com?locationIds=471608)",
+    "x": 263.71,
+    "y": -1644.85
+  },
+  {
+    "poi_id": 14355,
+    "title": "Bike Thief City 1",
+    "description": "**Available to all characters.**\n\nKill the thief and return the bike to increase your driving ability, or keep it for yourself.\n\nReturning the bike is much more profitable, as you'll receive $100,000 worth of Animal Ark stocks a few days later.",
+    "x": 452.07,
+    "y": -1915.9
+  },
+  {
+    "poi_id": 309676,
+    "title": "Getaway Driver",
+    "description": "**Available to all characters.**\n\nBe ready for a 2-star wanted level when the thieves get into your car. Unlocks [Patrick \"Packie\" McReary](https://gta-5-map.com?locationIds=13241) for future heists.",
+    "x": 68.59,
+    "y": -1560.03
+  },
+  {
+    "poi_id": 13396,
+    "title": "Rampage (2) - Vagos",
+    "description": "**Trevor's Mission**\n\n**Gold Medal Requirements:**\n- Get 45 Kills\n- Get 6 Headshots\n- Destroy 2 Vehicles",
+    "x": 472.54,
+    "y": -1848.6
+  },
+  {
+    "poi_id": 13042,
+    "title": "Letter Scrap",
+    "description": "On top of the dumpster in the parking lot of the Mega Mall at the corner of Davis and Carson.",
+    "x": 10.82,
+    "y": -1741.36
+  },
+  {
+    "poi_id": 13043,
+    "title": "Letter Scrap",
+    "description": "On the backdoor steps of a pale blue house on the South side of Grove Street circle.",
+    "x": 72.23,
+    "y": -1965.36
+  },
+  {
+    "poi_id": 14317,
+    "title": "Mosaic",
+    "description": "Located on the parking lot wall belonging to the right of the Mexican & American breakfast restaurant at the corner of Rancho & Dutch London St.",
+    "x": 210.4,
+    "y": -2038.7
+  },
+  {
+    "poi_id": 12665,
+    "title": "Property: Towing Impound",
+    "description": "- Cost: $150,000\n- Characters: Franklin\n- Income: $500 / towed car\n\nThis property allows Franklin to tow cars for profit using the Tow Truck that spawns after purchase.",
+    "x": 417.38,
+    "y": -1661.76
+  },
+  {
+    "poi_id": 13179,
+    "title": "Stunt Jump #17",
+    "description": "Use the wooden ramp on a garage's rooftop to jump over the impound lot, landing on Innocence Boulevard.",
+    "x": 391.8,
+    "y": -1644.7
+  },
+  {
+    "poi_id": 13803,
+    "title": "Body Armor",
+    "description": "In the car park behind [Davis Sheriff's Station](https://gta-5-map.com?locationIds=12666). Easiest access is through the tow truck yard behind the station.",
+    "x": 394.0,
+    "y": -1610.24
+  },
+  {
+    "poi_id": 14101,
+    "title": "Health Pack",
+    "description": "Underneath some stairs, near two blue dumpsters.",
+    "x": 21.05,
+    "y": -1849.38
+  },
+  {
+    "poi_id": 12955,
+    "title": "Emergency: Fire Truck",
+    "description": "",
+    "x": 224.62,
+    "y": -1639.59
+  },
+  {
+    "poi_id": 13293,
+    "title": "Sheriff's Helicopter (Maverick)",
+    "description": "Climb the Electrical Box In the back of the building, then the horizontal ventilation shafts on the side",
+    "x": 369.05,
+    "y": -1584.72
+  },
+  {
+    "poi_id": 14015,
+    "title": "Buzzard Attack Chopper",
+    "description": "-Police station with Buzzard Chopper on the roof\r\n- Also an impound lot\r\n-Possible police resistance ",
+    "x": 345.17,
+    "y": -1616.28
+  },
+  {
+    "poi_id": 469599,
+    "title": "Molotov",
+    "description": "On the ground near a garage door.",
+    "x": 230.29,
+    "y": -1757.05
+  },
+  {
+    "poi_id": 13855,
+    "title": "Railway Station",
+    "description": "Davis Railway Station; Underground",
+    "x": 89.29,
+    "y": -1700.42
+  },
+  {
+    "poi_id": 13876,
+    "title": "Impound Lot",
+    "description": "Any cars seized by the police in story mode and GTA Online will be sent here.",
+    "x": 423.07,
+    "y": -1650.96
+  },
+  {
+    "poi_id": 14036,
+    "title": "Jamestown St.",
+    "description": "",
+    "x": 341.19,
+    "y": -1969.34
+  },
+  {
+    "poi_id": 14037,
+    "title": "Little Bighorn Ave.",
+    "description": "",
+    "x": 478.8,
+    "y": -1922.72
+  },
+  {
+    "poi_id": 14130,
+    "title": "CJ's House",
+    "description": "Carl Johnson's (CJ) house during the events of GTA: San Andreas",
+    "x": 137.05,
+    "y": -1958.54
+  }
+]

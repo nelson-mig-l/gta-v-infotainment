@@ -1,0 +1,16 @@
+[
+  {
+    "poi_id": 13053,
+    "title": "Letter Scrap",
+    "description": "At the picnic area vista, next to one of the picnic tables in front of the Juice Stand.",
+    "x": -423.05,
+    "y": 1603.85
+  },
+  {
+    "poi_id": 13011,
+    "title": "Grenades 1",
+    "description": "Highly explosive devices found behind the juice stand.\r\n\r\n- High cluster damage\r\n- Can trigger chain explosions\r\n- Can kill in one hit",
+    "x": -462.28,
+    "y": 1610.11
+  }
+]

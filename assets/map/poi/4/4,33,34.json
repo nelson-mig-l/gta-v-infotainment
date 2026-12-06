@@ -1,0 +1,65 @@
+[
+  {
+    "poi_id": 595908,
+    "title": "ATM",
+    "description": "",
+    "x": 1123.71,
+    "y": -765.86
+  },
+  {
+    "poi_id": 12791,
+    "title": "Rob's Liquor",
+    "description": "- Average Take: $250 - $700\r\n- Cash Registers: 1\r\n\r\nRiver is useful for getaway if no vehicle is available.",
+    "x": 1142.95,
+    "y": -1011.36
+  },
+  {
+    "poi_id": 471066,
+    "title": "ATM Robbery",
+    "description": "**Available to all characters.**\n\nKill the thief to return their victim's money or keep it for yourself.",
+    "x": 1095.19,
+    "y": -769.73
+  },
+  {
+    "poi_id": 469546,
+    "title": "Beverly (5) - The Highness",
+    "description": "**Character:** Franklin\n\n**Gold Medal Requirements:**\n- Silent Snapper - Snap the princess without being detected\r\n- Royal Drag - Snap the princess buying the drugs",
+    "x": 1063.35,
+    "y": -522.42
+  },
+  {
+    "poi_id": 14337,
+    "title": "Mosaic",
+    "description": "Back of the restroom building",
+    "x": 1141.82,
+    "y": -646.93
+  },
+  {
+    "poi_id": 14290,
+    "title": "Peyote",
+    "description": "Behind the house in the corner of the porch",
+    "x": 1349.93,
+    "y": -604.86
+  },
+  {
+    "poi_id": 13115,
+    "title": "Under the Bridge",
+    "description": "Right side under the overpass.",
+    "x": 1052.47,
+    "y": -981.79
+  },
+  {
+    "poi_id": 469569,
+    "title": "Health Pack",
+    "description": "On the ground in front of a sink.",
+    "x": 1149.51,
+    "y": -663.49
+  },
+  {
+    "poi_id": 13501,
+    "title": "Mirror Park",
+    "description": "",
+    "x": 1112.25,
+    "y": -640.1
+  }
+]

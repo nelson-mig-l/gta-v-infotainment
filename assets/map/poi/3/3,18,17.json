@@ -1,0 +1,219 @@
+[
+  {
+    "poi_id": 13995,
+    "title": "Murrieta Oil Field",
+    "description": "",
+    "x": 1535.31,
+    "y": -2135.35
+  },
+  {
+    "poi_id": 85170,
+    "title": "Minisub",
+    "description": "**Prerequisite:** Choose either option (Offshore or Freighter) for the Merryweather Heist.\n\n**Gold Medal Requirements:**\n- Time - Complete within 8:30\n- No Boarding - Steal the Submersible without boarding the boat\n\n**Next Mission:**\n- [Cargobob](https://gta-5-map.com?locationIds=85169) (Offshore)\n- [The Merryweather Heist](https://gta-5-map.com?locationIds=85165) (Freighter)",
+    "x": 1267.48,
+    "y": -3053.55
+  },
+  {
+    "poi_id": 471567,
+    "title": "Blitz Play",
+    "description": "**Gold Medal Requirements:**\n- Hawk Down - Shoot down the helicopter as Trevor\r\n- Headshots - Kill 12 enemies with a headshot\r\n- Accuracy - Finish with a shooting accuracy of at least 60%\r\n- Switcher - Switch character 10 times\n\n**Next Mission:** [I Fought the Law...](https://gta-5-map.com?locationIds=469952)",
+    "x": 1410.35,
+    "y": -2060.3
+  },
+  {
+    "poi_id": 471572,
+    "title": "Eye in the Sky",
+    "description": "**Gold Medal Requirements:**\n- Not a Scratch - Deliver the Z-Type with no damage\r\n- Eavesdropper - Listen to 3 conversations\r\n- I See You - Find Chad's hiding place on the 1st attempt\n\n**Next Mission:** [Caida Libre](https://gta-5-map.com?locationIds=469548)",
+    "x": 1379.94,
+    "y": -2076.56
+  },
+  {
+    "poi_id": 12835,
+    "title": "Hidden Package #6",
+    "description": "Briefcase worth $16500 located near rear of the plane on the ocean floor.\r\n\r\n\r\n**Bug:** Recently, hidden packages haven't been appearing properly. If you don't see it, quick save and re-load the game and it will be there.\r\n\r\n**Tip**: Best way to collect packages is with the Nagasaki Dinghy, which has scuba equipment. Simply search for \"Dinghy\" using the search feature.",
+    "x": 1787.78,
+    "y": -2910.85
+  },
+  {
+    "poi_id": 13045,
+    "title": "Letter Scrap",
+    "description": "On top of a mid-level shipping container resting between two higher level containers. Can be reached via helicopter or using parkour skills via the crane.",
+    "x": 1026.39,
+    "y": -3038.77
+  },
+  {
+    "poi_id": 13049,
+    "title": "Letter Scrap",
+    "description": "Inside a half scrapped bus, near the Scrap Yard in the Murrieta Oil Fields.",
+    "x": 1518.82,
+    "y": -2102.95
+  },
+  {
+    "poi_id": 14320,
+    "title": "Mosaic",
+    "description": "On the back of small steps next to a red container.",
+    "x": 1586.48,
+    "y": -2141.04
+  },
+  {
+    "poi_id": 12763,
+    "title": "Nuclear Waste",
+    "description": "140ft",
+    "x": 1942.45,
+    "y": -3058.1
+  },
+  {
+    "poi_id": 14280,
+    "title": "Peyote",
+    "description": "Just behind a white wooden fence near the parking lot's south-western exit.",
+    "x": 1436.37,
+    "y": -2603.83
+  },
+  {
+    "poi_id": 12671,
+    "title": "Property: Car Scrapyard",
+    "description": "- Cost: $275,000\r\n- Characters: Any\r\n- Income: $150 / destroyed vehicle\r\n\r\nThis property grants the purchaser a weekly income that is dependent on how many vehicles have been destroyed through gameplay.\r\n\r\nOccasionally the purchaser will be called to defend the scrapyard from attacks.",
+    "x": 1520.52,
+    "y": -2132.51
+  },
+  {
+    "poi_id": 12841,
+    "title": "Spaceship Part",
+    "description": "On the beach South of Elysian Fields Freeway, located near the gate covering a storm drainage pipe.",
+    "x": 1162.29,
+    "y": -2603.21
+  },
+  {
+    "poi_id": 13360,
+    "title": "Spaceship Part",
+    "description": "Located on a small, rocky island just off the coast South of the Murrieta Oil Fields.",
+    "x": 1604.68,
+    "y": -2815.9
+  },
+  {
+    "poi_id": 13205,
+    "title": "Stunt Jump #49",
+    "description": "Jump from the metal sheet ramp to the level below.\n\n\n**Preferred Vehicle:** Any",
+    "x": 1523.94,
+    "y": -2259.86
+  },
+  {
+    "poi_id": 13593,
+    "title": "Submarine Part #22",
+    "description": "",
+    "x": 1169.11,
+    "y": -2846.03
+  },
+  {
+    "poi_id": 13594,
+    "title": "Submarine Part #23",
+    "description": "",
+    "x": 1351.07,
+    "y": -3054.12
+  },
+  {
+    "poi_id": 13595,
+    "title": "Submarine Part #24",
+    "description": "",
+    "x": 1753.66,
+    "y": -2992.72
+  },
+  {
+    "poi_id": 13596,
+    "title": "Submarine Part #25",
+    "description": "",
+    "x": 1786.64,
+    "y": -3009.77
+  },
+  {
+    "poi_id": 13597,
+    "title": "Submarine Part #26",
+    "description": "",
+    "x": 1810.52,
+    "y": -2976.8
+  },
+  {
+    "poi_id": 12959,
+    "title": "Body Armor",
+    "description": "Underwater, near a sunken airplane - diving equipment required.",
+    "x": 1783.16,
+    "y": -2973.95
+  },
+  {
+    "poi_id": 12887,
+    "title": "Motorcycle: Sanchez",
+    "description": "You can find 2 Sanchez dirtbikes parked here.",
+    "x": 1716.7,
+    "y": -2630.74
+  },
+  {
+    "poi_id": 13084,
+    "title": "Sports: Vapid Peyote",
+    "description": "",
+    "x": 1075.29,
+    "y": -2463.97
+  },
+  {
+    "poi_id": 13433,
+    "title": "SUV: Canis Mesa",
+    "description": "",
+    "x": 1183.86,
+    "y": -2947.02
+  },
+  {
+    "poi_id": 13766,
+    "title": "Peyote ",
+    "description": "",
+    "x": 1075.29,
+    "y": -2463.97
+  },
+  {
+    "poi_id": 13898,
+    "title": "Declasse Tornado",
+    "description": "Tornado tuning",
+    "x": 1088.28,
+    "y": -2452.6
+  },
+  {
+    "poi_id": 14000,
+    "title": "Albany Manana, Sports Classic",
+    "description": "Found two Albany Manana, Sports Classic.",
+    "x": 1082.68,
+    "y": -2459.99
+  },
+  {
+    "poi_id": 1097579,
+    "title": "Duke O'Death",
+    "description": "One of the two locations where you can find the Duke O'Death. Inside a covered area in the southwest corner of the scrapyard in El Burro Heights.\n\n**Note:** Only appears after completing the [Duel](https://gta-5-map.com?locationIds=471053) random event.",
+    "x": 1263.61,
+    "y": -2574.38
+  },
+  {
+    "poi_id": 13245,
+    "title": "Lots of Weapons",
+    "description": "Grenades, a pump-action shotgun and a grenade launcher, on sea floor and in plane fuselage. All in same general area.",
+    "x": 1811.09,
+    "y": -2959.17
+  },
+  {
+    "poi_id": 13712,
+    "title": "Crashed Airplane",
+    "description": "Underwater.",
+    "x": 1801.99,
+    "y": -2996.7
+  },
+  {
+    "poi_id": 13958,
+    "title": "Dirt-Biker Bromance",
+    "description": "Two dirt-bikers spawn here.",
+    "x": 1506.88,
+    "y": -2754.21
+  },
+  {
+    "poi_id": 14154,
+    "title": "Daisy-Lee",
+    "description": "A Cargo Vessel carrying a Submarine used for the Merryweather Heist",
+    "x": 1254.97,
+    "y": -2989.7
+  }
+]

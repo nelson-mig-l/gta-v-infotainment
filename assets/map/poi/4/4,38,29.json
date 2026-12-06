@@ -1,0 +1,44 @@
+[
+  {
+    "poi_id": 13265,
+    "title": "Spaceship Part",
+    "description": "Next to the blue dumpster behind Hangar #1 at the back of LS International Airport.\n\n*Note: If you don't own a hangar with the chosen character, you will receive an immediate wanted level.*\n\n- **Recommended Vehicle:** Helicopter, Car",
+    "x": -1225.95,
+    "y": -3509.53
+  },
+  {
+    "poi_id": 13425,
+    "title": "Plane: Buckingham Luxor",
+    "description": "",
+    "x": -1060.82,
+    "y": -3346.92
+  },
+  {
+    "poi_id": 13426,
+    "title": "Utility: Trashmaster",
+    "description": "",
+    "x": -1079.01,
+    "y": -3483.37
+  },
+  {
+    "poi_id": 13820,
+    "title": "Dozer",
+    "description": "Industrial: HVY Dozer spawn, in story mode and online.",
+    "x": -1065.03,
+    "y": -3524.31
+  },
+  {
+    "poi_id": 14197,
+    "title": "Titan",
+    "description": "Military cargo plane spawns in the hangar. ",
+    "x": -1235.62,
+    "y": -3414.12
+  },
+  {
+    "poi_id": 12963,
+    "title": "Grenade Launcher",
+    "description": "Inside the hangar, up the back stairs along the catwalk.",
+    "x": -1181.03,
+    "y": -3311.67
+  }
+]

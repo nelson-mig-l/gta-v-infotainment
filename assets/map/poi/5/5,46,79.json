@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 13939,
+    "title": "Crew Territory 1",
+    "description": "-Submarine Spawns Sometimes\r\n\r\n-2 houses\r\n\r\n-1 Main Crew Property",
+    "x": 3851.9,
+    "y": 4569.73
+  },
+  {
+    "poi_id": 14100,
+    "title": "Cape Catfish",
+    "description": "A small village near Mount Gordo",
+    "x": 3843.94,
+    "y": 4502.08
+  },
+  {
+    "poi_id": 12882,
+    "title": "Spaceship Part",
+    "description": "Spaceship Part can be found in cape catfish near the **San Chainski Mountains**. The part is hidden in the boathouse next to the pier.",
+    "x": 3855.88,
+    "y": 4472.52
+  }
+]

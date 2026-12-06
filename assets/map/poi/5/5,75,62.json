@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 12866,
+    "title": "PostOp Building #1",
+    "description": "Company Building Of PostOp, the second one is in Paleto Bay.",
+    "x": -443.22,
+    "y": -2839.13
+  },
+  {
+    "poi_id": 13784,
+    "title": "Health Pack",
+    "description": "In the back end of sunken boat.",
+    "x": -277.83,
+    "y": -2915.75
+  },
+  {
+    "poi_id": 13567,
+    "title": "PostOP Warehouse",
+    "description": "",
+    "x": -462.85,
+    "y": -2855.7
+  }
+]

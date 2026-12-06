@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 12692,
+    "title": "Valley Trail",
+    "description": "**Offroad Race**",
+    "x": -238.81,
+    "y": 4255.36
+  },
+  {
+    "poi_id": 13367,
+    "title": "Minute Men (2) - An American Welcome",
+    "description": "**Character:** Trevor\n\n**Gold Medal Requirements:**\n- Downed - Stop the first group of immigrants within 30 seconds\r\n- Double Downed - Stop the second group of immigrants within 55 seconds\r\n- Shock and Awe - Use the stun gun to stop all immigrants",
+    "x": -11.93,
+    "y": 4558.82
+  },
+  {
+    "poi_id": 13089,
+    "title": "Under the Bridge",
+    "description": "Calafia Bridge",
+    "x": -160.34,
+    "y": 4281.51
+  },
+  {
+    "poi_id": 13613,
+    "title": "Tunnel Entrance",
+    "description": "",
+    "x": -506.07,
+    "y": 4392.93
+  }
+]

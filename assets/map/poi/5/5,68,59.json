@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 14042,
+    "title": "Cool Beans Coffe Shop",
+    "description": "Another location on Vespucci Canals/ Bay City Avenue. ",
+    "x": -1210.03,
+    "y": -1131.88
+  },
+  {
+    "poi_id": 12617,
+    "title": "Vespucci Canals",
+    "description": "**Street Race**\n\n_Note: Only available between 20:00 and 05:00_",
+    "x": -1079.25,
+    "y": -1146.67
+  },
+  {
+    "poi_id": 13320,
+    "title": "Security Van 5",
+    "description": "**Available to all characters.**",
+    "x": -1024.09,
+    "y": -1093.79
+  },
+  {
+    "poi_id": 13033,
+    "title": "Letter Scrap",
+    "description": "Directly under Palomino Avenue, in the Vepucci Canal tunnel (in the center on top of the concrete divider).",
+    "x": -1034.89,
+    "y": -1272.88
+  }
+]

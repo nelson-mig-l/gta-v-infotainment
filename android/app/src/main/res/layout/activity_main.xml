@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B1016">
+
+    <com.example.gtainfotainment.MapView
+        android:id="@+id/map_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Bottom-left: connection status -->
+    <TextView
+        android:id="@+id/tv_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|start"
+        android:layout_margin="12dp"
+        android:background="@drawable/bg_panel"
+        android:paddingStart="10dp"
+        android:paddingTop="5dp"
+        android:paddingEnd="10dp"
+        android:paddingBottom="5dp"
+        android:text="Status: Connecting..."
+        android:textColor="#9BB0C4"
+        android:textSize="12sp" />
+
+    <!-- Top-right: satellite, zoom, POI controls -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|end"
+        android:layout_margin="12dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btn_map_layer"
+            android:layout_width="wrap_content"
+            android:layout_height="42dp"
+            android:layout_marginEnd="8dp"
+            android:background="#CC1A232E"
+            android:minWidth="0dp"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:text="HYBRID"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/btn_zoom_out"
+            android:layout_width="48dp"
+            android:layout_height="42dp"
+            android:layout_marginEnd="8dp"
+            android:background="#CC1A232E"
+            android:text="-"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp" />
+
+        <Button
+            android:id="@+id/btn_zoom_in"
+            android:layout_width="48dp"
+            android:layout_height="42dp"
+            android:layout_marginEnd="8dp"
+            android:background="#CC1A232E"
+            android:text="+"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp" />
+
+        <Button
+            android:id="@+id/btn_poi"
+            android:layout_width="wrap_content"
+            android:layout_height="42dp"
+            android:background="#CC1A232E"
+            android:minWidth="0dp"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:text="POI"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+
+    <!-- Top-left: current station chip plus the phone button, stacked vertically -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|start"
+        android:layout_margin="12dp"
+        android:orientation="vertical">
+
+        <!-- Currently playing station; tap to open the station list -->
+        <LinearLayout
+            android:id="@+id/radio_chip"
+            android:layout_width="378dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_panel"
+            android:gravity="center_vertical"
+            android:padding="6dp">
+
+            <!-- Same side (STATION_TILE_DP) and padding (6dp) as a station tile so the
+                 current-station logo is drawn at the size it appears in the picker. -->
+            <ImageView
+                android:id="@+id/iv_radio_icon"
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:contentDescription="Current radio"
+                android:padding="6dp"
+                android:scaleType="fitCenter" />
+
+            <TextView
+                android:id="@+id/tv_radio"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:maxLines="3"
+                android:text="Waiting for PC..."
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Opens the in-game phone (the PC app presses Arrow Up). Square, and as tall as the
+             chip: 6dp padding + 96dp logo + 6dp padding, the same box the radio logo uses. -->
+        <FrameLayout
+            android:id="@+id/phone_button"
+            android:layout_width="108dp"
+            android:layout_height="108dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_panel"
+            android:clickable="true"
+            android:focusable="true"
+            android:padding="6dp"
+            android:visibility="gone">
+
+            <ImageView
+                android:id="@+id/iv_phone_icon"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="Open phone"
+                android:padding="6dp"
+                android:scaleType="fitCenter" />
+        </FrameLayout>
+
+        <!-- Phone app grid: 3 columns x 4 rows, shown when the phone button is tapped.
+             Only the lower-right cell is functional (closes the grid); the rest are placeholders. -->
+        <GridLayout
+            android:id="@+id/phone_grid"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_panel"
+            android:columnCount="3"
+            android:padding="6dp"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <!-- Station picker: one scrollable row of logos, shown while the chip is tapped -->
+    <LinearLayout
+        android:id="@+id/radio_menu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="8dp"
+        android:background="@drawable/bg_panel"
+        android:orientation="vertical"
+        android:padding="6dp"
+        android:visibility="gone">
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:descendantFocusability="blocksDescendants"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:id="@+id/station_row"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal" />
+        </HorizontalScrollView>
+    </LinearLayout>
+
+    <!-- Right side: POI category selector -->
+    <LinearLayout
+        android:id="@+id/poi_menu"
+        android:layout_width="360dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="top|end"
+        android:layout_marginTop="60dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/bg_panel"
+        android:orientation="vertical"
+        android:padding="8dp"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="8dp"
+            android:text="POI Categories"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <LinearLayout
+                android:id="@+id/poi_category_list"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+        </ScrollView>
+    </LinearLayout>
+</FrameLayout>

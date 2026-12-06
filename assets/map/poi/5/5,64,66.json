@@ -1,0 +1,37 @@
+[
+  {
+    "poi_id": 12650,
+    "title": "Vinewood Police Department",
+    "description": "",
+    "x": 638.01,
+    "y": -6.2
+  },
+  {
+    "poi_id": 12930,
+    "title": "Body Armor",
+    "description": "Body Armor in front of the access to the garage doors.",
+    "x": 546.75,
+    "y": -27.8
+  },
+  {
+    "poi_id": 13083,
+    "title": "Declasse Tornado",
+    "description": "The Declasse Tornado car required for the Epsilon Program mission [Assuming the Truth](https://gta-5-map.com?locationIds=13403)",
+    "x": 551.58,
+    "y": -206.32
+  },
+  {
+    "poi_id": 13253,
+    "title": "Police Helicopter",
+    "description": "",
+    "x": 653.4,
+    "y": -6.0
+  },
+  {
+    "poi_id": 14012,
+    "title": "North Los Santos Helipad",
+    "description": "A small helicopter pad on top of a hospital that can spawn all types of helicopters.",
+    "x": 547.6,
+    "y": -41.07
+  }
+]

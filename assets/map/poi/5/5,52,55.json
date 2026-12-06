@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 13609,
+    "title": "Fort Zancudo Fire Station",
+    "description": "",
+    "x": -2118.7,
+    "y": 2848.89
+  },
+  {
+    "poi_id": 85169,
+    "title": "Cargobob",
+    "description": "**Prerequisite:** Choose the Offshore Approach to the Merryweather Heist.\n\n**Gold Medal Requirements:**\n- Time - Complete within 5:30\n\n**Next Quest:** [The Merryweather Heist](https://gta-5-map.com?locationIds=85165)",
+    "x": -2152.45,
+    "y": 3039.12
+  },
+  {
+    "poi_id": 12803,
+    "title": "Cargo Helicopter",
+    "description": "Cargo Helicopter if you can manage to survive long enough to steal it, you get 4 stars once you drive through the gate.",
+    "x": -2152.06,
+    "y": 3039.23
+  },
+  {
+    "poi_id": 13777,
+    "title": "Jets",
+    "description": "",
+    "x": -2118.7,
+    "y": 3038.77
+  }
+]

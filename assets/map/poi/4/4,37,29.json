@@ -1,0 +1,86 @@
+[
+  {
+    "poi_id": 13779,
+    "title": "Airport",
+    "description": "",
+    "x": -1263.48,
+    "y": -2882.99
+  },
+  {
+    "poi_id": 12608,
+    "title": "LSI Flight School",
+    "description": "Unlocks after the [Friends Reunited](https://gta-5-map.com?locationIds=13985) mission. Earn a medal in each of the trials for progress towards 100% completion.\n\n**Trials:**\n- Training Take Off\n- Runway Landing\n- Inverted Flight\n- Knife Flight\n- Flat Hatting\n- Touch Down\n- Loop the Loop\n- Helicopter Course\n- Helicopter Speed Run\n- Skydiving\n- Drop Zone\n- Earn Your Wings",
+    "x": -1128.15,
+    "y": -2655.57
+  },
+  {
+    "poi_id": 13047,
+    "title": "Letter Scrap",
+    "description": "Located to the right of the Los Santos International Airport underground Metro entrance, resting near some benches and luggage.",
+    "x": -1054.79,
+    "y": -2743.12
+  },
+  {
+    "poi_id": 13427,
+    "title": "Plane: Buckingham Shamal",
+    "description": "",
+    "x": -1139.41,
+    "y": -2787.47
+  },
+  {
+    "poi_id": 13519,
+    "title": "Three Heli Points",
+    "description": "",
+    "x": -1145.77,
+    "y": -2870.44
+  },
+  {
+    "poi_id": 13520,
+    "title": "Jet",
+    "description": "",
+    "x": -1225.38,
+    "y": -2882.95
+  },
+  {
+    "poi_id": 13524,
+    "title": "Annihilator",
+    "description": "",
+    "x": -1124.24,
+    "y": -2886.4
+  },
+  {
+    "poi_id": 13758,
+    "title": "Helipad spawn on/offline",
+    "description": "Helicopter Spawn point. Online easy. In game 4 stars watch out!!",
+    "x": -1042.62,
+    "y": -2746.27
+  },
+  {
+    "poi_id": 13780,
+    "title": "Planes",
+    "description": "",
+    "x": -1409.05,
+    "y": -2748.81
+  },
+  {
+    "poi_id": 14087,
+    "title": "Buzzard & Cargo-Bob",
+    "description": "If you have the necessary level on the online will spawn cargo-bobs and buzzards\r\n\r\n",
+    "x": -1101.88,
+    "y": -2980.75
+  },
+  {
+    "poi_id": 13859,
+    "title": "Railway Station",
+    "description": "LSIA Terminal 4 Railway Station; Underground",
+    "x": -1063.32,
+    "y": -2743.12
+  },
+  {
+    "poi_id": 14360,
+    "title": "Los Santos International Airport",
+    "description": "",
+    "x": -1338.54,
+    "y": -3044.45
+  }
+]

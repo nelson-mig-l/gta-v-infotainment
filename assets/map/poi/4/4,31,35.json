@@ -1,0 +1,37 @@
+[
+  {
+    "poi_id": 13378,
+    "title": "Dom (4) - Uncalculated Risk",
+    "description": "**Character:** Franklin\n\r\n**Prerequisite:** Complete all 13 Parachute Jumps, listed below.\n\n- [Pacific Tour](https://gta-5-map.com?locationIds=12619)\n- [What Goes Up...](https://gta-5-map.com?locationIds=12656)\n- [Bank Bailout](https://gta-5-map.com?locationIds=14032)\n- [Aim for the Fairway](https://gta-5-map.com?locationIds=12644)\n- [Dammed If You Don't](https://gta-5-map.com?locationIds=12674)\n- [Photo Finish](https://gta-5-map.com?locationIds=12676)\n- [Turbine Terror](https://gta-5-map.com?locationIds=12705)\n- [The Fall of the Alamo](https://gta-5-map.com?locationIds=12748)\n- [The Decline](https://gta-5-map.com?locationIds=12695)\n- [Falling Mouse](https://gta-5-map.com?locationIds=12689)\n- [Carving the Mountain](https://gta-5-map.com?locationIds=12688)\n- [Runaway Train](https://gta-5-map.com?locationIds=12691)\n- [Razor Rock Dive](https://gta-5-map.com?locationIds=12690)\n\n**Gold Medal Requirements:**\n- Leap of Faith - Jump after Dom and survive the fall",
+    "x": 1731.77,
+    "y": 89.66
+  },
+  {
+    "poi_id": 12851,
+    "title": "Spaceship Part",
+    "description": "Located underwater beneath the west side of the dock at the Land Act Dam.",
+    "x": 1707.1,
+    "y": 50.09
+  },
+  {
+    "poi_id": 13651,
+    "title": "VF Injection Spawn",
+    "description": "",
+    "x": 1924.25,
+    "y": 511.16
+  },
+  {
+    "poi_id": 13804,
+    "title": "BF Injection Spawn",
+    "description": "",
+    "x": 1924.25,
+    "y": 511.16
+  },
+  {
+    "poi_id": 13631,
+    "title": "Land Act Reservoir",
+    "description": "",
+    "x": 1960.28,
+    "y": 160.95
+  }
+]

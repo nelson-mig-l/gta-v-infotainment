@@ -1,0 +1,79 @@
+[
+  {
+    "poi_id": 13106,
+    "title": "Under the Bridge",
+    "description": "Under the freeway overpass, the train bridge does not count.",
+    "x": 2383.06,
+    "y": -408.71
+  },
+  {
+    "poi_id": 13786,
+    "title": "Health Pack",
+    "description": "In the small cave by the beach.",
+    "x": 2864.76,
+    "y": -739.1
+  },
+  {
+    "poi_id": 12972,
+    "title": "Helicopter: Buzzard Attack Chopper",
+    "description": "The Buzzard Attack Chopper can spawn here on one of the rooftop helipads.\r\n\r\nNote: Pay attention to the guards when approaching on foot. If caution is used, the entire base may be infiltrated in a car without raising an alarm. The gates will open if approached.",
+    "x": 2544.41,
+    "y": -415.02
+  },
+  {
+    "poi_id": 13294,
+    "title": "Hippie Van",
+    "description": "located on the little beach in the open",
+    "x": 2823.82,
+    "y": -708.68
+  },
+  {
+    "poi_id": 13312,
+    "title": "Jetski spawn",
+    "description": "At least 2 jetskis spawn near the beach.",
+    "x": 2878.31,
+    "y": -686.6
+  },
+  {
+    "poi_id": 13313,
+    "title": "Speedboat - Shitzu Jetmax",
+    "description": "Some parked in the shallow water, some often boating about.",
+    "x": 2729.33,
+    "y": -925.38
+  },
+  {
+    "poi_id": 13890,
+    "title": "Free Buzzard Here",
+    "description": "On top of the highest building is a buzzard attack helicopter.",
+    "x": 2575.9,
+    "y": -315.47
+  },
+  {
+    "poi_id": 13920,
+    "title": "Karin Rebel (Clean)",
+    "description": "",
+    "x": 2803.35,
+    "y": -713.44
+  },
+  {
+    "poi_id": 13008,
+    "title": "RPG",
+    "description": "Powerful anti-vehicle weapon, found on the rooftop.\n\n**Features:**\n\n- Fires slowly\n- Effective against tanks\n\n**Upgrades:**\n\n- Grip\n\n**Customization:** \n\n- Tinted (black)\n- Army\n- LSPD",
+    "x": 2541.21,
+    "y": -438.28
+  },
+  {
+    "poi_id": 14008,
+    "title": "Abandoned Western Airstrip",
+    "description": "Right near a highway yet so little known that you could use it so escape attackers it usually surprises players when they learn aircraft spawn here.",
+    "x": 2605.47,
+    "y": -244.98
+  },
+  {
+    "poi_id": 14010,
+    "title": "NOOSE HQ",
+    "description": "- Spawns weapons and a Buzzard Attack Chopper on roof\r\n- Occasional resistance to entry",
+    "x": 2513.35,
+    "y": -384.83
+  }
+]

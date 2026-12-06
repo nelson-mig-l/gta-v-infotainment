@@ -1,0 +1,51 @@
+[
+  {
+    "poi_id": 12912,
+    "title": "Hidden Package #11",
+    "description": "Hidden Package Briefcase $12,500 inside tail of the plane.\r\n\r\n**Bug:** Recently, hidden packages haven't been appearing properly. If you don't see it, quick save and re-load the game and it will be there.\r\n\r\n**Tip**: Best way to collect packages is with the Nagasaki Dinghy, which has scuba equipment. Simply search for \"Dinghy\" using the search feature.",
+    "x": -3301.44,
+    "y": 3680.04
+  },
+  {
+    "poi_id": 13582,
+    "title": "Submarine Part #8",
+    "description": "",
+    "x": -3263.92,
+    "y": 3617.5
+  },
+  {
+    "poi_id": 13584,
+    "title": "Submarine Part #10",
+    "description": "",
+    "x": -3580.07,
+    "y": 3722.11
+  },
+  {
+    "poi_id": 13585,
+    "title": "Submarine Part #9",
+    "description": "",
+    "x": -3536.86,
+    "y": 3660.71
+  },
+  {
+    "poi_id": 12958,
+    "title": "Body Armor",
+    "description": "Underwater, inside the sunken plane.",
+    "x": -3346.94,
+    "y": 3668.67
+  },
+  {
+    "poi_id": 13246,
+    "title": "Machine Gun",
+    "description": "Ocean floor. Near rear of sunken plane.",
+    "x": -3236.62,
+    "y": 3697.09
+  },
+  {
+    "poi_id": 13351,
+    "title": "Shotgun",
+    "description": "by the left wing",
+    "x": -3318.39,
+    "y": 3662.98
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 13114,
+    "title": "Under the Bridge",
+    "description": "Right side under the overpass.",
+    "x": 1009.25,
+    "y": -845.34
+  },
+  {
+    "poi_id": 13728,
+    "title": "Imponte Ruiner Online",
+    "description": "",
+    "x": 844.39,
+    "y": -802.07
+  },
+  {
+    "poi_id": 13259,
+    "title": "Jerry Can",
+    "description": "Between pumps at the gas station.\r\n\r\nCan of gasoline that can be used to leave a flammable trail. \r\n\r\n- Ignited by gunshot or Molotov Cocktail.\r\n- Will ignite other objects in its path.",
+    "x": 834.76,
+    "y": -1016.47
+  }
+]

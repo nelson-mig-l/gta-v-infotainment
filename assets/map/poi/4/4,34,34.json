@@ -1,0 +1,79 @@
+[
+  {
+    "poi_id": 13650,
+    "title": "Fire Station 7",
+    "description": "Opposite the petrol station.",
+    "x": 1208.91,
+    "y": -1469.59
+  },
+  {
+    "poi_id": 471208,
+    "title": "St Fiacre Hospital",
+    "description": "",
+    "x": 1169.65,
+    "y": -1530.77
+  },
+  {
+    "poi_id": 12956,
+    "title": "Barry (4) - Grass Roots - The Pickup",
+    "description": "**Character:** Franklin\n\n**Gold Medal Requirements:**\n- Mission Time - Complete within 02:45\r\n- Unwanted Outcome - Complete without gaining a wanted level",
+    "x": 1170.82,
+    "y": -1325.19
+  },
+  {
+    "poi_id": 14321,
+    "title": "Mosaic",
+    "description": "This mosaic is located on a wall just under the eastbound freeway at Murrieta Heights. Take the road going down and look for a wall with 'lo45co' graffiti on it.",
+    "x": 1131.58,
+    "y": -1274.59
+  },
+  {
+    "poi_id": 12847,
+    "title": "Spaceship Part",
+    "description": "Located on the center divider of the river dam. Use the walkways and ladders to descend.",
+    "x": 1246.44,
+    "y": -1098.67
+  },
+  {
+    "poi_id": 13488,
+    "title": "Under The Bridge",
+    "description": "Under the exit, on-ramp and overpass.",
+    "x": 1268.55,
+    "y": -1166.0
+  },
+  {
+    "poi_id": 12870,
+    "title": "Body Armor",
+    "description": "In the back yard of the Fire Station at the bottom of the training tower.",
+    "x": 1185.6,
+    "y": -1497.81
+  },
+  {
+    "poi_id": 13438,
+    "title": "Commercial: Vapid Benson",
+    "description": "",
+    "x": 1275.93,
+    "y": -1225.89
+  },
+  {
+    "poi_id": 13439,
+    "title": "Sedan: Zirconium Stratum",
+    "description": "",
+    "x": 1028.01,
+    "y": -1228.16
+  },
+  {
+    "poi_id": 13770,
+    "title": "Benson",
+    "description": "",
+    "x": 1275.93,
+    "y": -1225.89
+  },
+  {
+    "poi_id": 13535,
+    "title": "Gas can",
+    "description": "",
+    "x": 1210.62,
+    "y": -1397.96
+  }
+]

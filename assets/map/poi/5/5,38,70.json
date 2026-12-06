@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 14065,
+    "title": "Up-n-Atom",
+    "description": "",
+    "x": 1666.95,
+    "y": 6465.05
+  },
+  {
+    "poi_id": 12789,
+    "title": "24/7 Supermarket",
+    "description": "- **Average Take:** $950\r\n- **Cash Registers:** 2\r\n\r\nRun into the wilderness to escape the police.",
+    "x": 1716.13,
+    "y": 6457.66
+  },
+  {
+    "poi_id": 469601,
+    "title": "Jerry Can",
+    "description": "Between pumps at the gas station.\r\n\r\nCan of gasoline that can be used to leave a flammable trail. \r\n\r\n- Ignited by gunshot or Molotov Cocktail.\r\n- Will ignite other objects in its path.",
+    "x": 1687.53,
+    "y": 6475.38
+  }
+]

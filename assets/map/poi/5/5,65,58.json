@@ -1,0 +1,72 @@
+[
+  {
+    "poi_id": 12629,
+    "title": "Ammu-Nation",
+    "description": "**10% Discount:** Successfully complete all Bronze Gun Range Challenges.\r\n\r\n**15% Discount:** Successfully complete all Silver Gun Range Challenges.\r\n\r\n**25% Discount:** Successfully complete all Gold Gun Range Challenges.\r\n\r\n*Note:* Discounts attached to character.",
+    "x": -1327.17,
+    "y": -401.89
+  },
+  {
+    "poi_id": 12736,
+    "title": "Ponsonbys",
+    "description": "",
+    "x": -1445.44,
+    "y": -268.85
+  },
+  {
+    "poi_id": 14062,
+    "title": "Taco Bomb",
+    "description": "",
+    "x": -1507.14,
+    "y": -429.75
+  },
+  {
+    "poi_id": 14063,
+    "title": "Wigwam Burger",
+    "description": "",
+    "x": -1495.77,
+    "y": -428.61
+  },
+  {
+    "poi_id": 14064,
+    "title": "Bean Machine",
+    "description": "",
+    "x": -1528.75,
+    "y": -435.43
+  },
+  {
+    "poi_id": 12797,
+    "title": "Rob's Liquor",
+    "description": "- Average Take: $515 - $600\r\n- Cash Registers: 1\r\n\r\nPolice arrive quickly - escape vehicle necessary.",
+    "x": -1488.66,
+    "y": -387.11
+  },
+  {
+    "poi_id": 14331,
+    "title": "Mosaic",
+    "description": "Rooftop - behind the store's sign",
+    "x": -1381.19,
+    "y": -352.43
+  },
+  {
+    "poi_id": 469849,
+    "title": "Body Armor",
+    "description": "On the ground toward the end of the concrete structure near the steps of the building.",
+    "x": -1389.5,
+    "y": -508.28
+  },
+  {
+    "poi_id": 13414,
+    "title": "Motorcycle: Western Bagger",
+    "description": "",
+    "x": -1509.13,
+    "y": -367.78
+  },
+  {
+    "poi_id": 13850,
+    "title": "Del Perro Railway Station",
+    "description": "Underground Railway Station",
+    "x": -1358.44,
+    "y": -495.13
+  }
+]

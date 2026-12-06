@@ -1,0 +1,65 @@
+[
+  {
+    "poi_id": 12707,
+    "title": "Ammu-Nation",
+    "description": "**10% Discount:** Successfully complete all Bronze Gun Range Challenges.\r\n\r\n**15% Discount:** Successfully complete all Silver Gun Range Challenges.\r\n\r\n**25% Discount:** Successfully complete all Gold Gun Range Challenges.\r\n\r\n*Note:* Discounts attached to character.",
+    "x": 2587.27,
+    "y": 295.12
+  },
+  {
+    "poi_id": 13993,
+    "title": "Truck Stop",
+    "description": "",
+    "x": 2605.47,
+    "y": 393.48
+  },
+  {
+    "poi_id": 14051,
+    "title": "Bishop's Chicken",
+    "description": "",
+    "x": 2594.09,
+    "y": 439.53
+  },
+  {
+    "poi_id": 12706,
+    "title": "Tataviam Mountains Peak",
+    "description": "",
+    "x": 2280.21,
+    "y": 407.69
+  },
+  {
+    "poi_id": 12790,
+    "title": "24/7 Supermarket",
+    "description": "- **Average Take:** $1050\r\n- **Cash Registers:** 2\r\n\r\nPolice respond very quickly - an escape vehicle/aircraft is necessary.",
+    "x": 2598.64,
+    "y": 364.48
+  },
+  {
+    "poi_id": 471098,
+    "title": "Border Patrol 2",
+    "description": "**Available to all characters.**\n\nThree men on dirt bikes may harass you on this road. Kill them to complete the random event.",
+    "x": 2391.09,
+    "y": 313.88
+  },
+  {
+    "poi_id": 14338,
+    "title": "Mosaic",
+    "description": "On the back-left side of the service station, next to the stones.",
+    "x": 2567.94,
+    "y": 400.3
+  },
+  {
+    "poi_id": 12854,
+    "title": "Spaceship Part",
+    "description": "Located on a small beach beside the large rock arch formation.",
+    "x": 2902.36,
+    "y": 819.3
+  },
+  {
+    "poi_id": 13105,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 2969.31,
+    "y": 815.89
+  }
+]

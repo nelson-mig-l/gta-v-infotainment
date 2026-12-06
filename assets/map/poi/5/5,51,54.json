@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 13629,
+    "title": "Rhino Tank",
+    "description": "",
+    "x": -2306.14,
+    "y": 3167.82
+  },
+  {
+    "poi_id": 14143,
+    "title": "P996-LAZER, PLANES",
+    "description": "FIGHTER JET FROM MILITARY BASE\n\n[VIDEO TUTORIAL HOW TO GET IT](http://www.youtube.com/watch?v=NgX3WT703CY)",
+    "x": -2380.27,
+    "y": 3210.46
+  },
+  {
+    "poi_id": 12817,
+    "title": "Minigun",
+    "description": "Minigun (Railgun) on the top of the tower.\r\n\r\n- 6-barreled gun with extremely high rate of fire.\r\n- No upgrades\r\n- Can be customized: Black, Army, LSPD",
+    "x": -2367.19,
+    "y": 3277.54
+  },
+  {
+    "poi_id": 13840,
+    "title": "Sniper Weapon",
+    "description": "Tower from Airfield (Singleplayer)",
+    "x": -2337.62,
+    "y": 3294.6
+  }
+]

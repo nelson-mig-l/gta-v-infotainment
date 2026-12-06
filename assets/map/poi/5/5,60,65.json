@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 13325,
+    "title": "Beaver Bush Ranger Station",
+    "description": "Suburban Park Ranger Vehicle is found here",
+    "x": 384.69,
+    "y": 791.8
+  },
+  {
+    "poi_id": 14284,
+    "title": "Peyote",
+    "description": "Near the large rocks with a view of the Ranger building.",
+    "x": 448.09,
+    "y": 809.63
+  },
+  {
+    "poi_id": 13669,
+    "title": "Body Armor",
+    "description": "Located in a Outhouse shed near a small park with benches.",
+    "x": 289.44,
+    "y": 985.88
+  },
+  {
+    "poi_id": 13554,
+    "title": "Hidden Cop Car Spawn 2",
+    "description": "",
+    "x": 357.11,
+    "y": 867.06
+  }
+]

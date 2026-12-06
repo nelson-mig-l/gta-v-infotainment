@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 13375,
+    "title": "Dom (1) - Risk Assessment",
+    "description": "**Character:** Franklin\n\n**Prerequisite:** Complete the _Minor Turbulence_ mission.\n\n**Gold Medal Requirements:**\n- Free Faller - Fall for 7 seconds before opening the parachute\r\n- Big Air - Get 2 seconds of air during the bicycle race\r\n- Downhill King - Win the bicycle race against Dom",
+    "x": -177.12,
+    "y": 1308.92
+  },
+  {
+    "poi_id": 14281,
+    "title": "Peyote",
+    "description": "Hidden among the bushes past the steps.",
+    "x": -115.99,
+    "y": 1467.98
+  },
+  {
+    "poi_id": 13010,
+    "title": "Assault Rifle",
+    "description": "Near some tall trees in the middle of the road.\n\nReliable weapon with average range.\n\n**Features:**\n\n- Clip (30 rounds)\n\n**Upgrades:** \n\n- Clip (60 rounds).\n- Grip\n- Flashlight\n- Suppressor\n- Scope\n\n**Customization:** \n\n- Tinted (black)\n- Army\n- LSPD",
+    "x": -199.58,
+    "y": 1496.97
+  }
+]

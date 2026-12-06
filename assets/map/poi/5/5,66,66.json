@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 84692,
+    "title": "Carbine Rifles",
+    "description": "**Prerequisite:** Choose the Loud Approach to the Jewel Heist.\n\n**Gold Medal Requirements:**\n- Swift Getaway- Lose the wanted level within 2:00\n\n**Next Mission:** [The Jewel Store Job](https://gta-5-map.com?locationIds=13967)",
+    "x": 761.89,
+    "y": -644.5
+  },
+  {
+    "poi_id": 14336,
+    "title": "Mosaic",
+    "description": "On a graffitied rail boxcar.",
+    "x": 578.87,
+    "y": -543.45
+  },
+  {
+    "poi_id": 13185,
+    "title": "Stunt Jump #24",
+    "description": "Jump from the ramp on the right side of the road and land on the **flood control drain.**\n\n- **Preferred Vehicle:** Any",
+    "x": 580.01,
+    "y": -578.94
+  },
+  {
+    "poi_id": 13110,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 622.58,
+    "y": -608.84
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "poi_id": 12718,
+    "title": "Beeker's Garage",
+    "description": "",
+    "x": 64.83,
+    "y": 6687.33
+  },
+  {
+    "poi_id": 12946,
+    "title": "Burial",
+    "description": "**Available to all characters.**\n\nTwo men attempt to bury a woman alive.\n\nYou have to kill the two men, then take the lady for a ride home. It is recommended that the woman is returned home in one piece - the reward is quite nice ($60,000).\n\nIf you're playing as Trevor, she can also be delivered to the Altruist Camp for a much smaller reward.",
+    "x": 174.01,
+    "y": 6929.5
+  },
+  {
+    "poi_id": 471044,
+    "title": "ATM Robbery",
+    "description": "**Available to all characters.**\n\nKill the thief to return their victim's money or keep it for yourself.",
+    "x": 110.61,
+    "y": 6704.1
+  },
+  {
+    "poi_id": 13068,
+    "title": "Letter Scrap",
+    "description": "Inside an external room on the North side of the dilapidated house near the Procopio Drive turn.",
+    "x": 75.64,
+    "y": 6707.79
+  },
+  {
+    "poi_id": 14295,
+    "title": "Mosaic",
+    "description": "Behind Pop's Pills",
+    "x": 176.29,
+    "y": 6716.89
+  },
+  {
+    "poi_id": 14276,
+    "title": "Peyote",
+    "description": "Right side of the bench",
+    "x": 148.99,
+    "y": 6913.01
+  },
+  {
+    "poi_id": 13555,
+    "title": "Health Pack",
+    "description": "Underneath the monkey bars.",
+    "x": 123.97,
+    "y": 6970.43
+  },
+  {
+    "poi_id": 13347,
+    "title": "Utility: Tow Truck (Small)",
+    "description": "Small tow truck spawns here outside the Beeker's Garage.",
+    "x": 74.89,
+    "y": 6690.97
+  },
+  {
+    "poi_id": 13465,
+    "title": "Off-Road: Nagasaki Blazer",
+    "description": "",
+    "x": 193.91,
+    "y": 7071.61
+  },
+  {
+    "poi_id": 469600,
+    "title": "Assault Rifle",
+    "description": "On the ground in front of a bench overlooking the sea.",
+    "x": 75.66,
+    "y": 7084.91
+  }
+]

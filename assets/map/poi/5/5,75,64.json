@@ -1,0 +1,44 @@
+[
+  {
+    "poi_id": 12965,
+    "title": "Stunt Jump #34",
+    "description": "Use trailer ramp to jump across the canal.\n\nStop as soon as you land so you don't run into the trailers or building.\n\n**Preferred Vehicle:** Bike",
+    "x": 118.29,
+    "y": -2825.0
+  },
+  {
+    "poi_id": 13193,
+    "title": "Stunt Jump #36",
+    "description": "Use trailer ramp to jump onto the roof of the warehouse.\n\nTake the ramp as fast as possible or you will slam into the side of the building.\n\n*NOTE: This can be a glitchy jump and not always mark as completed, even when you land on the roof cleanly. Keep trying until you get the completion notice.*\n\n\n**Preferred Vehicle:** Fast Car / Fully Tuned Bike",
+    "x": 126.25,
+    "y": -2973.63
+  },
+  {
+    "poi_id": 13195,
+    "title": "Stunt Jump #38",
+    "description": "Use trailer ramp to jump onto the roof of the warehouse.\n\nDon't take the ramp too fast, and be careful of A/C units and vents on the roof when landing.\n\n*NOTE: Clear the construction cones in front of the ramp before attempting jump.*\n\n\n**Preferred Vehicle:** Bike",
+    "x": 175.72,
+    "y": -2956.57
+  },
+  {
+    "poi_id": 13668,
+    "title": "health pack",
+    "description": "",
+    "x": 155.67,
+    "y": -3015.46
+  },
+  {
+    "poi_id": 13429,
+    "title": "Vapid Bobcat XL",
+    "description": "",
+    "x": 219.82,
+    "y": -2931.49
+  },
+  {
+    "poi_id": 13768,
+    "title": "Bobcat",
+    "description": "",
+    "x": 219.82,
+    "y": -2931.49
+  }
+]

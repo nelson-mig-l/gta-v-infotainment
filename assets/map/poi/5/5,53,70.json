@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 13748,
+    "title": "Boilingbroke Peniteniary ",
+    "description": "Prison ",
+    "x": 1701.99,
+    "y": 2608.74
+  },
+  {
+    "poi_id": 13251,
+    "title": "Prison Bus",
+    "description": "Prison bus spawns here.",
+    "x": 1717.27,
+    "y": 2612.39
+  },
+  {
+    "poi_id": 13005,
+    "title": "Machine Gun 2",
+    "description": "Large weapon with high clip capacity.\r\n\r\n**Features:** \r\n\r\n\r\n\r\n- Clip (54 rounds)\r\n- High rate of fire\r\n- Good range\r\n- Armor penetration\r\n\r\n**Upgrades:**\r\n\r\n- Clip (100 rounds)\r\n- Scope\r\n\r\n**Customization:** \r\n\r\n- Tinted (black)\r\n- Army\r\n- LSPD ",
+    "x": 1652.99,
+    "y": 2699.08
+  }
+]

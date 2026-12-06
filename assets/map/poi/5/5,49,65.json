@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 12809,
+    "title": "BF Dune Buggy",
+    "description": "You can find the dune buggy here. ",
+    "x": 366.21,
+    "y": 3612.96
+  },
+  {
+    "poi_id": 13750,
+    "title": "Dune buggy ",
+    "description": "",
+    "x": 367.34,
+    "y": 3619.21
+  },
+  {
+    "poi_id": 13818,
+    "title": "Getaway Aircraft and Car",
+    "description": "A lightweight (non-jet) aircraft and car are always standing by.",
+    "x": 340.05,
+    "y": 3610.11
+  },
+  {
+    "poi_id": 13017,
+    "title": "Crowbar",
+    "description": "In front of a garage door, near a trash can and some scrap.",
+    "x": 377.58,
+    "y": 3608.06
+  }
+]

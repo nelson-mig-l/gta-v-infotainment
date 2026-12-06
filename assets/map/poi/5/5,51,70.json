@@ -1,0 +1,51 @@
+[
+  {
+    "poi_id": 13021,
+    "title": "Stunt Jump #29",
+    "description": "Jump from the sand dune to the landing strip.\n\n**Preferred Vehicle:** Any",
+    "x": 1684.86,
+    "y": 3181.46
+  },
+  {
+    "poi_id": 13385,
+    "title": "Dune Buggy",
+    "description": "Dune Buggy",
+    "x": 1758.78,
+    "y": 3100.17
+  },
+  {
+    "poi_id": 13638,
+    "title": "Airfield",
+    "description": "Spawns aircraft",
+    "x": 1732.05,
+    "y": 3272.99
+  },
+  {
+    "poi_id": 13772,
+    "title": "Buzzard/Maverick",
+    "description": "",
+    "x": 1784.94,
+    "y": 3263.45
+  },
+  {
+    "poi_id": 13778,
+    "title": "Helicopters",
+    "description": "",
+    "x": 1679.74,
+    "y": 3247.98
+  },
+  {
+    "poi_id": 12921,
+    "title": "Stunt Plane Time Trials",
+    "description": "Exclusive to the Special / Collector's / Enhanced editions of GTA V. Not required for 100% completion.\n\n**Trials:**\n- Bridge Binge\n- Vinewood Flyby\n- Engineered Bridgework\n- Airport Flyby\n- Altitude",
+    "x": 1677.46,
+    "y": 3308.24
+  },
+  {
+    "poi_id": 14358,
+    "title": "Sandy Shores Airfield",
+    "description": "Owned by **Trevor**. Unlocked once Trevor goes back to Los Santos.",
+    "x": 1711.58,
+    "y": 3274.13
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "poi_id": 12650,
+    "title": "Vinewood Police Department",
+    "description": "",
+    "x": 638.01,
+    "y": -6.2
+  },
+  {
+    "poi_id": 309682,
+    "title": "Bike Thief City 2",
+    "description": "**Available to all characters.**\n\nKill the thief and return the bike to increase your driving ability, or keep it for yourself.",
+    "x": 852.5,
+    "y": -125.1
+  },
+  {
+    "poi_id": 12675,
+    "title": "Property: Downtown Cab Co.",
+    "description": "- Cost: $200,000\r\n- Characters: Franklin\r\n- Income: $2,000 / week\r\n\r\nThis property grants Franklin the ability to complete cab fares for extra income. Additionally, Franklin may be called to complete private fares which can be quite different than standard fares.\r\n\r\nNote: All cab rides by Franklin are free after purchase.",
+    "x": 912.09,
+    "y": -163.11
+  },
+  {
+    "poi_id": 13109,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 734.03,
+    "y": -456.47
+  },
+  {
+    "poi_id": 12930,
+    "title": "Body Armor",
+    "description": "Body Armor in front of the access to the garage doors.",
+    "x": 546.75,
+    "y": -27.8
+  },
+  {
+    "poi_id": 13222,
+    "title": "Health Pack",
+    "description": "On a set of shelves on the left just inside the Lost Biker Hangout.",
+    "x": 958.15,
+    "y": -121.61
+  },
+  {
+    "poi_id": 13083,
+    "title": "Declasse Tornado",
+    "description": "The Declasse Tornado car required for the Epsilon Program mission [Assuming the Truth](https://gta-5-map.com?locationIds=13403)",
+    "x": 551.58,
+    "y": -206.32
+  },
+  {
+    "poi_id": 13253,
+    "title": "Police Helicopter",
+    "description": "",
+    "x": 653.4,
+    "y": -6.0
+  },
+  {
+    "poi_id": 13556,
+    "title": "Race Cars Spawn",
+    "description": "**Just at night.** At the other end of the LS River from the first \"Race Cars Spawn\" location. Essentially the finish line.",
+    "x": 665.31,
+    "y": -487.17
+  },
+  {
+    "poi_id": 13558,
+    "title": "LCC Hexer Spawn",
+    "description": "\r\n\r\n### The Lost MC Clubhouse\r\n LCC Hexer motorcycles spawn here with numerous Lost bikers. **Warning!** If playing as Trevor, they attack on sight and chase you down",
+    "x": 976.91,
+    "y": -127.68
+  },
+  {
+    "poi_id": 12821,
+    "title": "Baseball Bat",
+    "description": "Behind the bleachers on the north side of the soccer field.",
+    "x": 784.15,
+    "y": -205.18
+  },
+  {
+    "poi_id": 12979,
+    "title": "SMG 3",
+    "description": "Fast-firing Submachine Gun.\r\n\r\n**Features:**\r\n\r\n- Longer range and better accuracy than the Micro-SMG.\r\n- Clip (16 rounds).\r\n\r\n**Upgrades:**\r\n\r\n- Clip (30 rounds)\r\n- Flashlight\r\n- Scope\r\n- Suppressor\r\n\r\n**Customization:**\r\n\r\n- Tinted (black)\r\n- Army\r\n- LSPD",
+    "x": 1013.72,
+    "y": -102.85
+  },
+  {
+    "poi_id": 13221,
+    "title": "Sawed-Off Shotgun",
+    "description": "Next to the building with the American flag, on a box next to the couch.\n\nVery powerful Shotgun variant with low range, fire-rate and accuracy.\r\n\r\n**Features:**\r\n\r\n- Can be used in vehicle combat\r\n\r\n**Upgrades:**\r\n\r\n- None.\r\n\r\n**Customization:** \r\n\r\n- Tinted (black)\r\n- Army\r\n- LSPD",
+    "x": 988.86,
+    "y": -103.41
+  },
+  {
+    "poi_id": 13223,
+    "title": "Lost Holdings Bar",
+    "description": "Can be visited while hanging out with another character in story mode.",
+    "x": 975.21,
+    "y": -127.29
+  },
+  {
+    "poi_id": 13562,
+    "title": "Football Pitch",
+    "description": "A place to play footie with your mates.",
+    "x": 784.15,
+    "y": -227.35
+  },
+  {
+    "poi_id": 13814,
+    "title": "East Vinewood Skatepark",
+    "description": "",
+    "x": 918.35,
+    "y": -280.79
+  },
+  {
+    "poi_id": 13974,
+    "title": "Los Santos River",
+    "description": "",
+    "x": 831.33,
+    "y": -433.2
+  },
+  {
+    "poi_id": 14012,
+    "title": "North Los Santos Helipad",
+    "description": "A small helicopter pad on top of a hospital that can spawn all types of helicopters.",
+    "x": 547.6,
+    "y": -41.07
+  }
+]

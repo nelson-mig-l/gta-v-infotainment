@@ -1,0 +1,65 @@
+[
+  {
+    "poi_id": 12805,
+    "title": "Liquor Ace",
+    "description": "Trevor's meth lab. Health pack on the counter beside the cash register.",
+    "x": 1413.05,
+    "y": 3645.93
+  },
+  {
+    "poi_id": 12785,
+    "title": "Convenience Store",
+    "description": "",
+    "x": 1406.8,
+    "y": 3628.87
+  },
+  {
+    "poi_id": 469959,
+    "title": "Paleto Score Setup",
+    "description": "**Gold Medal Requirements:**\n- Leisurely Drive - Drive to the bank within 3:30\n- Winner - Win the race back to the meth lab\n\n**Next Mission:** [Predator](https://gta-5-map.com?locationIds=471241)",
+    "x": 1411.35,
+    "y": 3591.35
+  },
+  {
+    "poi_id": 471586,
+    "title": "The Paleto Score",
+    "description": "**Gold Medal Requirements:**\n- Let it Rain - Fire over 4000 bullets\r\n- Accuracy - Finish with a shooting accuracy of at least 50%\r\n- Time - Complete within 16:00\r\n- Collateral Damage - Cause $1,000,000 damage in Paleto Bay\n\n**Next Mission:** [Derailed](https://gta-5-map.com?locationIds=469960)",
+    "x": 1445.18,
+    "y": 3600.38
+  },
+  {
+    "poi_id": 13393,
+    "title": "Rampage (1) - Rednecks",
+    "description": "**Character:** Trevor\n\n**Gold Medal Requirements:**\n- Get 45 Kills\r\n- Get 3 Headshots\r\n- Destroy 2 Vehicles",
+    "x": 1434.09,
+    "y": 3707.31
+  },
+  {
+    "poi_id": 14301,
+    "title": "Mosaic",
+    "description": "Upper floor, in the first room next to the stairs.",
+    "x": 1529.62,
+    "y": 3610.68
+  },
+  {
+    "poi_id": 13340,
+    "title": "Body Armor",
+    "description": "On the second floor balcony of the convenience store.",
+    "x": 1401.48,
+    "y": 3663.46
+  },
+  {
+    "poi_id": 13339,
+    "title": "Health Pack",
+    "description": "Downstairs, on the countertop in the store.",
+    "x": 1408.36,
+    "y": 3636.12
+  },
+  {
+    "poi_id": 13387,
+    "title": "Muscle: Rat Loader",
+    "description": "",
+    "x": 1430.68,
+    "y": 3650.48
+  }
+]

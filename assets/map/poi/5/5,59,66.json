@@ -1,0 +1,37 @@
+[
+  {
+    "poi_id": 13052,
+    "title": "Letter Scrap",
+    "description": "At the Vinewood sign, on top of the \"I\" (climb the ladder).",
+    "x": 661.89,
+    "y": 1224.07
+  },
+  {
+    "poi_id": 13144,
+    "title": "Emergency: Park Ranger",
+    "description": "Parked near the Vinewood sign.",
+    "x": 696.58,
+    "y": 1268.29
+  },
+  {
+    "poi_id": 13513,
+    "title": "Parachute",
+    "description": "On the letter \"D\" of VINEWOOD",
+    "x": 754.58,
+    "y": 1220.04
+  },
+  {
+    "poi_id": 13324,
+    "title": "Vinewood Sign",
+    "description": "The world-famous Hollywood sign, only different",
+    "x": 699.71,
+    "y": 1230.67
+  },
+  {
+    "poi_id": 13498,
+    "title": "Galileo Park",
+    "description": "",
+    "x": 540.21,
+    "y": 1199.64
+  }
+]

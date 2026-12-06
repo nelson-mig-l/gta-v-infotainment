@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 12793,
+    "title": "24/7 Supermarket",
+    "description": "- **Expected Take:** $600 - $800\r\n- **Cash Registers:** 2\r\n\r\nPolice respond slowly and you have time to climb the wall around the back.",
+    "x": 358.25,
+    "y": 338.33
+  },
+  {
+    "poi_id": 12654,
+    "title": "City Circuit",
+    "description": "**Street Race**\r\n\r\n_Note: Only available between 20:00 and 05:00_",
+    "x": 378.72,
+    "y": 330.37
+  },
+  {
+    "poi_id": 13402,
+    "title": "Epsilon (2) - Accepting the Truth",
+    "description": "**Character:** Michael\n\n**Prerequisite:** Donate $500 through the epsilonprogram.com website after the [Seeking the Truth](https://gta-5-map.com?locationIds=13401) mission.\n\n\n**Gold Medal Requirements:**\n- None",
+    "x": 265.64,
+    "y": 361.89
+  },
+  {
+    "poi_id": 14340,
+    "title": "Mosaic",
+    "description": "Right wall of the 'Mano a Mano' store, below a 'NO TRESPASSING' sign.",
+    "x": 354.84,
+    "y": 360.5
+  }
+]

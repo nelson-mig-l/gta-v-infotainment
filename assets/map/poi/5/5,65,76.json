@@ -1,0 +1,51 @@
+[
+  {
+    "poi_id": 12908,
+    "title": "Hidden Package #4",
+    "description": "Hidden Package Briefcase $20,000 in upper hole in the ship.\r\n\r\n\r\n**Bug:** Recently, hidden packages haven't been appearing properly. If you don't see it, quick save and re-load the game and it will be there.\r\n\r\n**Tip**: Best way to collect packages is with the Nagasaki Dinghy, which has scuba equipment. Simply search for \"Dinghy\" using the search feature.",
+    "x": 3169.55,
+    "y": -296.43
+  },
+  {
+    "poi_id": 13601,
+    "title": "Submarine Part #29",
+    "description": "",
+    "x": 3227.55,
+    "y": -283.07
+  },
+  {
+    "poi_id": 13603,
+    "title": "Submarine Part #27",
+    "description": "",
+    "x": 3286.68,
+    "y": -433.16
+  },
+  {
+    "poi_id": 13604,
+    "title": "Submarine Part #28",
+    "description": "",
+    "x": 3203.66,
+    "y": -397.91
+  },
+  {
+    "poi_id": 12934,
+    "title": "Body Armor",
+    "description": "Near a shipwreck on the ocean floor.",
+    "x": 3161.05,
+    "y": -257.19
+  },
+  {
+    "poi_id": 13306,
+    "title": "Lots of Weapons",
+    "description": "Weapons to be found by a sunken ship: Grenade Launcher, Assault Rifle, Pump Shotgun, SMG, Micro SMG, Grenades, Sticky Bombs, Sniper Rifle. And of course Armor and Health Pack.",
+    "x": 3153.62,
+    "y": -286.12
+  },
+  {
+    "poi_id": 13713,
+    "title": "Sunken Container Ship",
+    "description": "",
+    "x": 3205.08,
+    "y": -296.71
+  }
+]

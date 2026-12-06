@@ -1,0 +1,198 @@
+[
+  {
+    "poi_id": 14117,
+    "title": "Epsilon Center",
+    "description": "The Epsilon Program Headquarters. Based on real-life Church of Scientology Celebrity Centre International at 5930 Franklin Ave, Los Angeles, CA 90028.",
+    "x": -691.44,
+    "y": 43.27
+  },
+  {
+    "poi_id": 14187,
+    "title": "De Santa Residence (Michael's House)",
+    "description": "The Residence of Michael, Amanda , Jimmy and Tracey De Santa, it contains a Garage for two Cars, a Swimming Pool, a Tennis Court and a Walk-in Wardrobe.\n\n- Regenerate health by making a drink or letting your maid do it for you.\n- Various missions.\n- Pool and Yoga",
+    "x": -796.64,
+    "y": 171.18
+  },
+  {
+    "poi_id": 13463,
+    "title": "Soda",
+    "description": "soda machines in parking garage 1st floor in coner",
+    "x": -515.73,
+    "y": 163.85
+  },
+  {
+    "poi_id": 14091,
+    "title": "Bean Machine",
+    "description": "",
+    "x": -628.85,
+    "y": 251.9
+  },
+  {
+    "poi_id": 471210,
+    "title": "Eclipse Medical Tower",
+    "description": "",
+    "x": -649.5,
+    "y": 322.07
+  },
+  {
+    "poi_id": 12644,
+    "title": "Aim for the Fairway",
+    "description": "",
+    "x": -790.38,
+    "y": 330.37
+  },
+  {
+    "poi_id": 12642,
+    "title": "Tennis Courts",
+    "description": "Outside [Michael's House](https://gta-5-map.com?locationIds=13514).",
+    "x": -774.46,
+    "y": 152.99
+  },
+  {
+    "poi_id": 12643,
+    "title": "Yoga",
+    "description": "",
+    "x": -829.05,
+    "y": 182.55
+  },
+  {
+    "poi_id": 13961,
+    "title": "Father/Son",
+    "description": "**Gold Medal Requirements:**\n- Quick Catch - Rescue Jimmy within 10 seconds\n- Not a Scratch - Deliver Amanda's car with no damage\n\n**Next Mission:** [Chop](https://gta-5-map.com?locationIds=84695)",
+    "x": -906.74,
+    "y": 185.68
+  },
+  {
+    "poi_id": 13962,
+    "title": "Marriage Counseling",
+    "description": "**Gold Medal Requirements:**\n\n- Not a Scratch - Complete with minimal damage to the Bison\n- Time - Complete within 5:30\n- Drive-by Killer - Kill 3 enemies whilst in a vehicle\n\n**Next Mission:** [Friend Request](https://gta-5-map.com?locationIds=13984)",
+    "x": -872.05,
+    "y": 184.54
+  },
+  {
+    "poi_id": 13963,
+    "title": "Daddy's Little Girl",
+    "description": "**Gold Medal Requirements:**\n- Fastest Speed - Reach top speed on the Seashark\n- Stabilizer - Don't fall off the bicycle\n- Faster Than Fish - Swim to the boat within 01:00\n\n**Next Mission:** [The Long Stretch](https://gta-5-map.com?locationIds=13981)",
+    "x": -907.31,
+    "y": 150.43
+  },
+  {
+    "poi_id": 13964,
+    "title": "Mr. Philips",
+    "description": "**Gold Medal Requirements:**\n- No Survivors - Kill all fleeing bikers\n- Headshots - Kill 12 enemies with a headshot\n- Time - Complete within 12:00\n- Trailer Trashed - Cause $5000 damage to Ortega's trailer\n- Lost and Damned - Kill Terry and Clay during the chase\n\n**Next Mission:** [Trevor Philips Industries](https://gta-5-map.com?locationIds=13986)",
+    "x": -870.91,
+    "y": 151.57
+  },
+  {
+    "poi_id": 85171,
+    "title": "Did Somebody Say Yoga?",
+    "description": "**Gold Medal Requirements:**\n- Time - Complete within 15:00\n- Warrior - Complete the 1st yoga pose without fault\n- Triangle - Complete the 2nd yoga pose without fault\n- Praise the Sun! - Complete the 3rd yoga pose without fault\n\n**Next Mission:** [Boiler Suits](https://gta-5-map.com?locationIds=85166)",
+    "x": -872.48,
+    "y": 110.64
+  },
+  {
+    "poi_id": 85173,
+    "title": "Fame or Shame",
+    "description": "**Gold Medal Requirements:**\n- Fastest Speed - Reach top speed in the Phantom\n- Bearing Down - Stay close to Lazlow throughout the chase\n- No, I Can Park Here - Knock out the event coordinator\n- All Hooked Up - Don't unhook the trailer\n\n**Next Mission:** [Dead Man Walking](https://gta-5-map.com?locationIds=13989)",
+    "x": -905.67,
+    "y": 110.21
+  },
+  {
+    "poi_id": 469956,
+    "title": "Reuniting the Family",
+    "description": "**Gold Medal Requirements:**\n- Time - Complete within 10:30\n\n**Next Mission:** [Legal Trouble](https://gta-5-map.com?locationIds=469954)",
+    "x": -903.54,
+    "y": 35.45
+  },
+  {
+    "poi_id": 471577,
+    "title": "Minor Turbulence",
+    "description": "**Gold Medal Requirements:**\n- Accuracy - Finish with a shooting accuracy of at least 80%\r\n- Four Wheel Flier - Exit the cargo plane in the Mesa\n\n**Next Mission:** [Paleto Score Setup](https://gta-5-map.com?locationIds=469959)",
+    "x": -904.53,
+    "y": 76.6
+  },
+  {
+    "poi_id": 471602,
+    "title": "Bury the Hatchet",
+    "description": "**Gold Medal Requirements:**\n- Time - Complete within 11:00\n- Headshots - Kill 20 enemies with a headshot\n- Accuracy - Finish with a shooting accuracy of at least 80%\n\n**Next Mission:** [Pack Man](https://gta-5-map.com?locationIds=471603)",
+    "x": -870.27,
+    "y": 77.73
+  },
+  {
+    "poi_id": 13395,
+    "title": "Nigel (2) - Vinewood Souvenirs - Willie",
+    "description": "**Character:** Trevor\n\n**Gold Medal Requirements:**\n- Entourage - Spend time with manager and groupies on the second floor of the club\n- Fist Fury - Take no damage during the fight with Willie",
+    "x": -554.4,
+    "y": 290.01
+  },
+  {
+    "poi_id": 13407,
+    "title": "Epsilon (8) - Unknowing the Truth",
+    "description": "**Character:** Michael\n\n**Prerequisite:** Have at least $50,000 and wear the Epsilon Robes. \n\n\n**Gold Medal Requirements:**\n- Cult Intervention - Kill all Epsilon security\n- Show me the Money - Steal the Epsilon money and escape",
+    "x": -692.29,
+    "y": 14.84
+  },
+  {
+    "poi_id": 13162,
+    "title": "Knife Flight #7",
+    "description": "",
+    "x": -727.83,
+    "y": 233.72
+  },
+  {
+    "poi_id": 13163,
+    "title": "Knife Flight #8",
+    "description": "",
+    "x": -773.53,
+    "y": 297.31
+  },
+  {
+    "poi_id": 14308,
+    "title": "Mosaic",
+    "description": "On the north exterior wall of the garage in Cottage Park.",
+    "x": -941.07,
+    "y": 342.31
+  },
+  {
+    "poi_id": 12645,
+    "title": "Property: Tequi-La-La",
+    "description": "- Cost: $2,000,000\r\n- Characters: Any\r\n- Income: $16,500 / week\r\n\r\nTequi-La-La is a bar that also offers concerts.\r\n\r\nNote: This is one of the better investments to make, as it becomes profitable relatively quickly.",
+    "x": -583.4,
+    "y": 293.99
+  },
+  {
+    "poi_id": 13285,
+    "title": "Real Estate - Lenny Avery #15",
+    "description": "",
+    "x": -829.05,
+    "y": 439.53
+  },
+  {
+    "poi_id": 469551,
+    "title": "Body Armor",
+    "description": "Near the parking garage door.",
+    "x": -664.18,
+    "y": 174.53
+  },
+  {
+    "poi_id": 13570,
+    "title": "Health Pack",
+    "description": "In bathroom of Michael's safehouse.",
+    "x": -796.17,
+    "y": 167.77
+  },
+  {
+    "poi_id": 13753,
+    "title": "Infernus",
+    "description": "",
+    "x": -706.79,
+    "y": 494.67
+  },
+  {
+    "poi_id": 13746,
+    "title": "Tequi-la-la Bar",
+    "description": "",
+    "x": -548.15,
+    "y": 236.56
+  }
+]

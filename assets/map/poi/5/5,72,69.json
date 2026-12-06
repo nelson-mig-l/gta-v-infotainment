@@ -1,0 +1,44 @@
+[
+  {
+    "poi_id": 13995,
+    "title": "Murrieta Oil Field",
+    "description": "",
+    "x": 1535.31,
+    "y": -2135.35
+  },
+  {
+    "poi_id": 471567,
+    "title": "Blitz Play",
+    "description": "**Gold Medal Requirements:**\n- Hawk Down - Shoot down the helicopter as Trevor\r\n- Headshots - Kill 12 enemies with a headshot\r\n- Accuracy - Finish with a shooting accuracy of at least 60%\r\n- Switcher - Switch character 10 times\n\n**Next Mission:** [I Fought the Law...](https://gta-5-map.com?locationIds=469952)",
+    "x": 1410.35,
+    "y": -2060.3
+  },
+  {
+    "poi_id": 471572,
+    "title": "Eye in the Sky",
+    "description": "**Gold Medal Requirements:**\n- Not a Scratch - Deliver the Z-Type with no damage\r\n- Eavesdropper - Listen to 3 conversations\r\n- I See You - Find Chad's hiding place on the 1st attempt\n\n**Next Mission:** [Caida Libre](https://gta-5-map.com?locationIds=469548)",
+    "x": 1379.94,
+    "y": -2076.56
+  },
+  {
+    "poi_id": 13049,
+    "title": "Letter Scrap",
+    "description": "Inside a half scrapped bus, near the Scrap Yard in the Murrieta Oil Fields.",
+    "x": 1518.82,
+    "y": -2102.95
+  },
+  {
+    "poi_id": 12671,
+    "title": "Property: Car Scrapyard",
+    "description": "- Cost: $275,000\r\n- Characters: Any\r\n- Income: $150 / destroyed vehicle\r\n\r\nThis property grants the purchaser a weekly income that is dependent on how many vehicles have been destroyed through gameplay.\r\n\r\nOccasionally the purchaser will be called to defend the scrapyard from attacks.",
+    "x": 1520.52,
+    "y": -2132.51
+  },
+  {
+    "poi_id": 13205,
+    "title": "Stunt Jump #49",
+    "description": "Jump from the metal sheet ramp to the level below.\n\n\n**Preferred Vehicle:** Any",
+    "x": 1523.94,
+    "y": -2259.86
+  }
+]

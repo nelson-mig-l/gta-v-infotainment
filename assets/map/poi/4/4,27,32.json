@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 13060,
+    "title": "Letter Scrap",
+    "description": "Behind dilapidated billboard between old barn and house.",
+    "x": 185.38,
+    "y": 2284.93
+  },
+  {
+    "poi_id": 12799,
+    "title": "Spaceship Part",
+    "description": "Spaceship part located on the back porch of the building, near the barn.",
+    "x": 241.15,
+    "y": 2267.59
+  },
+  {
+    "poi_id": 471188,
+    "title": "Bail Bond Target #2",
+    "description": "Maude Bail Jumper target 2 \"Larry Tupper\". \r\n\r\n- **Live Target:** $10,000\r\n- **Dead Target:** $5,000",
+    "x": 150.76,
+    "y": 2315.46
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 14342,
+    "title": "Mosaic",
+    "description": "Above the doors to the Hardcore Comic Store, in the top-right corner of the area beneath the overhang.",
+    "x": -159.2,
+    "y": 239.98
+  },
+  {
+    "poi_id": 12647,
+    "title": "Property: Vinewood Garage",
+    "description": "- Cost: $30,000\n- Characters: Michael\n- Income: N/A\n\nThis garage allows Michael to store up to 4 cars.\n\nDrive up to the large door in the parking lot and press RIGHT on the D-pad to park your current vehicle inside. Alternatively, approach on foot and press RIGHT on the D-pad to enter on foot and select a vehicle.\n\nAdditionally, special vehicles, such as the Collector's Edition Hotknife and Carbon RS, and the Social Club Exclusive Elegy RH8, may be obtained by pressing RIGHT on the D-pad once inside.",
+    "x": -55.71,
+    "y": 64.3
+  },
+  {
+    "poi_id": 12804,
+    "title": "Impotent Rage",
+    "description": "",
+    "x": -132.48,
+    "y": 244.52
+  }
+]

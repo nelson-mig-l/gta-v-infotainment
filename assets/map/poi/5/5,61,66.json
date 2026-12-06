@@ -1,0 +1,44 @@
+[
+  {
+    "poi_id": 13512,
+    "title": "Vinewood Bowl",
+    "description": " Vinewood Amphitheater\r\n\r\n",
+    "x": 682.37,
+    "y": 531.63
+  },
+  {
+    "poi_id": 13446,
+    "title": "Sports: Benefactor Surano",
+    "description": "",
+    "x": 731.89,
+    "y": 569.62
+  },
+  {
+    "poi_id": 13447,
+    "title": "Sports: Bravado Buffalo",
+    "description": "",
+    "x": 615.89,
+    "y": 555.98
+  },
+  {
+    "poi_id": 13448,
+    "title": "Coupe: Ocelot F620",
+    "description": "",
+    "x": 586.32,
+    "y": 619.65
+  },
+  {
+    "poi_id": 13449,
+    "title": "Coupe: Ocelot Jackal",
+    "description": "",
+    "x": 665.93,
+    "y": 692.42
+  },
+  {
+    "poi_id": 13450,
+    "title": "Muscle: Imponte Ruiner",
+    "description": "",
+    "x": 611.34,
+    "y": 724.26
+  }
+]

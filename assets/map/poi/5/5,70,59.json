@@ -1,0 +1,65 @@
+[
+  {
+    "poi_id": 13461,
+    "title": "ATM",
+    "description": "",
+    "x": -1108.25,
+    "y": -1691.32
+  },
+  {
+    "poi_id": 14097,
+    "title": "Muscle Sands Gym",
+    "description": "",
+    "x": -1203.78,
+    "y": -1574.77
+  },
+  {
+    "poi_id": 12612,
+    "title": "Tennis Courts",
+    "description": "",
+    "x": -1167.95,
+    "y": -1662.9
+  },
+  {
+    "poi_id": 12613,
+    "title": "Property: Smoke on the Water",
+    "description": "- Cost: $204,000\r\n- Characters: Franklin\r\n- Income: $9,300 / week\r\n\r\nSmoke on the Water provides prescribed patients cannabis legally.\r\n\r\nOccasionally Franklin will be called and asked for help to retrieve shipments, recover stolen shipments, or evade police.",
+    "x": -1173.64,
+    "y": -1600.36
+  },
+  {
+    "poi_id": 13392,
+    "title": "Health Pack",
+    "description": "On the wall of the public bathrooms.",
+    "x": -1246.99,
+    "y": -1548.05
+  },
+  {
+    "poi_id": 13400,
+    "title": "Lifeguard Truck",
+    "description": "Cool yellow lifeguard truck",
+    "x": -1169.09,
+    "y": -1756.71
+  },
+  {
+    "poi_id": 13755,
+    "title": "BMX",
+    "description": "",
+    "x": -1187.49,
+    "y": -1667.01
+  },
+  {
+    "poi_id": 30493,
+    "title": "Showroom",
+    "description": "",
+    "x": -1167.6,
+    "y": -1739.44
+  },
+  {
+    "poi_id": 13797,
+    "title": "Beach Patrol Base",
+    "description": "",
+    "x": -1196.38,
+    "y": -1789.11
+  }
+]

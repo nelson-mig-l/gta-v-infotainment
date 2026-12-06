@@ -1,0 +1,79 @@
+[
+  {
+    "poi_id": 13607,
+    "title": "Hidden Package #1",
+    "description": "Four briefcases holding $25,000 each.\n\nThese Hidden Packages can only be obtained at the Altruist camp after Trevor delivers four victims. Be sure to grab them all, as this is the ONLY time these packages spawn!",
+    "x": -1112.23,
+    "y": 4971.09
+  },
+  {
+    "poi_id": 13706,
+    "title": "Body Armor",
+    "description": "body armor found as soon as you enter porch to left, before crates",
+    "x": -1146.91,
+    "y": 4973.36
+  },
+  {
+    "poi_id": 13708,
+    "title": "Body Armor",
+    "description": "just under houses covered porch & inside of its porch railing ",
+    "x": -1072.99,
+    "y": 4941.52
+  },
+  {
+    "poi_id": 13707,
+    "title": "Health Pack",
+    "description": "Inside a lookout tower. Climb the ladder to reach it.",
+    "x": -1045.7,
+    "y": 4964.26
+  },
+  {
+    "poi_id": 12801,
+    "title": "RPG/Carbine Rifle/Heavy Armor",
+    "description": "RPG/Carbine Rifle/Heavy Armor in last cult building but be careful, these guys will open fire if you get physically close to them. The equipment respawns after you exit the building and run for 5 seconds.",
+    "x": -1142.93,
+    "y": 4980.61
+  },
+  {
+    "poi_id": 12990,
+    "title": "RPG 3",
+    "description": "Powerful anti-vehicle weapon. Found near crates, under the porch.\n\n**Features:**\n\n- Fires slowly\n- Effective against tanks\n\n**Upgrades:**\n\n- Grip\n\n**Customization:** \n\n- Tinted (black)\n- Army\n- LSPD",
+    "x": -1119.62,
+    "y": 4987.57
+  },
+  {
+    "poi_id": 12991,
+    "title": "Assault Shotgun",
+    "description": "Powerful shotgun with good fire-rate.\r\n\r\n**Features:**\r\n\r\n- Fully automatic\r\n- Clip (8 rounds)\r\n\r\n**Upgrades:**\r\n\r\n- Clip (16 rounds)\r\n- Grip\r\n- Flashlight\r\n- Suppressor\r\n\r\n**Customization:** \r\n\r\n- Tinted (black)\r\n- Army\r\n- LSPD",
+    "x": -1087.06,
+    "y": 4967.67
+  },
+  {
+    "poi_id": 13710,
+    "title": "Baseball Bat",
+    "description": "On a rock near the back of the camp.",
+    "x": -1181.03,
+    "y": 4959.72
+  },
+  {
+    "poi_id": 12966,
+    "title": "Altruist Cannibal Cult",
+    "description": "A bordered area were you can find armed men in birthday suits.",
+    "x": -1091.19,
+    "y": 4996.67
+  },
+  {
+    "poi_id": 13742,
+    "title": "Altruist Cult Shootout",
+    "description": "**Trevor Only**\n\nAfter delivering four victims to the Altruists, you'll be taken inside and need to fight your way out. Be on the lookout for [four briefcases holding $25,000](https://gta-5-map.com?locationIds=13607) each, and  a machine gun to help even the odds.",
+    "x": -1121.39,
+    "y": 4960.36
+  },
+  {
+    "poi_id": 13906,
+    "title": "Small Cave",
+    "description": "In the cliff under the altruist camp. Easiest to find at night.\n\nInside, you'll find a fire, glyphs, and animal skulls.",
+    "x": -1102.35,
+    "y": 5006.05
+  }
+]

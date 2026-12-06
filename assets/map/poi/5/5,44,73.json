@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 13268,
+    "title": "Arrests 1",
+    "description": "**Available to all characters.**\n\nA police officer is chasing a criminal. \n\n- Help the criminal by killing the police officer for a $250 reward and a 3 star wanted level.\n\n**OR**\n\n- Help the police officer by using a stun gun on the criminal.",
+    "x": 2494.58,
+    "y": 4940.39
+  },
+  {
+    "poi_id": 13154,
+    "title": "Health Pack",
+    "description": "Near some wooden pallets and blue barrels next to the building.",
+    "x": 2465.12,
+    "y": 5041.65
+  },
+  {
+    "poi_id": 13155,
+    "title": "Health Pack",
+    "description": "",
+    "x": 2515.87,
+    "y": 5006.4
+  },
+  {
+    "poi_id": 12828,
+    "title": "O'Neill Brothers' Farm",
+    "description": "",
+    "x": 2463.74,
+    "y": 5005.67
+  }
+]

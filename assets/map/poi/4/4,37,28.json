@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 13348,
+    "title": "Dinka Akuma",
+    "description": "Motorcycle with the best stock acceleration.",
+    "x": -1891.03,
+    "y": -3021.43
+  },
+  {
+    "poi_id": 13899,
+    "title": "Declasse Rancher XL",
+    "description": "Black color",
+    "x": -1922.46,
+    "y": -3051.85
+  },
+  {
+    "poi_id": 14023,
+    "title": "Helicopter or Plane",
+    "description": "Here you will normally find a Helicopter or a Plane. The plane that normally spawns here you can not enter. Though the helicopter you can! \r\n\r\nBeware entering the helicopter will give you 2 wanted levels. ",
+    "x": -1549.68,
+    "y": -2877.09
+  },
+  {
+    "poi_id": 14204,
+    "title": "Frogger (Helicopter)",
+    "description": "",
+    "x": -1772.97,
+    "y": -3019.44
+  }
+]

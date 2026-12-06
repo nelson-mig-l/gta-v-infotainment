@@ -1,0 +1,58 @@
+[
+  {
+    "poi_id": 13900,
+    "title": "Car Theft 1",
+    "description": "**Available to all characters.**\n\nIncreases driving skill when you return the car.",
+    "x": -2260.86,
+    "y": 4288.9
+  },
+  {
+    "poi_id": 12774,
+    "title": "Nuclear Waste",
+    "description": "485ft",
+    "x": -2898.86,
+    "y": 4283.78
+  },
+  {
+    "poi_id": 12775,
+    "title": "Nuclear Waste",
+    "description": "On a cliff ledge at a depth of 350ft.",
+    "x": -2925.01,
+    "y": 4233.75
+  },
+  {
+    "poi_id": 12686,
+    "title": "Property: Hookies",
+    "description": "- Cost: $600,000\r\n- Characters: Franklin or Michael\r\n- Income: $4,700 / week\r\n\r\nOccasionally the purchaser may be called to defend the business from various attacks or recover cash stolen during a robbery.",
+    "x": -2207.4,
+    "y": 4282.64
+  },
+  {
+    "poi_id": 13559,
+    "title": "LCC Hexer Spawn",
+    "description": "\r\n\r\n### Hookies\r\n**The Lost MC Hangout location.**\r\n\r\nLCC Hexer Spawns here along with several bikers. **Warning!** If playing as Trevor the bikers will mount their motorcycles and chase you down.",
+    "x": -2206.84,
+    "y": 4277.53
+  },
+  {
+    "poi_id": 13775,
+    "title": "Trevor´s Car (Online)",
+    "description": "1st-You starts the mission of the little star.\r\n2nd-You come here and take it.\r\n3rd-You go to your garage and park it",
+    "x": -2264.84,
+    "y": 4402.6
+  },
+  {
+    "poi_id": 12911,
+    "title": "Molotov",
+    "description": "Located under the bridge.\n\nCollect the Molotov Cocktails, save the game, and reload. The Cocktails will have respawned.",
+    "x": -2347.53,
+    "y": 4148.06
+  },
+  {
+    "poi_id": 13566,
+    "title": "Baseball Bat",
+    "description": "Garage in Hookie's parking lot",
+    "x": -2220.2,
+    "y": 4261.04
+  }
+]

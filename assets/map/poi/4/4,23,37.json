@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 13617,
+    "title": "Hitch Lift 3",
+    "description": "**Available to all characters.**\n\nA woman asks you to take her to her boyfriend in Vinewood Hills. This will lead to a fight with her boyfriend and a guard, but you get 5 points added to your driving ability.\n\nIf you're playing as Trevor, you can deliver her to the Altruist Camp instead for a cash reward.",
+    "x": 2784.02,
+    "y": 4406.57
+  },
+  {
+    "poi_id": 13363,
+    "title": "Maude - Special Bonds",
+    "description": "**Character:** Trevor\n\n**Gold Medal Requirements:**\n- None\n\n\nMaude will provide you with the following Bail Bond Missions. Capture the targets alive for a better reward.\n- [Bail Bond Target #1](https://gta-5-map.com?locationIds=471187)\n- [Bail Bond Target #2](https://gta-5-map.com?locationIds=471188)\n- [Bail Bond Target #3](https://gta-5-map.com?locationIds=471189)\n- [Bail Bond Target #4](https://gta-5-map.com?locationIds=12890)",
+    "x": 2697.58,
+    "y": 4123.47
+  },
+  {
+    "poi_id": 13959,
+    "title": "Police Motorbike",
+    "description": "A police motorbike will be spawn until 11:00 / 20:00 .",
+    "x": 2786.16,
+    "y": 4440.11
+  }
+]

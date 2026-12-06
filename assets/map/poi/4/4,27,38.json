@@ -1,0 +1,44 @@
+[
+  {
+    "poi_id": 471172,
+    "title": "Sea Plane",
+    "description": "**Available to all characters, but only in next-gen versions of the game.**\n\nInside the cove, a group of enemies lurk near a plane. Steal the plane and avoid the additional enemies that arrive in boats to complete the event.",
+    "x": 3110.41,
+    "y": 2103.01
+  },
+  {
+    "poi_id": 12859,
+    "title": "Letter Scrap",
+    "description": "Inside an inlet cave just off the East shore, Northeast of the Power Station. The scrap can be found inside and to the left.",
+    "x": 3101.38,
+    "y": 2192.83
+  },
+  {
+    "poi_id": 12858,
+    "title": "Spaceship Part",
+    "description": "Located underwater, inside the cove on the eastern side.\n\n**Recommended Vehicle:** Heli, Boat, Foot",
+    "x": 3138.91,
+    "y": 2165.54
+  },
+  {
+    "poi_id": 13296,
+    "title": "Speed Boat",
+    "description": "There is a speed boat inside a water cave here and two jet skis just outside the cave.",
+    "x": 3117.23,
+    "y": 2166.47
+  },
+  {
+    "poi_id": 12884,
+    "title": "Carbine Rifle",
+    "description": "Carbine Rifle under water in the middle of the cove.\r\n\r\n**Features:** \r\n\r\n- 30 Rounds\r\n- More accurate than Assault Rifle\r\n\r\n**Upgrades:** \r\n\r\n- 60 Rounds\r\n- Flashlight\r\n- Scope\r\n- Suppressor\r\n\r\n**Customization:** \r\n\r\n- Tinted (black)\r\n- Army\r\n- LSPD",
+    "x": 3090.51,
+    "y": 2142.8
+  },
+  {
+    "poi_id": 12941,
+    "title": "Grenade Launcher",
+    "description": "Dive to the bottom of the ocean to find a Grenade Launcher. \n\n_Tip: Swim back to the surface, save the game and reload. The grenade launcher will have respawned, and this can be repeated as many times as you'd like!_",
+    "x": 3133.08,
+    "y": 2128.8
+  }
+]

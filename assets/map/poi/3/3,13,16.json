@@ -1,0 +1,156 @@
+[
+  {
+    "poi_id": 13216,
+    "title": "ATM",
+    "description": "",
+    "x": 563.52,
+    "y": 2688.57
+  },
+  {
+    "poi_id": 12968,
+    "title": "Rebel Radio Station Base",
+    "description": "Rebel Radio Station Base",
+    "x": 775.4,
+    "y": 2530.85
+  },
+  {
+    "poi_id": 12742,
+    "title": "Suburban",
+    "description": "",
+    "x": 635.74,
+    "y": 2762.48
+  },
+  {
+    "poi_id": 12783,
+    "title": "Convenience Store",
+    "description": "",
+    "x": 551.58,
+    "y": 2680.61
+  },
+  {
+    "poi_id": 13621,
+    "title": "Countryside Robbery",
+    "description": "**Available to all characters.**\n\nDrive up to the motel where you see cops trying to stop a group of thieves. After the first robber gets shot, pick up the money he drops. Then shoot the second one and get the briefcase before trying to escape the police.",
+    "x": 427.62,
+    "y": 2707.33
+  },
+  {
+    "poi_id": 471897,
+    "title": "Mrs. Philips (2) - Damaged Goods",
+    "description": "**Character:** Trevor\n\n**Gold Medal Requirements:**\n- None\n\n_Note: Deludamol vans can be found in numerous spots throughout Los Santos. If you don't find one here, check hospitals._",
+    "x": 592.88,
+    "y": 2745.35
+  },
+  {
+    "poi_id": 12947,
+    "title": "Letter Scrap",
+    "description": "On top of the highest part of the factory. Use the ladder or a helicopter.",
+    "x": 272.38,
+    "y": 2889.25
+  },
+  {
+    "poi_id": 13060,
+    "title": "Letter Scrap",
+    "description": "Behind dilapidated billboard between old barn and house.",
+    "x": 185.38,
+    "y": 2284.93
+  },
+  {
+    "poi_id": 13061,
+    "title": "Letter Scrap",
+    "description": "On top of rebar in the center of the oil tank under construction.",
+    "x": 930.86,
+    "y": 2465.08
+  },
+  {
+    "poi_id": 14304,
+    "title": "Mosaic",
+    "description": "Back side of the buidling between stacks of wooden pallets",
+    "x": 567.5,
+    "y": 2835.24
+  },
+  {
+    "poi_id": 14292,
+    "title": "Peyote",
+    "description": "Near some cacti.",
+    "x": 518.03,
+    "y": 3044.45
+  },
+  {
+    "poi_id": 12799,
+    "title": "Spaceship Part",
+    "description": "Spaceship part located on the back porch of the building, near the barn.",
+    "x": 241.15,
+    "y": 2267.59
+  },
+  {
+    "poi_id": 12954,
+    "title": "Spaceship Part",
+    "description": "Spaceship part located on ground next to boat (port side).",
+    "x": 868.35,
+    "y": 2887.58
+  },
+  {
+    "poi_id": 13327,
+    "title": "Body Armor",
+    "description": "Climb to the top of the tower its towards the back",
+    "x": 874.56,
+    "y": 2441.84
+  },
+  {
+    "poi_id": 469561,
+    "title": "Health Pack",
+    "description": "In front of the short buildings.",
+    "x": 346.46,
+    "y": 2648.76
+  },
+  {
+    "poi_id": 1097580,
+    "title": "Duke O'Death",
+    "description": "One of the two locations where you can find the Duke O'Death permanently. By the oil derricks west of the airstrip in Grand Senora Desert.\n\n**Note:** Only appears after completing the [Duel](https://gta-5-map.com?locationIds=471053) random event.",
+    "x": 656.88,
+    "y": 3038.11
+  },
+  {
+    "poi_id": 12898,
+    "title": "Jerry Can",
+    "description": "Between pumps at the gas station.\r\n\r\nCan of gasoline that can be used to leave a flammable trail. \r\n\r\n- Ignited by gunshot or Molotov Cocktail.\r\n- Will ignite other objects in its path.",
+    "x": 58.51,
+    "y": 2796.16
+  },
+  {
+    "poi_id": 12997,
+    "title": "Jerry Can",
+    "description": "Near the gas pumps.",
+    "x": 268.97,
+    "y": 2628.31
+  },
+  {
+    "poi_id": 13000,
+    "title": "Pistol",
+    "description": "On the ground next to a blue dumpster and 'REBEL' sign.\n\n**Features:**\n\n- Clip (12 bullets)\n\n**Upgrades:**\n\n\n\n- Clip (16 bullets) - $387\n- Flashlight\n- Suppressor\n\n**Customization:**\n\n\n\n- Tinted (black)\n- Army\n- LSPD",
+    "x": 743.78,
+    "y": 2610.68
+  },
+  {
+    "poi_id": 13001,
+    "title": "Assault Rifle",
+    "description": "On the ground outside the industrial area. Reliable weapon with average range.\n\n**Features:**\n\n- Clip (30 rounds)\n\n**Upgrades:** \n\n- Clip (60 rounds).\n- Grip\n- Flashlight\n- Suppressor\n- Scope\n\n**Customization:** \n\n- Tinted (black)\n- Army\n- LSPD",
+    "x": 271.25,
+    "y": 2871.63
+  },
+  {
+    "poi_id": 469925,
+    "title": "Grenade",
+    "description": "Lying on the ground near some dumpsters. Highly explosive device.\r\n\r\n- High cluster damage\r\n- Can trigger chain explosions\r\n- Can kill in one hit",
+    "x": 253.05,
+    "y": 2604.57
+  },
+  {
+    "poi_id": 471188,
+    "title": "Bail Bond Target #2",
+    "description": "Maude Bail Jumper target 2 \"Larry Tupper\". \r\n\r\n- **Live Target:** $10,000\r\n- **Dead Target:** $5,000",
+    "x": 150.76,
+    "y": 2315.46
+  }
+]

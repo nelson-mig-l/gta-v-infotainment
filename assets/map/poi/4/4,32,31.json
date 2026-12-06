@@ -1,0 +1,128 @@
+[
+  {
+    "poi_id": 13077,
+    "title": "ATM",
+    "description": "",
+    "x": -51.73,
+    "y": -88.06
+  },
+  {
+    "poi_id": 12638,
+    "title": "Los Santos Customs",
+    "description": "",
+    "x": -344.58,
+    "y": -142.64
+  },
+  {
+    "poi_id": 12640,
+    "title": "Barber",
+    "description": "",
+    "x": -46.62,
+    "y": -158.56
+  },
+  {
+    "poi_id": 14114,
+    "title": "Rockford Plaza",
+    "description": "Shopping Center in Burton. Includes Eating Establishments: \n- Bite!\n- Café Austère\n- Les Bianco\n- Viendemorte\n- Vinewood Café. \n\nAlso includes shops: \n- Bull Emic\n- Croq-a-Hoop\n- Derriere\n- DidierSachs\n- Fuque\n- Guido Zenitalia\n- Gutter&Blood\n- Lézard\n- MyMy\n- Ranch\n- Tim Vapid\n- White Widow\n- Val-de-Grâce. \n\nBased on the real-life shopping centre Beverly Center at 8500 Beverly Blvd, Los Angeles CA 90048.",
+    "x": -185.93,
+    "y": -229.06
+  },
+  {
+    "poi_id": 12639,
+    "title": "Ponsonbys",
+    "description": "",
+    "x": -162.62,
+    "y": -285.91
+  },
+  {
+    "poi_id": 14055,
+    "title": "Cluckin' Bell",
+    "description": "",
+    "x": -154.94,
+    "y": -285.85
+  },
+  {
+    "poi_id": 12709,
+    "title": "Mount Zonah Medical Center",
+    "description": "",
+    "x": -473.09,
+    "y": -337.08
+  },
+  {
+    "poi_id": 13145,
+    "title": "Taxi Mission #1",
+    "description": "Pick your passenger up at the entrance of the medical center. He enjoys an adrenaline rush so feel free to drive like a maniac (without crashing!).",
+    "x": -455.9,
+    "y": -357.24
+  },
+  {
+    "poi_id": 471266,
+    "title": "The Bus Assassination",
+    "description": "**Gold Medal Requirements:**\n- Hit and Run - Kill the target using the bus\n\n**Next Mission:** [The Construction Assassination](https://gta-5-map.com?locationIds=471267)",
+    "x": -23.44,
+    "y": -103.13
+  },
+  {
+    "poi_id": 471174,
+    "title": "Monkey Mosaic",
+    "description": "**Available to all characters, but only in next-gen versions of the game.**\n\nAfter taking pictures of all 50 Monkey Mosaics and purchasing at least two garages, a man will appear here, painting on the wall. Take a picture of the graffiti artist to complete the event.\n\nA Go-Go Monkey Blista vehicle will then appear in your garage!",
+    "x": -312.17,
+    "y": -42.58
+  },
+  {
+    "poi_id": 14333,
+    "title": "Mosaic",
+    "description": "On one of the brick wall's supports near the Del Perro Freeway.",
+    "x": -494.13,
+    "y": -450.22
+  },
+  {
+    "poi_id": 14343,
+    "title": "Mosaic",
+    "description": "Go around the back of Del Perro (DP), the red brick building. There is a ladder in the far corner. Ascend and then move to the front left of the roof where you can drop down a little.",
+    "x": -459.44,
+    "y": -12.45
+  },
+  {
+    "poi_id": 12850,
+    "title": "Spaceship Part",
+    "description": "In the drained pool on top of the hotel roof, next door to LS Customs.\n\n**Recommended Vehicle:** Helicopter",
+    "x": -410.36,
+    "y": -141.5
+  },
+  {
+    "poi_id": 13357,
+    "title": "Spaceship Part",
+    "description": "In the middle of the West side grassy area next to upper parking driveway, middle level of the Rockford Plaza.\n\n**Recommended Vehicle:** Car, Helicopter",
+    "x": -214.93,
+    "y": -238.15
+  },
+  {
+    "poi_id": 13176,
+    "title": "Stunt Jump #10",
+    "description": "Jump from Occupation Avenue and land on San Vitus Boulevard without hitting anything.",
+    "x": -151.81,
+    "y": -200.63
+  },
+  {
+    "poi_id": 13662,
+    "title": "Health Pack",
+    "description": "",
+    "x": -471.38,
+    "y": -440.27
+  },
+  {
+    "poi_id": 13700,
+    "title": "Rockford Plaza Mall",
+    "description": "",
+    "x": -266.11,
+    "y": -231.5
+  },
+  {
+    "poi_id": 13852,
+    "title": "Burton Railway Station",
+    "description": "Underground Railway Station",
+    "x": -242.79,
+    "y": -302.97
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 12719,
+    "title": "Lakeside Splash",
+    "description": "**Offroad Race**",
+    "x": 1617.19,
+    "y": 3909.71
+  },
+  {
+    "poi_id": 12720,
+    "title": "Triathlon #3",
+    "description": "Unlocks after participating in [Triathlon #2](https://gta-5-map.com?locationIds=12699)",
+    "x": 1605.82,
+    "y": 3840.35
+  },
+  {
+    "poi_id": 13364,
+    "title": "Cletus (1) - Target Practice",
+    "description": "**Character:** Trevor\n\n**Gold Medal Requirements:**\n- 2 for 1 - Kill 2 coyotes with one shot\r\n- Pop! Pop! - Shoot all 3 tires with an accuracy of at least 75%\r\n- Bad Signal - Shoot all 3 satellite dishes without missing",
+    "x": 1709.88,
+    "y": 3927.86
+  },
+  {
+    "poi_id": 928718,
+    "title": "Clinton",
+    "description": "",
+    "x": 1752.97,
+    "y": 3935.29
+  }
+]

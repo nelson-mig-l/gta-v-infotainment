@@ -1,0 +1,51 @@
+[
+  {
+    "poi_id": 14117,
+    "title": "Epsilon Center",
+    "description": "The Epsilon Program Headquarters. Based on real-life Church of Scientology Celebrity Centre International at 5930 Franklin Ave, Los Angeles, CA 90028.",
+    "x": -691.44,
+    "y": 43.27
+  },
+  {
+    "poi_id": 13463,
+    "title": "Soda",
+    "description": "soda machines in parking garage 1st floor in coner",
+    "x": -515.73,
+    "y": 163.85
+  },
+  {
+    "poi_id": 14091,
+    "title": "Bean Machine",
+    "description": "",
+    "x": -628.85,
+    "y": 251.9
+  },
+  {
+    "poi_id": 13407,
+    "title": "Epsilon (8) - Unknowing the Truth",
+    "description": "**Character:** Michael\n\n**Prerequisite:** Have at least $50,000 and wear the Epsilon Robes. \n\n\n**Gold Medal Requirements:**\n- Cult Intervention - Kill all Epsilon security\n- Show me the Money - Steal the Epsilon money and escape",
+    "x": -692.29,
+    "y": 14.84
+  },
+  {
+    "poi_id": 13162,
+    "title": "Knife Flight #7",
+    "description": "",
+    "x": -727.83,
+    "y": 233.72
+  },
+  {
+    "poi_id": 469551,
+    "title": "Body Armor",
+    "description": "Near the parking garage door.",
+    "x": -664.18,
+    "y": 174.53
+  },
+  {
+    "poi_id": 13746,
+    "title": "Tequi-la-la Bar",
+    "description": "",
+    "x": -548.15,
+    "y": 236.56
+  }
+]

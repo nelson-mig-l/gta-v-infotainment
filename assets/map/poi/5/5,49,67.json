@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 13269,
+    "title": "Sprunk",
+    "description": "soda machine",
+    "x": 920.05,
+    "y": 3674.35
+  },
+  {
+    "poi_id": 471047,
+    "title": "Countryside Gang Fight",
+    "description": "**Available to Franklin and Michael exclusively.**\n\nSave the man held at gunpoint, and defeat the gang for a reward ($1000)",
+    "x": 993.08,
+    "y": 3631.33
+  },
+  {
+    "poi_id": 14302,
+    "title": "Mosaic",
+    "description": "Inside the abandoned house, behind a barred door. Easiest to get a picture of when you stand on top of a car.",
+    "x": 906.4,
+    "y": 3637.97
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "poi_id": 13370,
+    "title": "Death at Sea",
+    "description": "**Character:** Michael\n\n**Prerequisite:** Complete [Blitz Play](https://gta-5-map.com?locationIds=471567) and purchase the [Sonar Collections Dock](https://gta-5-map.com?locationIds=12693).\n\n**Gold Medal Requirements:**\n- None\n\n*Note: The submarine parts can be found by any character once the mission has been started by Michael.*",
+    "x": -1564.85,
+    "y": 5197.91
+  },
+  {
+    "poi_id": 471238,
+    "title": "What Lies Beneath",
+    "description": "**Character:** Michael\n\n**Prerequisite:** Complete [Death at Sea](https://gta-5-map.com?locationIds=13370) by finding all 30 Submarine Pieces.\n\n**Gold Medal Requirements:**\n- None",
+    "x": -1537.56,
+    "y": 5197.91
+  },
+  {
+    "poi_id": 13139,
+    "title": "Epsilon Tract #6",
+    "description": "Down on the dock near the **Dinghy.**",
+    "x": -1611.48,
+    "y": 5214.97
+  },
+  {
+    "poi_id": 12776,
+    "title": "Nuclear Waste",
+    "description": "At a depth of 80ft",
+    "x": -1414.74,
+    "y": 5858.49
+  },
+  {
+    "poi_id": 12693,
+    "title": "Property: Sonar Collections Dock",
+    "description": "- Cost: $250,000\r\n- Characters: Any\r\n- Income: $23,000 / nuclear waste\r\n\r\nThis property allows for the purchaser to use a submarine to track down submerged nuclear waste surrounding San Andreas.\r\n\r\nNote: There are a total of 30 nuclear waste spread across San Andreas, meaning this property becomes profitable after finding just 11. After finding all 30 nuclear waste, the net profit is $440,000.",
+    "x": -1591.01,
+    "y": 5210.42
+  },
+  {
+    "poi_id": 12880,
+    "title": "Spaceship Part",
+    "description": "Spaceship Part can be found in **Paleto beach**. The part is hidden on a tiny peninsula and up the hill next to the tree.",
+    "x": -1433.5,
+    "y": 5450.32
+  },
+  {
+    "poi_id": 13467,
+    "title": "Nagasaki Dinghy",
+    "description": "Spawn here after talking to Abigail Mathers.",
+    "x": -1610.34,
+    "y": 5297.4
+  }
+]

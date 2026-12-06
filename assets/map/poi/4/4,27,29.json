@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 13398,
+    "title": "Rampage (4) - Military",
+    "description": "**Character:** Trevor\n\n**Gold Medal Requirements:**\n- Get 45 Kills\r\n- Get 6 Headshots\r\n- Destroy 2 Tanks",
+    "x": -1311.25,
+    "y": 2529.39
+  },
+  {
+    "poi_id": 13072,
+    "title": "Spaceship Part",
+    "description": "Part is located in the water between a large waterfall and a smaller waterfall, almost under the bridge.",
+    "x": -1452.27,
+    "y": 2110.4
+  },
+  {
+    "poi_id": 13099,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": -1479.56,
+    "y": 2421.37
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "poi_id": 13391,
+    "title": "Barry (5) - Grass Roots - The Drag",
+    "description": "**Character:** Franklin\n\n**Gold Medal Requirements:**\n- Hooked - Keep the stash car hooked until delivery\r\n- Mission Time - Complete within 1:30",
+    "x": -475.36,
+    "y": -1741.92
+  },
+  {
+    "poi_id": 14268,
+    "title": "Peyote",
+    "description": "On the baseball field at the community center, behind the backstop cage.",
+    "x": -312.73,
+    "y": -1651.53
+  },
+  {
+    "poi_id": 13187,
+    "title": "Stunt Jump #26",
+    "description": "Jump from the ramp between the roads and keep a left angle to land on the opposite side of the Freeway.\r\n\r\n- **Preferred Vehicle:** Any",
+    "x": -431.58,
+    "y": -1615.95
+  },
+  {
+    "poi_id": 13128,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": -362.85,
+    "y": -1676.54
+  },
+  {
+    "poi_id": 13129,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": -443.59,
+    "y": -1590.12
+  },
+  {
+    "poi_id": 12970,
+    "title": "Pistol",
+    "description": "In the wrecked bus. Standard .45 calibre pistol.\n\n**Features:**\n \n- Clip (12 bullets)\n\n**Upgrades:** \n\n- Clip (16 bullets) - $387\n- Flashlight\n- Suppressor\n\n**Customization:** \n\n- Tinted (black)\n- Army\n- LSPD",
+    "x": -500.38,
+    "y": -1741.36
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "poi_id": 12696,
+    "title": "Mount Gordo Peak",
+    "description": "",
+    "x": 2885.23,
+    "y": 5949.45
+  },
+  {
+    "poi_id": 12747,
+    "title": "Yoga",
+    "description": "",
+    "x": 2851.11,
+    "y": 5977.87
+  },
+  {
+    "poi_id": 12885,
+    "title": "Drug Shootout",
+    "description": "**Available to Trevor exclusively.**\n\nA drug deal can be disrupted here. Inside of a shed rests a briefcase ($25k - $70k) that can be stolen. This location resets every week or two, so it may be repeated.\n\nNote: Some people have reported that it has stopped resetting for them, or takes a considerable amount of time before finally resetting.",
+    "x": 2231.31,
+    "y": 5654.97
+  },
+  {
+    "poi_id": 12953,
+    "title": "Spaceship Part",
+    "description": "Located on floor of shed",
+    "x": 2208.21,
+    "y": 5625.39
+  },
+  {
+    "poi_id": 13628,
+    "title": "Glowing Tree",
+    "description": "",
+    "x": 2527.2,
+    "y": 5785.15
+  }
+]

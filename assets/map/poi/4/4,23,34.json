@@ -1,0 +1,44 @@
+[
+  {
+    "poi_id": 13063,
+    "title": "Letter Scrap",
+    "description": "Near Miller's Boat Shop, under a blue tarp awning of the building at the pier's edge.",
+    "x": 1347.66,
+    "y": 4333.81
+  },
+  {
+    "poi_id": 13184,
+    "title": "Body Armor",
+    "description": "",
+    "x": 1349.65,
+    "y": 4422.33
+  },
+  {
+    "poi_id": 13574,
+    "title": "Vest",
+    "description": "",
+    "x": 1316.95,
+    "y": 4332.67
+  },
+  {
+    "poi_id": 512280,
+    "title": "Seaplane",
+    "description": "",
+    "x": 1345.42,
+    "y": 4301.22
+  },
+  {
+    "poi_id": 13198,
+    "title": "Pump Shotgun",
+    "description": "",
+    "x": 1375.52,
+    "y": 4426.17
+  },
+  {
+    "poi_id": 13696,
+    "title": "Boating Pier #2",
+    "description": "",
+    "x": 1335.15,
+    "y": 4352.97
+  }
+]

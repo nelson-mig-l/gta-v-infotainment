@@ -1,0 +1,128 @@
+[
+  {
+    "poi_id": 14172,
+    "title": "IAA Agents",
+    "description": "",
+    "x": 3037.62,
+    "y": 3645.79
+  },
+  {
+    "poi_id": 12701,
+    "title": "Lookout Point",
+    "description": "",
+    "x": 2632.76,
+    "y": 3708.46
+  },
+  {
+    "poi_id": 12787,
+    "title": "24/7 Supermarket",
+    "description": "- **Average Take:** $600\r\n- **Cash Registers:** 2\r\n\r\nThe desert is your friend when the police arrive.",
+    "x": 2683.94,
+    "y": 3286.64
+  },
+  {
+    "poi_id": 13985,
+    "title": "Friends Reunited",
+    "description": "**Gold Medal Requirements:**\n- Headshots - Kill 5 enemies with a headshot\n- Mystery Gift - Destroy the trailers without being detected\n- Unmarked - Complete with minimal damage to health and armor\n- Perfect Gift - Destroy all trailers at once\n\n**Next Mission:** [Fame or Shame](https://gta-5-map.com?locationIds=85173)",
+    "x": 2069.25,
+    "y": 3906.3
+  },
+  {
+    "poi_id": 13838,
+    "title": "Security Van 7",
+    "description": "**Available to all characters.**",
+    "x": 3028.53,
+    "y": 3606.13
+  },
+  {
+    "poi_id": 13371,
+    "title": "Omega (1) - Far Out",
+    "description": "**Character:** Franklin\n\n**Prerequisite:** Complete [Fame or Shame](https://gta-5-map.com?locationIds=85173)\n\n**Gold Medal Requirements:**\n- None",
+    "x": 2496.29,
+    "y": 3418.53
+  },
+  {
+    "poi_id": 471895,
+    "title": "Omega (2) - The Final Frontier",
+    "description": "**Character:** Franklin\n\n**Prerequisite:** Find all 50 Spaceship Parts\n\n**Gold Medal Requirements:**\n- None\n\n_Tip: Bring the space buggy to a garage to save it in your vehicle collection._",
+    "x": 2530.98,
+    "y": 3415.12
+  },
+  {
+    "poi_id": 471896,
+    "title": "Mrs. Philips (1)",
+    "description": "**Character:** Trevor\n\n**Prerequisite:** Complete the main story with [ending B](https://gta-5-map.com?locationIds=471614) or [ending C.](https://gta-5-map.com?locationIds=471615)\n\n**Gold Medal Requirements:**\n- None",
+    "x": 2070.53,
+    "y": 3870.48
+  },
+  {
+    "poi_id": 14299,
+    "title": "Mosaic",
+    "description": "On the wall next to the water tank.",
+    "x": 2425.78,
+    "y": 3171.8
+  },
+  {
+    "poi_id": 13070,
+    "title": "Spaceship Part",
+    "description": "Located on top of the \"hippy hill\".",
+    "x": 2540.64,
+    "y": 3825.0
+  },
+  {
+    "poi_id": 13153,
+    "title": "Health Pack",
+    "description": "Near a telescope on the observation deck.",
+    "x": 2637.2,
+    "y": 3681.78
+  },
+  {
+    "poi_id": 13968,
+    "title": "Sanchez",
+    "description": "",
+    "x": 2225.34,
+    "y": 3373.0
+  },
+  {
+    "poi_id": 13003,
+    "title": "Jerry Can",
+    "description": "Near a street lamp outside the mini-mart. \n\nCan of gasoline that can be used to leave a flammable trail. \n- Ignited by gunshot or Molotov Cocktail.\n- Will ignite other objects in its path.",
+    "x": 2690.76,
+    "y": 3298.01
+  },
+  {
+    "poi_id": 469550,
+    "title": "Crowbar",
+    "description": "Next to a stack of washing machines.",
+    "x": 2789.76,
+    "y": 3484.74
+  },
+  {
+    "poi_id": 13208,
+    "title": "Serial Killer Scrawlings",
+    "description": "Several '8's and a sinister rhyme can be found on a large rock here.\n\n*One is done*\n\n_Two was fun_\n\n_Three tried to run_\n\n_Four called mom_\n\n_Fives not alive_\n\n_Six is nix_\n\n_Seven's in heaven_\n\n_8 won't wait_",
+    "x": 2330.25,
+    "y": 3713.58
+  },
+  {
+    "poi_id": 13230,
+    "title": "Serial Killer Scrawlings 2",
+    "description": "From the [first rock formation](https://gta-5-map.com?locationIds=13208), look a little left off in the distance to find another rock formation with more scrawlings.\n\n_They want me they can have_    \n_But they'll never get my people_    \n_Even though I shall leave them sign enough_     \n_Where they put me_",
+    "x": 2414.76,
+    "y": 3625.04
+  },
+  {
+    "poi_id": 12860,
+    "title": "Alien Skate Park",
+    "description": "Lots of hippies and graffiti.",
+    "x": 2500.84,
+    "y": 3806.81
+  },
+  {
+    "poi_id": 14186,
+    "title": "Thomson Scrapyard ",
+    "description": "",
+    "x": 2405.88,
+    "y": 3116.65
+  }
+]

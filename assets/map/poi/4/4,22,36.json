@@ -1,0 +1,79 @@
+[
+  {
+    "poi_id": 13268,
+    "title": "Arrests 1",
+    "description": "**Available to all characters.**\n\nA police officer is chasing a criminal. \n\n- Help the criminal by killing the police officer for a $250 reward and a 3 star wanted level.\n\n**OR**\n\n- Help the police officer by using a stun gun on the criminal.",
+    "x": 2494.58,
+    "y": 4940.39
+  },
+  {
+    "poi_id": 12697,
+    "title": "Property: McKenzie Field Hangar",
+    "description": "- Cost: $150,000\r\n- Characters: Trevor\r\n- Income: $5,000 / ground shipment | $7,000 / air shipment\r\n\r\nThis property allows for Trevor to complete drug trafficking missions, either by air or land. Air shipments are worth considerably more than ground shipments, but can prove to be quite tricky.",
+    "x": 2148.29,
+    "y": 4804.52
+  },
+  {
+    "poi_id": 12881,
+    "title": "Spaceship Part",
+    "description": "Spaceship Part can be found in **Grapeseed**. The part is hidden out in the open near a cowshed on the ranch.",
+    "x": 2483.21,
+    "y": 4798.83
+  },
+  {
+    "poi_id": 13154,
+    "title": "Health Pack",
+    "description": "Near some wooden pallets and blue barrels next to the building.",
+    "x": 2465.12,
+    "y": 5041.65
+  },
+  {
+    "poi_id": 13155,
+    "title": "Health Pack",
+    "description": "",
+    "x": 2515.87,
+    "y": 5006.4
+  },
+  {
+    "poi_id": 13085,
+    "title": "BF Injection",
+    "description": "the VW-Buggy",
+    "x": 2113.6,
+    "y": 4795.99
+  },
+  {
+    "poi_id": 13819,
+    "title": "Ratloader",
+    "description": "",
+    "x": 2268.84,
+    "y": 5055.22
+  },
+  {
+    "poi_id": 13871,
+    "title": "Helicopter Pad",
+    "description": "Random helicopters spawn here.",
+    "x": 2118.72,
+    "y": 4836.71
+  },
+  {
+    "poi_id": 12828,
+    "title": "O'Neill Brothers' Farm",
+    "description": "",
+    "x": 2463.74,
+    "y": 5005.67
+  },
+  {
+    "poi_id": 13291,
+    "title": "Cow Farm (Strength Training) ",
+    "description": "4 Kicks kill a cow, Kill 5 Cows to increase strength 1%. Run from cow to cow to build stamina, but don't bother chasing any of the cows that run away, they respawn pretty fast",
+    "x": 2463.31,
+    "y": 4798.83
+  },
+  {
+    "poi_id": 14357,
+    "title": "MacKenzie Airfield",
+    "description": "",
+    "x": 2149.43,
+    "y": 4840.9
+  }
+]

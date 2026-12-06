@@ -1,0 +1,51 @@
+[
+  {
+    "poi_id": 14065,
+    "title": "Up-n-Atom",
+    "description": "",
+    "x": 1666.95,
+    "y": 6465.05
+  },
+  {
+    "poi_id": 12789,
+    "title": "24/7 Supermarket",
+    "description": "- **Average Take:** $950\r\n- **Cash Registers:** 2\r\n\r\nRun into the wilderness to escape the police.",
+    "x": 1716.13,
+    "y": 6457.66
+  },
+  {
+    "poi_id": 12838,
+    "title": "Crash Rescue",
+    "description": "**Available to all characters.**\n\nOnly appears after completing the first heist. Drive the woman home quickly before she bleeds out - when you get there, she'll ask to join your crew as a getaway driver.\n\nBenefits include her excellent driving skills and high composure, while vehicle choice is her lowest stat. Despite her skill, she only asks for a 5% cut - making her a perfect choice as a getaway driver for players wanting to save money while also having a good driver.",
+    "x": 1975.43,
+    "y": 6308.15
+  },
+  {
+    "poi_id": 13092,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 1970.88,
+    "y": 6259.83
+  },
+  {
+    "poi_id": 13867,
+    "title": "Towtruck",
+    "description": "",
+    "x": 1565.44,
+    "y": 6387.17
+  },
+  {
+    "poi_id": 469601,
+    "title": "Jerry Can",
+    "description": "Between pumps at the gas station.\r\n\r\nCan of gasoline that can be used to leave a flammable trail. \r\n\r\n- Ignited by gunshot or Molotov Cocktail.\r\n- Will ignite other objects in its path.",
+    "x": 1687.53,
+    "y": 6475.38
+  },
+  {
+    "poi_id": 12890,
+    "title": "Bail Bond Target #4",
+    "description": "Maude Bail Jumper target 4 \"Curtis Weaver\". \n\n- **Live Target:** $10,000\r\n- **Dead Target:** $5,000",
+    "x": 1538.72,
+    "y": 6383.76
+  }
+]

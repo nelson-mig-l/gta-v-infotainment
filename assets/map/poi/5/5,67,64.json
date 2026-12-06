@@ -1,0 +1,79 @@
+[
+  {
+    "poi_id": 595896,
+    "title": "ATM",
+    "description": "",
+    "x": 30.52,
+    "y": -948.09
+  },
+  {
+    "poi_id": 595897,
+    "title": "ATM",
+    "description": "",
+    "x": 132.87,
+    "y": -876.45
+  },
+  {
+    "poi_id": 595898,
+    "title": "ATM",
+    "description": "",
+    "x": 121.48,
+    "y": -818.48
+  },
+  {
+    "poi_id": 595899,
+    "title": "ATM",
+    "description": "",
+    "x": 116.94,
+    "y": -769.59
+  },
+  {
+    "poi_id": 14092,
+    "title": "The Emissary",
+    "description": "",
+    "x": 85.43,
+    "y": -928.72
+  },
+  {
+    "poi_id": 14093,
+    "title": "Chihuahua Hotdogs",
+    "description": "Sausage Farming Since '82",
+    "x": 62.69,
+    "y": -997.46
+  },
+  {
+    "poi_id": 471264,
+    "title": "The Vice Assassination",
+    "description": "_Tip: Invest in Fruit (FRT) before completing this mission to make massive profit._\n\n**Gold Medal Requirements:**\n- Clean Escape - Complete without altering the cops\n\n**Next Mission:** [The Bus Assassination](https://gta-5-map.com?locationIds=471266)",
+    "x": 234.04,
+    "y": -861.55
+  },
+  {
+    "poi_id": 13386,
+    "title": "Barry (1) - Grass Roots - Michael",
+    "description": "**Character:** Michael\n\n**Prerequisite:** Complete [Complications](https://gta-5-map.com?locationIds=13983) and [Tonya - Pulling Favors](https://gta-5-map.com?locationIds=14363)\r\n\r\r\n**Gold Medal Requirements:**\n- Unmarked - Complete with minimal damage to health and armor\r\n- Kill Chain - Kill 7 aliens in 10 seconds",
+    "x": 197.89,
+    "y": -921.05
+  },
+  {
+    "poi_id": 13388,
+    "title": "Barry (2) - Grass Roots - Trevor",
+    "description": "**Character:** Trevor\n\n**Prerequisite:** Complete [Three's Company](https://gta-5-map.com?locationIds=13990)\n\n**Gold Medal Requirements:**\n- Pre-Emptive Strike - Destroy 4 clown vans before they can generate clowns\r\n- Greatest Dancer - Kill 6 clowns whilst they are dancing",
+    "x": 181.97,
+    "y": -968.16
+  },
+  {
+    "poi_id": 13311,
+    "title": "Legion Square",
+    "description": "",
+    "x": 187.3,
+    "y": -959.12
+  },
+  {
+    "poi_id": 13745,
+    "title": "Shenanigan's Bar",
+    "description": "Can be visited while hanging out with another character in story mode.",
+    "x": 252.48,
+    "y": -1005.1
+  }
+]

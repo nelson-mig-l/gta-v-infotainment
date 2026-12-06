@@ -1,0 +1,37 @@
+[
+  {
+    "poi_id": 13315,
+    "title": "ATM",
+    "description": "",
+    "x": 86.3,
+    "y": 10.29
+  },
+  {
+    "poi_id": 12869,
+    "title": "GoPostal Building",
+    "description": "Blow up the vehicles and wait for your stock to go up!",
+    "x": 71.08,
+    "y": 129.61
+  },
+  {
+    "poi_id": 12653,
+    "title": "Doppler Cinema",
+    "description": "Can be purchased as [Michael](https://gta-5-map.com?locationIds=12651).",
+    "x": 255.89,
+    "y": 230.31
+  },
+  {
+    "poi_id": 14341,
+    "title": "Mosaic",
+    "description": "Climb onto the roof of Bishops WTF via the stairs behind the building and go in front of it.",
+    "x": 92.13,
+    "y": 214.96
+  },
+  {
+    "poi_id": 13725,
+    "title": "Zombie",
+    "description": "",
+    "x": 187.23,
+    "y": 202.6
+  }
+]

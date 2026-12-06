@@ -1,0 +1,37 @@
+[
+  {
+    "poi_id": 12915,
+    "title": "Hidden Package #9",
+    "description": "Hidden Package Briefcase $25,000 on top of an oil tank part of a sunken oil tanker loading pier, RPG on sea floor immediately south of case. Lots of weapons and armor nearby.\r\n\r\n- Package respawns every time you collect it, save the game and re-load.\r\n\r\n**Bug:** Recently, hidden packages haven't been appearing properly. If you don't see it, quick save and re-load the game and it will be there.\r\n\r\n**Tip**: Best way to collect packages is with the Nagasaki Dinghy, which has scuba equipment. Simply search for \"Dinghy\" using the search feature.",
+    "x": -2804.46,
+    "y": -400.18
+  },
+  {
+    "poi_id": 12767,
+    "title": "Nuclear Waste",
+    "description": "80ft",
+    "x": -2597.48,
+    "y": -441.69
+  },
+  {
+    "poi_id": 12768,
+    "title": "Nuclear Waste",
+    "description": "60ft",
+    "x": -2975.05,
+    "y": -173.34
+  },
+  {
+    "poi_id": 12957,
+    "title": "Body Armor",
+    "description": "Underwater, near a metallic structure.",
+    "x": -2915.91,
+    "y": -375.17
+  },
+  {
+    "poi_id": 13308,
+    "title": "Lots of Weapons",
+    "description": "There are some weapons scattered around the oil rig, at least: RPG, Grenade Launcher and Assault Rifle.\r\n",
+    "x": -2844.27,
+    "y": -386.15
+  }
+]

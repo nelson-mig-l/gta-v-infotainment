@@ -1,0 +1,65 @@
+[
+  {
+    "poi_id": 12710,
+    "title": "Central Los Santos Medical Center",
+    "description": "",
+    "x": 359.38,
+    "y": -1416.15
+  },
+  {
+    "poi_id": 14323,
+    "title": "Mosaic",
+    "description": "On the roof. Climb a ladder behind the building to reach it.",
+    "x": 484.48,
+    "y": -1469.03
+  },
+  {
+    "poi_id": 12844,
+    "title": "Spaceship Part",
+    "description": "Located on the southwestern corner of the helipads on the roof of the Central Los Santos Medical Center.\n\n**Recommended Vehicle:** Helicopter",
+    "x": 321.85,
+    "y": -1468.95
+  },
+  {
+    "poi_id": 13186,
+    "title": "Stunt Jump #25",
+    "description": "Use Southeast corner wooden ramp on rooftop of the parking garage to jump over the storage warehouse, landing on Capital Boulevard.",
+    "x": 481.64,
+    "y": -1376.03
+  },
+  {
+    "poi_id": 13734,
+    "title": "Health Pack",
+    "description": "On the wall next to an 'EMERGENCY' sign.",
+    "x": 320.72,
+    "y": -1451.4
+  },
+  {
+    "poi_id": 13664,
+    "title": "Hearse",
+    "description": "There is a black hearse parked periodically outside a mortuary in this area. The mortuary will have a long blue awning jutting out towards the street. It will be black and parked in the street. If it's not there when you first drive by, keep going up and down the street and it will eventually show up. And it DOES have a casket in the back, and it CAN be modified",
+    "x": 282.62,
+    "y": -1387.16
+  },
+  {
+    "poi_id": 13735,
+    "title": "Helicopter",
+    "description": "Roof of hospital.",
+    "x": 324.13,
+    "y": -1447.99
+  },
+  {
+    "poi_id": 13237,
+    "title": "Scrap Yard",
+    "description": "",
+    "x": 488.46,
+    "y": -1312.11
+  },
+  {
+    "poi_id": 14011,
+    "title": "L.S.Medical Air Zone",
+    "description": "A small helicopter pad on top of a hospital that can spawn all types of helicopter Aircraft.",
+    "x": 332.66,
+    "y": -1480.61
+  }
+]

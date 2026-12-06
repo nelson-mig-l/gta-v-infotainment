@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 14068,
+    "title": "Lookout Point",
+    "description": "",
+    "x": -1176.1,
+    "y": 936.98
+  },
+  {
+    "poi_id": 471220,
+    "title": "Nigel (1) - Nigel and Mrs. Thornhill",
+    "description": "**Character:** Trevor\n\n**Gold Medal Requirements:**\n- None",
+    "x": -1120.19,
+    "y": 821.29
+  },
+  {
+    "poi_id": 14277,
+    "title": "Peyote",
+    "description": "In front of a drainage pipe.",
+    "x": -1043.99,
+    "y": 918.79
+  },
+  {
+    "poi_id": 469598,
+    "title": "Pistol",
+    "description": "In front of the storm drain.",
+    "x": -1096.52,
+    "y": 868.72
+  }
+]

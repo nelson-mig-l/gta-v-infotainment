@@ -1,0 +1,58 @@
+[
+  {
+    "poi_id": 13609,
+    "title": "Fort Zancudo Fire Station",
+    "description": "",
+    "x": -2118.7,
+    "y": 2848.89
+  },
+  {
+    "poi_id": 85169,
+    "title": "Cargobob",
+    "description": "**Prerequisite:** Choose the Offshore Approach to the Merryweather Heist.\n\n**Gold Medal Requirements:**\n- Time - Complete within 5:30\n\n**Next Quest:** [The Merryweather Heist](https://gta-5-map.com?locationIds=85165)",
+    "x": -2152.45,
+    "y": 3039.12
+  },
+  {
+    "poi_id": 13056,
+    "title": "Letter Scrap",
+    "description": "South of Zancudo Trail and just north of the river at the river's edge.",
+    "x": -2385.95,
+    "y": 2666.97
+  },
+  {
+    "poi_id": 12803,
+    "title": "Cargo Helicopter",
+    "description": "Cargo Helicopter if you can manage to survive long enough to steal it, you get 4 stars once you drive through the gate.",
+    "x": -2152.06,
+    "y": 3039.23
+  },
+  {
+    "poi_id": 12816,
+    "title": "Quad Spawn Point",
+    "description": "",
+    "x": -2089.34,
+    "y": 2626.02
+  },
+  {
+    "poi_id": 13777,
+    "title": "Jets",
+    "description": "",
+    "x": -2118.7,
+    "y": 3038.77
+  },
+  {
+    "poi_id": 13933,
+    "title": "ATV",
+    "description": "This is somewhere near here. But look for a dock like thing about the bridge",
+    "x": -2363.69,
+    "y": 2680.08
+  },
+  {
+    "poi_id": 14361,
+    "title": "Fort Zancudo Airfield",
+    "description": "",
+    "x": -2338.19,
+    "y": 3071.74
+  }
+]

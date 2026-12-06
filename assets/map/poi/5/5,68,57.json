@@ -1,0 +1,65 @@
+[
+  {
+    "poi_id": 13295,
+    "title": "The Bean Machine",
+    "description": "",
+    "x": -1681.42,
+    "y": -1064.23
+  },
+  {
+    "poi_id": 14054,
+    "title": "Burger Shot",
+    "description": "",
+    "x": -1688.81,
+    "y": -1077.87
+  },
+  {
+    "poi_id": 14056,
+    "title": "Cluckin' Bell",
+    "description": "",
+    "x": -1694.79,
+    "y": -1109.09
+  },
+  {
+    "poi_id": 13821,
+    "title": "Boardwalk",
+    "description": "",
+    "x": -1649.01,
+    "y": -1085.26
+  },
+  {
+    "poi_id": 12819,
+    "title": "Sandking XL",
+    "description": "",
+    "x": -1586.56,
+    "y": -1085.55
+  },
+  {
+    "poi_id": 12820,
+    "title": "Off-road: Sandking XL",
+    "description": "Located next to the pier, near a boat trailer and some banners.",
+    "x": -1586.56,
+    "y": -1085.55
+  },
+  {
+    "poi_id": 13346,
+    "title": "Jet Ski Spawn Point",
+    "description": "Water course with ramps laid out for jetski racing. May only spawn after [Daddy's Little Girl](https://gta-5-map.com?locationIds=13963).",
+    "x": -1668.56,
+    "y": -1239.91
+  },
+  {
+    "poi_id": 12814,
+    "title": "Ferris Wheel",
+    "description": "",
+    "x": -1639.91,
+    "y": -1096.64
+  },
+  {
+    "poi_id": 13490,
+    "title": "Del Perro's Amusement Park",
+    "description": "",
+    "x": -1711.56,
+    "y": -1087.54
+  }
+]

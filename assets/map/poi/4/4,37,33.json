@@ -1,0 +1,93 @@
+[
+  {
+    "poi_id": 12818,
+    "title": "Stunt Jump #31",
+    "description": "Use a broken concrete ramp to jump west across Buccaneer Way.\n\nStop as soon as you land so you don't die running into barriers and other objects.\n\n**Preferred Vehicle:** Fast Car / Fully Tuned Bike",
+    "x": 807.46,
+    "y": -2921.65
+  },
+  {
+    "poi_id": 13191,
+    "title": "Stunt Jump #33",
+    "description": "Use gravel mound to jump East across Buccaneer Way.\n\nStop as soon as you land so you don't die running into barriers and other objects.\n\n**Preferred Vehicle:** Fast Car / Fully Tuned Bike",
+    "x": 651.66,
+    "y": -3016.83
+  },
+  {
+    "poi_id": 13591,
+    "title": "Submarine Part #20",
+    "description": "",
+    "x": 809.74,
+    "y": -2868.77
+  },
+  {
+    "poi_id": 13592,
+    "title": "Submarine Part #21",
+    "description": "",
+    "x": 962.13,
+    "y": -2849.44
+  },
+  {
+    "poi_id": 13122,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 825.58,
+    "y": -2637.38
+  },
+  {
+    "poi_id": 13123,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 739.15,
+    "y": -2599.85
+  },
+  {
+    "poi_id": 13124,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 677.74,
+    "y": -2596.44
+  },
+  {
+    "poi_id": 13430,
+    "title": "Commercial: JoBuilt Phantom",
+    "description": "",
+    "x": 580.33,
+    "y": -3033.63
+  },
+  {
+    "poi_id": 13431,
+    "title": "Commercial: JoBuilt Hauler",
+    "description": "",
+    "x": 856.69,
+    "y": -2992.7
+  },
+  {
+    "poi_id": 13432,
+    "title": "Sedan: Vapid Stanier",
+    "description": "",
+    "x": 797.55,
+    "y": -2967.68
+  },
+  {
+    "poi_id": 13769,
+    "title": "stainer",
+    "description": "",
+    "x": 797.55,
+    "y": -2967.68
+  },
+  {
+    "poi_id": 13904,
+    "title": "Vapid Benson",
+    "description": "[Online]",
+    "x": 538.5,
+    "y": -3039.91
+  },
+  {
+    "poi_id": 14034,
+    "title": "Elysian Fields Freeway",
+    "description": "",
+    "x": 825.66,
+    "y": -2630.55
+  }
+]

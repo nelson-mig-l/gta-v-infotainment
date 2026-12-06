@@ -1,0 +1,44 @@
+[
+  {
+    "poi_id": 12815,
+    "title": "Los Santos International Airport",
+    "description": "Los Santos International Airport (LSIA) is an international airport located in Los Santos, to the west of the Port of South Los Santos and to the south of La Puerta. LSIA has 3 runways, 1 on its north-western side and 2 on its southern side.\r\n \r\nThe airport is based off the Los Angeles International Airport. \r\n\r\nThe airport also offers a flight school, which can be used by all 3 characters to boost their flight skills. \r\n \r\nThe airport consists of three runways, two of which are used for large commercial jets while the third for smaller business jets. This is the first game in the HD universe that has planes that can take off and land on there own. It is also the first game in the HD universe that allows the player to fully control the large boeing 747 commercial jets.\r\n \r\nThe airport has 2 unique jumps, witch is a small runway ad that moves up to a 90 degree angle.\r\n\r\n**Note**: A 3-star wanted level is obtained upon entering this area. This can be avoided by purchasing an aircraft hangar. ",
+    "x": -1249.83,
+    "y": -2547.55
+  },
+  {
+    "poi_id": 469915,
+    "title": "LSIA Fire Dept.",
+    "description": "Fire Department Station in Los Santos International Airport",
+    "x": -1054.79,
+    "y": -2357.94
+  },
+  {
+    "poi_id": 12610,
+    "title": "Triathlon #1",
+    "description": "Unlocks after the [Daddy's Little Girl](https://gta-5-map.com?locationIds=13963) mission.",
+    "x": -1206.62,
+    "y": -2076.79
+  },
+  {
+    "poi_id": 13518,
+    "title": "Jumbo Plane",
+    "description": "",
+    "x": -1361.85,
+    "y": -2556.64
+  },
+  {
+    "poi_id": 12967,
+    "title": "Sniper Rifle",
+    "description": "At the top of the air traffic control tower. Powerful long-range weapon.\n\n**Features:** \n\n- One clip\n- Built-in scope\n\n**Upgrades:** \n\n- Scope\n- Suppressor\n\n**Customization:** \n\n- Tinted (black)\n- Army\n- LSPD",
+    "x": -1280.9,
+    "y": -2449.19
+  },
+  {
+    "poi_id": 13563,
+    "title": "Molotov",
+    "description": "On the ground among the boxes.",
+    "x": -1115.64,
+    "y": -2084.75
+  }
+]

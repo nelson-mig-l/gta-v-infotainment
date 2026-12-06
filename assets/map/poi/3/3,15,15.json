@@ -1,0 +1,415 @@
+[
+  {
+    "poi_id": 13640,
+    "title": "Diving Board House",
+    "description": "",
+    "x": -155.92,
+    "y": 901.55
+  },
+  {
+    "poi_id": 14115,
+    "title": "The Generic Hotel",
+    "description": "The Generic Hotel. Based on real-life The Standard at 8300 Sunset Blvd, West Hollywood CA 90069.",
+    "x": -485.03,
+    "y": 191.08
+  },
+  {
+    "poi_id": 14116,
+    "title": "The Gentry Manor",
+    "description": "The Gentry Manor Hotel. Based on real-life Chateau Marmont Hotel at 8221 Sunset Blvd, West Hollywood CA 90046.",
+    "x": -55.71,
+    "y": 325.25
+  },
+  {
+    "poi_id": 14117,
+    "title": "Epsilon Center",
+    "description": "The Epsilon Program Headquarters. Based on real-life Church of Scientology Celebrity Centre International at 5930 Franklin Ave, Los Angeles, CA 90028.",
+    "x": -691.44,
+    "y": 43.27
+  },
+  {
+    "poi_id": 14118,
+    "title": "Split Sides West Comedy Club",
+    "description": "Comedy Club. Based on real-life The Comedy Store at 8433 Sunset Blvd, Los Angeles, CA 90069.",
+    "x": -433.28,
+    "y": 276.36
+  },
+  {
+    "poi_id": 14119,
+    "title": "Pegasus Concierge",
+    "description": "Pegasus Concierge Hotel. Based on real-life Sunset Tower Hotel at 8358 Sunset Blvd, Los Angeles, CA 90069.",
+    "x": -320.7,
+    "y": 178.58
+  },
+  {
+    "poi_id": 14187,
+    "title": "De Santa Residence (Michael's House)",
+    "description": "The Residence of Michael, Amanda , Jimmy and Tracey De Santa, it contains a Garage for two Cars, a Swimming Pool, a Tennis Court and a Walk-in Wardrobe.\n\n- Regenerate health by making a drink or letting your maid do it for you.\n- Various missions.\n- Pool and Yoga",
+    "x": -796.64,
+    "y": 171.18
+  },
+  {
+    "poi_id": 13463,
+    "title": "Soda",
+    "description": "soda machines in parking garage 1st floor in coner",
+    "x": -515.73,
+    "y": 163.85
+  },
+  {
+    "poi_id": 14091,
+    "title": "Bean Machine",
+    "description": "",
+    "x": -628.85,
+    "y": 251.9
+  },
+  {
+    "poi_id": 14120,
+    "title": "Last Train in Los Santos",
+    "description": "Last Train in Los Santos Diner. Based on real-life Carney's at 8351 Sunset Blvd, Los Angeles, CA 90069.",
+    "x": -373.58,
+    "y": 265.56
+  },
+  {
+    "poi_id": 471210,
+    "title": "Eclipse Medical Tower",
+    "description": "",
+    "x": -649.5,
+    "y": 322.07
+  },
+  {
+    "poi_id": 12644,
+    "title": "Aim for the Fairway",
+    "description": "",
+    "x": -790.38,
+    "y": 330.37
+  },
+  {
+    "poi_id": 12642,
+    "title": "Tennis Courts",
+    "description": "Outside [Michael's House](https://gta-5-map.com?locationIds=13514).",
+    "x": -774.46,
+    "y": 152.99
+  },
+  {
+    "poi_id": 12643,
+    "title": "Yoga",
+    "description": "",
+    "x": -829.05,
+    "y": 182.55
+  },
+  {
+    "poi_id": 13961,
+    "title": "Father/Son",
+    "description": "**Gold Medal Requirements:**\n- Quick Catch - Rescue Jimmy within 10 seconds\n- Not a Scratch - Deliver Amanda's car with no damage\n\n**Next Mission:** [Chop](https://gta-5-map.com?locationIds=84695)",
+    "x": -906.74,
+    "y": 185.68
+  },
+  {
+    "poi_id": 13962,
+    "title": "Marriage Counseling",
+    "description": "**Gold Medal Requirements:**\n\n- Not a Scratch - Complete with minimal damage to the Bison\n- Time - Complete within 5:30\n- Drive-by Killer - Kill 3 enemies whilst in a vehicle\n\n**Next Mission:** [Friend Request](https://gta-5-map.com?locationIds=13984)",
+    "x": -872.05,
+    "y": 184.54
+  },
+  {
+    "poi_id": 13963,
+    "title": "Daddy's Little Girl",
+    "description": "**Gold Medal Requirements:**\n- Fastest Speed - Reach top speed on the Seashark\n- Stabilizer - Don't fall off the bicycle\n- Faster Than Fish - Swim to the boat within 01:00\n\n**Next Mission:** [The Long Stretch](https://gta-5-map.com?locationIds=13981)",
+    "x": -907.31,
+    "y": 150.43
+  },
+  {
+    "poi_id": 13964,
+    "title": "Mr. Philips",
+    "description": "**Gold Medal Requirements:**\n- No Survivors - Kill all fleeing bikers\n- Headshots - Kill 12 enemies with a headshot\n- Time - Complete within 12:00\n- Trailer Trashed - Cause $5000 damage to Ortega's trailer\n- Lost and Damned - Kill Terry and Clay during the chase\n\n**Next Mission:** [Trevor Philips Industries](https://gta-5-map.com?locationIds=13986)",
+    "x": -870.91,
+    "y": 151.57
+  },
+  {
+    "poi_id": 85171,
+    "title": "Did Somebody Say Yoga?",
+    "description": "**Gold Medal Requirements:**\n- Time - Complete within 15:00\n- Warrior - Complete the 1st yoga pose without fault\n- Triangle - Complete the 2nd yoga pose without fault\n- Praise the Sun! - Complete the 3rd yoga pose without fault\n\n**Next Mission:** [Boiler Suits](https://gta-5-map.com?locationIds=85166)",
+    "x": -872.48,
+    "y": 110.64
+  },
+  {
+    "poi_id": 85173,
+    "title": "Fame or Shame",
+    "description": "**Gold Medal Requirements:**\n- Fastest Speed - Reach top speed in the Phantom\n- Bearing Down - Stay close to Lazlow throughout the chase\n- No, I Can Park Here - Knock out the event coordinator\n- All Hooked Up - Don't unhook the trailer\n\n**Next Mission:** [Dead Man Walking](https://gta-5-map.com?locationIds=13989)",
+    "x": -905.67,
+    "y": 110.21
+  },
+  {
+    "poi_id": 469956,
+    "title": "Reuniting the Family",
+    "description": "**Gold Medal Requirements:**\n- Time - Complete within 10:30\n\n**Next Mission:** [Legal Trouble](https://gta-5-map.com?locationIds=469954)",
+    "x": -903.54,
+    "y": 35.45
+  },
+  {
+    "poi_id": 471577,
+    "title": "Minor Turbulence",
+    "description": "**Gold Medal Requirements:**\n- Accuracy - Finish with a shooting accuracy of at least 80%\r\n- Four Wheel Flier - Exit the cargo plane in the Mesa\n\n**Next Mission:** [Paleto Score Setup](https://gta-5-map.com?locationIds=469959)",
+    "x": -904.53,
+    "y": 76.6
+  },
+  {
+    "poi_id": 471602,
+    "title": "Bury the Hatchet",
+    "description": "**Gold Medal Requirements:**\n- Time - Complete within 11:00\n- Headshots - Kill 20 enemies with a headshot\n- Accuracy - Finish with a shooting accuracy of at least 80%\n\n**Next Mission:** [Pack Man](https://gta-5-map.com?locationIds=471603)",
+    "x": -870.27,
+    "y": 77.73
+  },
+  {
+    "poi_id": 471171,
+    "title": "Domestic",
+    "description": "**Available to all characters.**\n\nDrive the man to the golf club.",
+    "x": -460.01,
+    "y": 552.66
+  },
+  {
+    "poi_id": 13395,
+    "title": "Nigel (2) - Vinewood Souvenirs - Willie",
+    "description": "**Character:** Trevor\n\n**Gold Medal Requirements:**\n- Entourage - Spend time with manager and groupies on the second floor of the club\n- Fist Fury - Take no damage during the fight with Willie",
+    "x": -554.4,
+    "y": 290.01
+  },
+  {
+    "poi_id": 13407,
+    "title": "Epsilon (8) - Unknowing the Truth",
+    "description": "**Character:** Michael\n\n**Prerequisite:** Have at least $50,000 and wear the Epsilon Robes. \n\n\n**Gold Medal Requirements:**\n- Cult Intervention - Kill all Epsilon security\n- Show me the Money - Steal the Epsilon money and escape",
+    "x": -692.29,
+    "y": 14.84
+  },
+  {
+    "poi_id": 13408,
+    "title": "Beverly (2) - The Sex Tape",
+    "description": "**Character:** Franklin\n\n**Gold Medal Requirements:**\n- Quick Dip - Jump in the pool whilst following Beverly\n- Money Shot - Achieve full facial recognition during chase",
+    "x": -70.29,
+    "y": 306.92
+  },
+  {
+    "poi_id": 13409,
+    "title": "Beverly (1) - Paparazzo",
+    "description": "**Character:** Franklin\n\n**Gold Medal Requirements:**\n- Smack Down - Ensure Beverly takes out his rival on the first attempt\n- Picture Perfect - Help Beverly snap and inspect 3 photographs",
+    "x": -140.8,
+    "y": 296.69
+  },
+  {
+    "poi_id": 469544,
+    "title": "Beverly (3) - The Partnership",
+    "description": "**Character:** Franklin\n\n**Gold Medal Requirements:**\n- None",
+    "x": -249.4,
+    "y": 303.72
+  },
+  {
+    "poi_id": 471182,
+    "title": "Beverly (6) - Reality Check",
+    "description": "**Character:** Franklin\n\n**Gold Medal Requirements:**\n- Explosive Action! - Kill Beverly and his crew with one shot",
+    "x": -484.32,
+    "y": 240.4
+  },
+  {
+    "poi_id": 13162,
+    "title": "Knife Flight #7",
+    "description": "",
+    "x": -727.83,
+    "y": 233.72
+  },
+  {
+    "poi_id": 13163,
+    "title": "Knife Flight #8",
+    "description": "",
+    "x": -773.53,
+    "y": 297.31
+  },
+  {
+    "poi_id": 13036,
+    "title": "Letter Scrap",
+    "description": "Next to the outdoor grill, just behind the Northern building of the apartment complex.",
+    "x": -350.83,
+    "y": 54.07
+  },
+  {
+    "poi_id": 13051,
+    "title": "Letter Scrap",
+    "description": "On the ground beside a ping pong table in the game/workout room next to the pool.",
+    "x": -136.46,
+    "y": 874.45
+  },
+  {
+    "poi_id": 14308,
+    "title": "Mosaic",
+    "description": "On the north exterior wall of the garage in Cottage Park.",
+    "x": -941.07,
+    "y": 342.31
+  },
+  {
+    "poi_id": 14342,
+    "title": "Mosaic",
+    "description": "Above the doors to the Hardcore Comic Store, in the top-right corner of the area beneath the overhang.",
+    "x": -159.2,
+    "y": 239.98
+  },
+  {
+    "poi_id": 14285,
+    "title": "Peyote",
+    "description": "In a plant pot on the roof of the Gentry Manor Hotel. Helicopter recommended.",
+    "x": -85.28,
+    "y": 335.49
+  },
+  {
+    "poi_id": 12645,
+    "title": "Property: Tequi-La-La",
+    "description": "- Cost: $2,000,000\r\n- Characters: Any\r\n- Income: $16,500 / week\r\n\r\nTequi-La-La is a bar that also offers concerts.\r\n\r\nNote: This is one of the better investments to make, as it becomes profitable relatively quickly.",
+    "x": -583.4,
+    "y": 293.99
+  },
+  {
+    "poi_id": 12647,
+    "title": "Property: Vinewood Garage",
+    "description": "- Cost: $30,000\n- Characters: Michael\n- Income: N/A\n\nThis garage allows Michael to store up to 4 cars.\n\nDrive up to the large door in the parking lot and press RIGHT on the D-pad to park your current vehicle inside. Alternatively, approach on foot and press RIGHT on the D-pad to enter on foot and select a vehicle.\n\nAdditionally, special vehicles, such as the Collector's Edition Hotknife and Carbon RS, and the Social Club Exclusive Elegy RH8, may be obtained by pressing RIGHT on the D-pad once inside.",
+    "x": -55.71,
+    "y": 64.3
+  },
+  {
+    "poi_id": 13281,
+    "title": "Real Estate - Lenny Avery #11",
+    "description": "",
+    "x": -160.34,
+    "y": 1014.87
+  },
+  {
+    "poi_id": 13282,
+    "title": "Real Estate - Lenny Avery #13",
+    "description": "",
+    "x": -410.54,
+    "y": 434.98
+  },
+  {
+    "poi_id": 13283,
+    "title": "Real Estate - Lenny Avery #14",
+    "description": "",
+    "x": -508.34,
+    "y": 612.36
+  },
+  {
+    "poi_id": 13284,
+    "title": "Real Estate - Lenny Avery #10",
+    "description": "",
+    "x": -917.75,
+    "y": 785.19
+  },
+  {
+    "poi_id": 13285,
+    "title": "Real Estate - Lenny Avery #15",
+    "description": "",
+    "x": -829.05,
+    "y": 439.53
+  },
+  {
+    "poi_id": 12804,
+    "title": "Impotent Rage",
+    "description": "",
+    "x": -132.48,
+    "y": 244.52
+  },
+  {
+    "poi_id": 469551,
+    "title": "Body Armor",
+    "description": "Near the parking garage door.",
+    "x": -664.18,
+    "y": 174.53
+  },
+  {
+    "poi_id": 13569,
+    "title": "Health Pack",
+    "description": "Inside [Franklin's Place](https://gta-5-map.com?locationIds=13910), on the counter next to a closed laptop.",
+    "x": -1.2,
+    "y": 522.53
+  },
+  {
+    "poi_id": 13570,
+    "title": "Health Pack",
+    "description": "In bathroom of Michael's safehouse.",
+    "x": -796.17,
+    "y": 167.77
+  },
+  {
+    "poi_id": 13787,
+    "title": "Health Pack",
+    "description": "Next to a doorway in the construction site.",
+    "x": -742.69,
+    "y": 689.05
+  },
+  {
+    "poi_id": 12888,
+    "title": "Benefactor Surano",
+    "description": "The Benefactor Surano car required for the Epsilon Program mission [Assuming the Truth](https://gta-5-map.com?locationIds=13403)",
+    "x": -57.99,
+    "y": 894.63
+  },
+  {
+    "poi_id": 12933,
+    "title": "Pegassi Vacca",
+    "description": "The Pegassi Vacca car required for the Epsilon Program mission [Assuming the Truth](https://gta-5-map.com?locationIds=13403)",
+    "x": -67.66,
+    "y": 503.2
+  },
+  {
+    "poi_id": 13452,
+    "title": "Motorcycle: Western Daemon",
+    "description": "",
+    "x": -980.25,
+    "y": 616.24
+  },
+  {
+    "poi_id": 13538,
+    "title": "Benefector Surano",
+    "description": "The Benefactor Surano car required for the Epsilon Program mission [Assuming the Truth](https://gta-5-map.com?locationIds=13403)",
+    "x": -124.93,
+    "y": 917.13
+  },
+  {
+    "poi_id": 13608,
+    "title": "Vapid Radius",
+    "description": "Spawn Area Vapid Radius",
+    "x": -508.34,
+    "y": 16.55
+  },
+  {
+    "poi_id": 13753,
+    "title": "Infernus",
+    "description": "",
+    "x": -706.79,
+    "y": 494.67
+  },
+  {
+    "poi_id": 512279,
+    "title": "Sport Cars",
+    "description": "Possible Spawns:\n- Dinka Jester\n- Dewbauchee Massacro\n- Grotti Turismo R",
+    "x": -78.45,
+    "y": 386.11
+  },
+  {
+    "poi_id": 13571,
+    "title": "Sticky Bomb",
+    "description": "in the courtyard of a house",
+    "x": -398.67,
+    "y": 336.62
+  },
+  {
+    "poi_id": 13504,
+    "title": "Lake Vinewood",
+    "description": "",
+    "x": -65.38,
+    "y": 717.53
+  },
+  {
+    "poi_id": 13746,
+    "title": "Tequi-la-la Bar",
+    "description": "",
+    "x": -548.15,
+    "y": 236.56
+  }
+]

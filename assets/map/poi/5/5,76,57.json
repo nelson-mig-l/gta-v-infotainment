@@ -1,0 +1,37 @@
+[
+  {
+    "poi_id": 13424,
+    "title": "Plane: Mammatus",
+    "description": "",
+    "x": -1748.95,
+    "y": -3148.64
+  },
+  {
+    "poi_id": 13754,
+    "title": "Cuban 800",
+    "description": "",
+    "x": -1724.5,
+    "y": -3091.22
+  },
+  {
+    "poi_id": 13886,
+    "title": "Bravado Youga",
+    "description": "",
+    "x": -1659.25,
+    "y": -3110.41
+  },
+  {
+    "poi_id": 14024,
+    "title": "Plane",
+    "description": "A big commercial aircraft spawns here sometimes you can enter them. If there not moving though you will get a major 5 star wanted level for flying it. ",
+    "x": -1554.79,
+    "y": -3204.57
+  },
+  {
+    "poi_id": 14050,
+    "title": "Two Stretches",
+    "description": "Two Stretch's will spawn after buying the Hangar. One is Black the other white. These will not always spawn.",
+    "x": -1614.18,
+    "y": -3137.55
+  }
+]

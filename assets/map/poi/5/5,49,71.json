@@ -1,0 +1,86 @@
+[
+  {
+    "poi_id": 12724,
+    "title": "O'Sheas Barbers Shop",
+    "description": "",
+    "x": 1919.7,
+    "y": 3736.89
+  },
+  {
+    "poi_id": 12722,
+    "title": "Sandy Shores Medical Center",
+    "description": "",
+    "x": 1838.96,
+    "y": 3693.68
+  },
+  {
+    "poi_id": 12723,
+    "title": "Sandy Shores Sheriff Station",
+    "description": "",
+    "x": 1861.7,
+    "y": 3713.01
+  },
+  {
+    "poi_id": 12786,
+    "title": "24/7 Supermarket",
+    "description": "- Average Take: $200\r\n- Cash Registers: 2",
+    "x": 1977.7,
+    "y": 3768.72
+  },
+  {
+    "poi_id": 13732,
+    "title": "Alamo Tattoo Studio: Tattoo Parlor",
+    "description": "",
+    "x": 1872.5,
+    "y": 3797.72
+  },
+  {
+    "poi_id": 13148,
+    "title": "Taxi Mission #3",
+    "description": "Your third passenger is waiting near the 24/7 Supermarket. He needs to get to Vinewood and he needs to get there fast. Forget about traditional routes in order to get a **Speed Bonus.**",
+    "x": 1986.23,
+    "y": 3762.47
+  },
+  {
+    "poi_id": 13611,
+    "title": "Drunk Driver 2",
+    "description": "**Available to all characters.**\n\nTalk to the couple in front of the restaurant on Armadillo Avenue. Drive them home in their car for $80.\n\nIf you're playing as Trevor, you can deliver them to the Altruist Camp for a cash reward.",
+    "x": 1869.09,
+    "y": 3776.68
+  },
+  {
+    "poi_id": 14300,
+    "title": "Mosaic",
+    "description": "Small shack behind the barber shop, in the backyard of the restaurant.",
+    "x": 1932.21,
+    "y": 3769.86
+  },
+  {
+    "poi_id": 12833,
+    "title": "Body Armor",
+    "description": "Behind hospital next to transformer and fire hose cabinet.",
+    "x": 1854.21,
+    "y": 3737.18
+  },
+  {
+    "poi_id": 13652,
+    "title": "Health Pack",
+    "description": "Next to the hospital's front door.",
+    "x": 1848.66,
+    "y": 3711.99
+  },
+  {
+    "poi_id": 13004,
+    "title": "Jerry Can",
+    "description": "Between pumps at the gas station.\r\n\r\nCan of gasoline that can be used to leave a flammable trail. \r\n\r\n- Ignited by gunshot or Molotov Cocktail.\r\n- Will ignite other objects in its path.",
+    "x": 2013.52,
+    "y": 3817.05
+  },
+  {
+    "poi_id": 13561,
+    "title": "Sandy Shores",
+    "description": "Small town",
+    "x": 1803.13,
+    "y": 3802.22
+  }
+]

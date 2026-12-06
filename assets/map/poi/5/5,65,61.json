@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 12919,
+    "title": "ATM",
+    "description": "",
+    "x": -718.74,
+    "y": -401.89
+  },
+  {
+    "poi_id": 13081,
+    "title": "Gauntlet 3",
+    "description": "**Prerequisite:** Choose the Subtle Approach to The Big Score.\n\n**Gold Medal Requirements:**\n- Mapped - Deliver the Gauntlet pictured in the email\n- Not a Scratch - Deliver the Gauntlet with no damage\n- Pimped Out - Spend $17000 modifying the Gauntlet\n\n**Next Mission:** [The Big Score](https://gta-5-map.com?locationIds=471611)",
+    "x": -645.38,
+    "y": -271.13
+  },
+  {
+    "poi_id": 12889,
+    "title": "Enus Super Diamond",
+    "description": "The Enus Super Diamond car required for the Epsilon Program mission [Assuming the Truth](https://gta-5-map.com?locationIds=13403)\n\nLocated in a parking lot behind Leopold's.",
+    "x": -758.54,
+    "y": -434.58
+  },
+  {
+    "poi_id": 12940,
+    "title": "Super: Truffade Adder",
+    "description": "Occasionally parked on the southbound side of Portola Dr. It is arguably the fastest vehicle available, and can be used to sidestep the $1,000,000 price tag that normally accompanies this vehicle. \r\n\r\nNote: It is likely a homage to the Bugatti Veyron parked outside of House of Bijan in Beverly Hills, California.",
+    "x": -682.63,
+    "y": -274.29
+  }
+]

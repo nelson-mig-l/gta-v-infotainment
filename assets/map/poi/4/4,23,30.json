@@ -1,0 +1,79 @@
+[
+  {
+    "poi_id": 12690,
+    "title": "Razor Rock Dive",
+    "description": "",
+    "x": -764.23,
+    "y": 4371.33
+  },
+  {
+    "poi_id": 12691,
+    "title": "Runaway Train",
+    "description": "",
+    "x": -777.87,
+    "y": 4540.74
+  },
+  {
+    "poi_id": 309688,
+    "title": "Border Patrol 3",
+    "description": "**Available to all characters.**\n\nThree men on dirt bikes may harass you on this road. Kill them to complete the random event.",
+    "x": -738.64,
+    "y": 4146.77
+  },
+  {
+    "poi_id": 14270,
+    "title": "Peyote",
+    "description": "On top of the big rock overlooking the river. Helicopter recommended.",
+    "x": -1020.11,
+    "y": 4549.83
+  },
+  {
+    "poi_id": 14275,
+    "title": "Peyote",
+    "description": "On the right of the \"East Alamo View\" Observatory",
+    "x": -525.4,
+    "y": 4229.21
+  },
+  {
+    "poi_id": 13069,
+    "title": "Spaceship Part",
+    "description": "Cassidy Creek - Under the train bridge on an island in the river between the big waterfall and sloped rapids.",
+    "x": -530.09,
+    "y": 4470.17
+  },
+  {
+    "poi_id": 13020,
+    "title": "Stunt Jump #5",
+    "description": "Use the rock ramp to jump over the ravine.\r\n\r\n- **Preferred Vehicle:** Bike",
+    "x": -974.05,
+    "y": 4210.44
+  },
+  {
+    "poi_id": 13088,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": -514.6,
+    "y": 4461.15
+  },
+  {
+    "poi_id": 13466,
+    "title": "Parachute",
+    "description": "On railroad bridge",
+    "x": -514.6,
+    "y": 4450.79
+  },
+  {
+    "poi_id": 13637,
+    "title": "Raton View",
+    "description": "",
+    "x": -671.25,
+    "y": 4211.01
+  },
+  {
+    "poi_id": 13698,
+    "title": "Alternate Camping Site ",
+    "description": "",
+    "x": -869.99,
+    "y": 4426.87
+  }
+]

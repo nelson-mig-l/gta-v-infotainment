@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 12952,
+    "title": "Hitch Lift 1",
+    "description": "**Available to all characters.**\n\nTake this guy to the airport and he gives you the Tinkle Stock Tip. Stocks then rises by 30%.",
+    "x": -3075.13,
+    "y": 740.84
+  },
+  {
+    "poi_id": 1043004,
+    "title": "Body Armor",
+    "description": "Behind the house, down below",
+    "x": -3105.89,
+    "y": 664.03
+  },
+  {
+    "poi_id": 12987,
+    "title": "Grenades",
+    "description": "At the edge of the beach, near some concrete pillars.\n\nHighly explosive device.\n\n- High cluster damage\n- Can trigger chain explosions\n- Can kill in one hit",
+    "x": -3131.42,
+    "y": 754.49
+  }
+]

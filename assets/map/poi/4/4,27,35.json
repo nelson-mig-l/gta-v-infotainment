@@ -1,0 +1,44 @@
+[
+  {
+    "poi_id": 12704,
+    "title": "Eco Friendly",
+    "description": "**Offroad Race**",
+    "x": 1998.17,
+    "y": 2099.6
+  },
+  {
+    "poi_id": 13622,
+    "title": "Prisoner Lift 1",
+    "description": "**Available to Franklin and Michael exclusively.**\n\nAn escaped prisoner will ask for a lift. Be ready to avoid some cops during the journey.",
+    "x": 1612.64,
+    "y": 2222.96
+  },
+  {
+    "poi_id": 13025,
+    "title": "Stunt Jump #13",
+    "description": "Start the jump off the Senora Freeway and land and over the prison fences - gather lots of speed.\n\n**Preferred Vehicle:** Bike\n\nNote: You will get a 3-star wanted rating.",
+    "x": 1692.82,
+    "y": 2362.82
+  },
+  {
+    "poi_id": 13181,
+    "title": "Stunt Jump #20",
+    "description": "Jump from the ramp onto the dirt or Freeway below the overpass.\r\n\r\n- **Preferred Vehicle:** Bike",
+    "x": 1838.39,
+    "y": 2108.69
+  },
+  {
+    "poi_id": 13101,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 1839.45,
+    "y": 2066.62
+  },
+  {
+    "poi_id": 13218,
+    "title": "Muscle: Rat-Loader",
+    "description": "In front of the house, by the stairs.",
+    "x": 1545.54,
+    "y": 2263.9
+  }
+]

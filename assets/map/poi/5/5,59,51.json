@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 12681,
+    "title": "Ammu-Nation",
+    "description": "**10% Discount:** Successfully complete all Bronze Gun Range Challenges.\r\n\r\n**15% Discount:** Successfully complete all Silver Gun Range Challenges.\r\n\r\n**25% Discount:** Successfully complete all Gold Gun Range Challenges.\r\n\r\n*Note:* Discounts attached to character.",
+    "x": -3155.88,
+    "y": 1138.81
+  },
+  {
+    "poi_id": 12680,
+    "title": "Suburban",
+    "description": "",
+    "x": -3171.8,
+    "y": 1059.21
+  },
+  {
+    "poi_id": 12739,
+    "title": "Ink Inc: Tattoo Parlor",
+    "description": "",
+    "x": -3169.52,
+    "y": 1104.7
+  },
+  {
+    "poi_id": 13879,
+    "title": "Health Pack",
+    "description": "On the ground outside the building, near some cardboard boxes.",
+    "x": -3191.13,
+    "y": 1118.91
+  }
+]

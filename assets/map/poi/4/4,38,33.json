@@ -1,0 +1,51 @@
+[
+  {
+    "poi_id": 13994,
+    "title": "Terminal",
+    "description": "",
+    "x": 991.7,
+    "y": -3109.84
+  },
+  {
+    "poi_id": 14152,
+    "title": "Merryweather HQ Dock",
+    "description": "This is the Merryweather headquarters dock. You can often find a helicopter at the end of the dock here.",
+    "x": 579.44,
+    "y": -3074.59
+  },
+  {
+    "poi_id": 13359,
+    "title": "Spaceship Part",
+    "description": "Found underwater, among a rusted iron boat structure, just south-east of the Merryweather HQ dock.",
+    "x": 628.91,
+    "y": -3227.53
+  },
+  {
+    "poi_id": 13598,
+    "title": "Submarine Part #17",
+    "description": "",
+    "x": 955.31,
+    "y": -3581.73
+  },
+  {
+    "poi_id": 13599,
+    "title": "Submarine Part #16",
+    "description": "",
+    "x": 818.84,
+    "y": -3563.54
+  },
+  {
+    "poi_id": 13540,
+    "title": "Submarine Location",
+    "description": "",
+    "x": 593.09,
+    "y": -3270.74
+  },
+  {
+    "poi_id": 13759,
+    "title": "''Yellow Submarine''",
+    "description": "Online confirmed at proper level. A DSRV, ie single person sub. No working arm but light up the ocean. ",
+    "x": 579.02,
+    "y": -3162.08
+  }
+]

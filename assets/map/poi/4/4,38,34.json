@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 14319,
+    "title": "Mosaic",
+    "description": "This mosaic is located on the lower-right side of Terminal. It's in front of a company called \"Alpha Mail Couriers\"",
+    "x": 1261.23,
+    "y": -3324.75
+  },
+  {
+    "poi_id": 469596,
+    "title": "Molotov",
+    "description": "By the water's edge.",
+    "x": 1300.2,
+    "y": -3344.05
+  },
+  {
+    "poi_id": 13639,
+    "title": "Crate Drop",
+    "description": "",
+    "x": 1233.08,
+    "y": -3173.51
+  }
+]

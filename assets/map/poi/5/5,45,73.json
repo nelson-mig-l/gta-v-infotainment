@@ -1,0 +1,16 @@
+[
+  {
+    "poi_id": 12881,
+    "title": "Spaceship Part",
+    "description": "Spaceship Part can be found in **Grapeseed**. The part is hidden out in the open near a cowshed on the ranch.",
+    "x": 2483.21,
+    "y": 4798.83
+  },
+  {
+    "poi_id": 13291,
+    "title": "Cow Farm (Strength Training) ",
+    "description": "4 Kicks kill a cow, Kill 5 Cows to increase strength 1%. Run from cow to cow to build stamina, but don't bother chasing any of the cows that run away, they respawn pretty fast",
+    "x": 2463.31,
+    "y": 4798.83
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 14040,
+    "title": "Martin Madrazo's House",
+    "description": "",
+    "x": -1025.23,
+    "y": 698.21
+  },
+  {
+    "poi_id": 13618,
+    "title": "Snatched",
+    "description": "**Available to all characters.**\n\nA woman is being dragged into a van by two kidnappers. Shoot the tires and then kill the two men without hurting the woman. Drive her home and fight off more attackers on the way.\n\nIf you're playing as Trevor, you can take her to the Altruist Camp for a cash reward.",
+    "x": -1075.27,
+    "y": 603.83
+  },
+  {
+    "poi_id": 13362,
+    "title": "Real Estate - Lenny Avery #9",
+    "description": "",
+    "x": -1105.4,
+    "y": 605.54
+  },
+  {
+    "poi_id": 469597,
+    "title": "Pistol",
+    "description": "On top of a cargo crate by the roadside.",
+    "x": -1090.34,
+    "y": 698.21
+  }
+]

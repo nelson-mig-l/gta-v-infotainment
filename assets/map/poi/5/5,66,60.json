@@ -1,0 +1,51 @@
+[
+  {
+    "poi_id": 12839,
+    "title": "The Bean Machine",
+    "description": "",
+    "x": -851.79,
+    "y": -577.0
+  },
+  {
+    "poi_id": 13965,
+    "title": "Mr. Richards",
+    "description": "**Gold Medal Requirements:**\n- Time - Complete within 10:00\r\n- Silent Assassin - Kill 3 enemies using stealth attacks\r\n- Can't Touch This 2.0 - Take no damage during the fight with Rocco\r\n- Perfect Touchdown - Land the Frogger without damaging it",
+    "x": -1014.21,
+    "y": -545.44
+  },
+  {
+    "poi_id": 469954,
+    "title": "Legal Trouble",
+    "description": "**Gold Medal Requirements:**\n- Time - Complete within 5:30\n- Floor It - Reach top speed in any car\n- Clean Escape - Lose the wanted level within 2:00\n- News Hound - View the Weazel News camera for 15 seconds\n\n**Next Mission:** [Lamar Down](https://gta-5-map.com?locationIds=471609)",
+    "x": -942.92,
+    "y": -540.75
+  },
+  {
+    "poi_id": 469955,
+    "title": "The Ballad of Rocco",
+    "description": "**Gold Medal Requirements:**\n- Time - Complete within 3:00\n\n**Next Mission:** [Reuniting the Family](https://gta-5-map.com?locationIds=469956)",
+    "x": -981.01,
+    "y": -541.25
+  },
+  {
+    "poi_id": 13138,
+    "title": "Epsilon Tract #5",
+    "description": "At the base of the church on the corner of San Andreas Avenue and Ginger Street.",
+    "x": -779.01,
+    "y": -690.7
+  },
+  {
+    "poi_id": 14329,
+    "title": "Mosaic",
+    "description": "Quarter pipe",
+    "x": -951.87,
+    "y": -757.22
+  },
+  {
+    "poi_id": 469567,
+    "title": "Health Pack",
+    "description": "In front of a door behind the church.",
+    "x": -793.23,
+    "y": -719.13
+  }
+]

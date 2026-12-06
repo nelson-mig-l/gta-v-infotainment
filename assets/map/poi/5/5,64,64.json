@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 13549,
+    "title": "Skate Park 1",
+    "description": "Big ol' Halfpipe and a couple of launching ramps.",
+    "x": 244.52,
+    "y": -115.35
+  },
+  {
+    "poi_id": 12641,
+    "title": "Suburban",
+    "description": "",
+    "x": 110.33,
+    "y": -213.14
+  },
+  {
+    "poi_id": 471169,
+    "title": "Chase Thieves City 1",
+    "description": "**Available to all characters.**\n\nKill the thieves and return the money, or keep it for yourself.",
+    "x": 142.52,
+    "y": -194.66
+  }
+]

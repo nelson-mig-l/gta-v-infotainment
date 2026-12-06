@@ -1,0 +1,114 @@
+[
+  {
+    "poi_id": 13893,
+    "title": "Logistics WhareHouse",
+    "description": "",
+    "x": 162.96,
+    "y": -3234.54
+  },
+  {
+    "poi_id": 13994,
+    "title": "Terminal",
+    "description": "",
+    "x": 991.7,
+    "y": -3109.84
+  },
+  {
+    "poi_id": 14152,
+    "title": "Merryweather HQ Dock",
+    "description": "This is the Merryweather headquarters dock. You can often find a helicopter at the end of the dock here.",
+    "x": 579.44,
+    "y": -3074.59
+  },
+  {
+    "poi_id": 13868,
+    "title": "Helicopter",
+    "description": "",
+    "x": 228.6,
+    "y": -3293.1
+  },
+  {
+    "poi_id": 84694,
+    "title": "Bugstars Equipment",
+    "description": "**Prerequisite:** Choose the Smart Approach to the Jewel Heist.\n\n**Gold Medal Requirements:**\n- Sneaky Pest - Steal the Bugstars van without being detected\n\n**Next Mission:** [BZ Gas Grenades](https://gta-5-map.com?locationIds=84693) / [The Jewel Store Job](https://gta-5-map.com?locationIds=13967)",
+    "x": 145.58,
+    "y": -3120.64
+  },
+  {
+    "poi_id": 14318,
+    "title": "Mosaic",
+    "description": "Next to a small construction office on the south-eastern side of the large warehouse.",
+    "x": 259.31,
+    "y": -3327.02
+  },
+  {
+    "poi_id": 13359,
+    "title": "Spaceship Part",
+    "description": "Found underwater, among a rusted iron boat structure, just south-east of the Merryweather HQ dock.",
+    "x": 628.91,
+    "y": -3227.53
+  },
+  {
+    "poi_id": 13192,
+    "title": "Stunt Jump #35",
+    "description": "Use trailer ramp to jump onto the roof of the warehouse.\n\nDon't take the ramp too fast and be careful of A/C units and vents on the roof when landing.\n\n**Preferred Vehicle:** Bike",
+    "x": 123.97,
+    "y": -3181.71
+  },
+  {
+    "poi_id": 13598,
+    "title": "Submarine Part #17",
+    "description": "",
+    "x": 955.31,
+    "y": -3581.73
+  },
+  {
+    "poi_id": 13599,
+    "title": "Submarine Part #16",
+    "description": "",
+    "x": 818.84,
+    "y": -3563.54
+  },
+  {
+    "poi_id": 13600,
+    "title": "Submarine Part #15",
+    "description": "Found sitting atop some metal beams on the bottom of the ocean.\r\n\r\n**Beware of the dock to the right (east) of this location! **It must be a police/protected area - Automatic 4 stars if you get too close.",
+    "x": 367.35,
+    "y": -3220.13
+  },
+  {
+    "poi_id": 13540,
+    "title": "Submarine Location",
+    "description": "",
+    "x": 593.09,
+    "y": -3270.74
+  },
+  {
+    "poi_id": 13649,
+    "title": "Cargo Bob",
+    "description": "Possible Cargobob spawn location",
+    "x": 490.74,
+    "y": -3360.89
+  },
+  {
+    "poi_id": 13759,
+    "title": "''Yellow Submarine''",
+    "description": "Online confirmed at proper level. A DSRV, ie single person sub. No working arm but light up the ocean. ",
+    "x": 579.02,
+    "y": -3162.08
+  },
+  {
+    "poi_id": 13873,
+    "title": "Helicopter Pad",
+    "description": "",
+    "x": 489.03,
+    "y": -3362.84
+  },
+  {
+    "poi_id": 14007,
+    "title": "Southern Airport(very small)",
+    "description": "A small patch of land where some air vehicles spawn. It mainly goes unnoticed and is far away from where players online usually roam due to it being much to the south west.The perfect place to go for a quick getaway.",
+    "x": 496.99,
+    "y": -3367.39
+  }
+]

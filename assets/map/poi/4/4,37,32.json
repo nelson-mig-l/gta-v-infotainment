@@ -1,0 +1,100 @@
+[
+  {
+    "poi_id": 13577,
+    "title": "lot",
+    "description": "",
+    "x": 35.84,
+    "y": -2728.34
+  },
+  {
+    "poi_id": 13358,
+    "title": "Spaceship Part",
+    "description": "Found on top, center, of the black pipe running between the top of the two dome-like LS State Gas Company \"Coke Storage\" containers.",
+    "x": 349.15,
+    "y": -2769.28
+  },
+  {
+    "poi_id": 12965,
+    "title": "Stunt Jump #34",
+    "description": "Use trailer ramp to jump across the canal.\n\nStop as soon as you land so you don't run into the trailers or building.\n\n**Preferred Vehicle:** Bike",
+    "x": 118.29,
+    "y": -2825.0
+  },
+  {
+    "poi_id": 13193,
+    "title": "Stunt Jump #36",
+    "description": "Use trailer ramp to jump onto the roof of the warehouse.\n\nTake the ramp as fast as possible or you will slam into the side of the building.\n\n*NOTE: This can be a glitchy jump and not always mark as completed, even when you land on the roof cleanly. Keep trying until you get the completion notice.*\n\n\n**Preferred Vehicle:** Fast Car / Fully Tuned Bike",
+    "x": 126.25,
+    "y": -2973.63
+  },
+  {
+    "poi_id": 13194,
+    "title": "Stunt Jump #37",
+    "description": "Use trailer ramp to jump onto the La Puerta/Elysian Fields Freeway ramp.\n\nTake the trailer ramp as fast as possible or you won't clear the side of the freeway. When using a bike, stop quick after landing so you don't die in traffic.\n\n*NOTE: The wheels MUST touch the asphalt first - the freeway side barriers don't count.*\n\n- **Preferred Vehicle:** Fast Car / Fully Tuned Bike",
+    "x": 181.4,
+    "y": -2779.18
+  },
+  {
+    "poi_id": 13195,
+    "title": "Stunt Jump #38",
+    "description": "Use trailer ramp to jump onto the roof of the warehouse.\n\nDon't take the ramp too fast, and be careful of A/C units and vents on the roof when landing.\n\n*NOTE: Clear the construction cones in front of the ramp before attempting jump.*\n\n\n**Preferred Vehicle:** Bike",
+    "x": 175.72,
+    "y": -2956.57
+  },
+  {
+    "poi_id": 13196,
+    "title": "Stunt Jump #39",
+    "description": "Use ramp on East side of building to jump NorthWest over the building.\n\nYou only have to clear the building and land on the road on the other side of the building. Don't go too fast on this jump.\n\n**Preferred Vehicle:** Bike",
+    "x": 299.68,
+    "y": -2933.83
+  },
+  {
+    "poi_id": 13197,
+    "title": "Stunt Jump #40",
+    "description": "Use ramp between railroad tracks (to the North) and La Puerta/Elysian Fields freeway (to the South) to jump across the canal.\n\n\n**Preferred Vehicle:** Fast Car / Fully Tuned Bike",
+    "x": 365.64,
+    "y": -2634.77
+  },
+  {
+    "poi_id": 13343,
+    "title": "Body Armor",
+    "description": "In the middle of the unfinished silo",
+    "x": 477.66,
+    "y": -2656.55
+  },
+  {
+    "poi_id": 13668,
+    "title": "health pack",
+    "description": "",
+    "x": 155.67,
+    "y": -3015.46
+  },
+  {
+    "poi_id": 13429,
+    "title": "Vapid Bobcat XL",
+    "description": "",
+    "x": 219.82,
+    "y": -2931.49
+  },
+  {
+    "poi_id": 13768,
+    "title": "Bobcat",
+    "description": "",
+    "x": 219.82,
+    "y": -2931.49
+  },
+  {
+    "poi_id": 14075,
+    "title": "Big Rigs & BGG Trailers",
+    "description": "",
+    "x": 333.23,
+    "y": -2665.8
+  },
+  {
+    "poi_id": 14171,
+    "title": "Security Patrol Vehicle",
+    "description": "On the Docks, at Night, you may find the Security Vehicle, which is a white Karin Dilettante, but costumized by Merryweather.\r\n\r\nThis is a very rare Vehicle.",
+    "x": 431.03,
+    "y": -2805.66
+  }
+]

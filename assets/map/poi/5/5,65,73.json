@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 13106,
+    "title": "Under the Bridge",
+    "description": "Under the freeway overpass, the train bridge does not count.",
+    "x": 2383.06,
+    "y": -408.71
+  },
+  {
+    "poi_id": 12972,
+    "title": "Helicopter: Buzzard Attack Chopper",
+    "description": "The Buzzard Attack Chopper can spawn here on one of the rooftop helipads.\r\n\r\nNote: Pay attention to the guards when approaching on foot. If caution is used, the entire base may be infiltrated in a car without raising an alarm. The gates will open if approached.",
+    "x": 2544.41,
+    "y": -415.02
+  },
+  {
+    "poi_id": 13008,
+    "title": "RPG",
+    "description": "Powerful anti-vehicle weapon, found on the rooftop.\n\n**Features:**\n\n- Fires slowly\n- Effective against tanks\n\n**Upgrades:**\n\n- Grip\n\n**Customization:** \n\n- Tinted (black)\n- Army\n- LSPD",
+    "x": 2541.21,
+    "y": -438.28
+  },
+  {
+    "poi_id": 14010,
+    "title": "NOOSE HQ",
+    "description": "- Spawns weapons and a Buzzard Attack Chopper on roof\r\n- Occasional resistance to entry",
+    "x": 2513.35,
+    "y": -384.83
+  }
+]

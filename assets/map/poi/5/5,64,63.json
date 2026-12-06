@@ -1,0 +1,44 @@
+[
+  {
+    "poi_id": 13077,
+    "title": "ATM",
+    "description": "",
+    "x": -51.73,
+    "y": -88.06
+  },
+  {
+    "poi_id": 12640,
+    "title": "Barber",
+    "description": "",
+    "x": -46.62,
+    "y": -158.56
+  },
+  {
+    "poi_id": 14114,
+    "title": "Rockford Plaza",
+    "description": "Shopping Center in Burton. Includes Eating Establishments: \n- Bite!\n- Café Austère\n- Les Bianco\n- Viendemorte\n- Vinewood Café. \n\nAlso includes shops: \n- Bull Emic\n- Croq-a-Hoop\n- Derriere\n- DidierSachs\n- Fuque\n- Guido Zenitalia\n- Gutter&Blood\n- Lézard\n- MyMy\n- Ranch\n- Tim Vapid\n- White Widow\n- Val-de-Grâce. \n\nBased on the real-life shopping centre Beverly Center at 8500 Beverly Blvd, Los Angeles CA 90048.",
+    "x": -185.93,
+    "y": -229.06
+  },
+  {
+    "poi_id": 471266,
+    "title": "The Bus Assassination",
+    "description": "**Gold Medal Requirements:**\n- Hit and Run - Kill the target using the bus\n\n**Next Mission:** [The Construction Assassination](https://gta-5-map.com?locationIds=471267)",
+    "x": -23.44,
+    "y": -103.13
+  },
+  {
+    "poi_id": 13357,
+    "title": "Spaceship Part",
+    "description": "In the middle of the West side grassy area next to upper parking driveway, middle level of the Rockford Plaza.\n\n**Recommended Vehicle:** Car, Helicopter",
+    "x": -214.93,
+    "y": -238.15
+  },
+  {
+    "poi_id": 13176,
+    "title": "Stunt Jump #10",
+    "description": "Jump from Occupation Avenue and land on San Vitus Boulevard without hitting anything.",
+    "x": -151.81,
+    "y": -200.63
+  }
+]

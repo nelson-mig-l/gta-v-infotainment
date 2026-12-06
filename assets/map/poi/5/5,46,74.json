@@ -1,0 +1,16 @@
+[
+  {
+    "poi_id": 13617,
+    "title": "Hitch Lift 3",
+    "description": "**Available to all characters.**\n\nA woman asks you to take her to her boyfriend in Vinewood Hills. This will lead to a fight with her boyfriend and a guard, but you get 5 points added to your driving ability.\n\nIf you're playing as Trevor, you can deliver her to the Altruist Camp instead for a cash reward.",
+    "x": 2784.02,
+    "y": 4406.57
+  },
+  {
+    "poi_id": 13959,
+    "title": "Police Motorbike",
+    "description": "A police motorbike will be spawn until 11:00 / 20:00 .",
+    "x": 2786.16,
+    "y": 4440.11
+  }
+]

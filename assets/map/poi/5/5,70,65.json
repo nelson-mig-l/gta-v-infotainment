@@ -1,0 +1,58 @@
+[
+  {
+    "poi_id": 12666,
+    "title": "Davis Sheriff's Station",
+    "description": "",
+    "x": 378.72,
+    "y": -1604.91
+  },
+  {
+    "poi_id": 471607,
+    "title": "Fire Truck",
+    "description": "**Prerequisite:** Choose the Covert Setup approach to The Bureau Raid at the end of [Architect's Plans](https://gta-5-map.com?locationIds=471606).\n\n**Gold Medal Requirements:**\n- What is your Emergency? - Call 911 to contact the fire department\n- Not a Scratch - Deliver the Fire Truck with no damage\n\n**Next Mission:** [The Bureau Raid](https://gta-5-map.com?locationIds=471608)",
+    "x": 263.71,
+    "y": -1644.85
+  },
+  {
+    "poi_id": 12665,
+    "title": "Property: Towing Impound",
+    "description": "- Cost: $150,000\n- Characters: Franklin\n- Income: $500 / towed car\n\nThis property allows Franklin to tow cars for profit using the Tow Truck that spawns after purchase.",
+    "x": 417.38,
+    "y": -1661.76
+  },
+  {
+    "poi_id": 13179,
+    "title": "Stunt Jump #17",
+    "description": "Use the wooden ramp on a garage's rooftop to jump over the impound lot, landing on Innocence Boulevard.",
+    "x": 391.8,
+    "y": -1644.7
+  },
+  {
+    "poi_id": 13803,
+    "title": "Body Armor",
+    "description": "In the car park behind [Davis Sheriff's Station](https://gta-5-map.com?locationIds=12666). Easiest access is through the tow truck yard behind the station.",
+    "x": 394.0,
+    "y": -1610.24
+  },
+  {
+    "poi_id": 13293,
+    "title": "Sheriff's Helicopter (Maverick)",
+    "description": "Climb the Electrical Box In the back of the building, then the horizontal ventilation shafts on the side",
+    "x": 369.05,
+    "y": -1584.72
+  },
+  {
+    "poi_id": 14015,
+    "title": "Buzzard Attack Chopper",
+    "description": "-Police station with Buzzard Chopper on the roof\r\n- Also an impound lot\r\n-Possible police resistance ",
+    "x": 345.17,
+    "y": -1616.28
+  },
+  {
+    "poi_id": 13876,
+    "title": "Impound Lot",
+    "description": "Any cars seized by the police in story mode and GTA Online will be sent here.",
+    "x": 423.07,
+    "y": -1650.96
+  }
+]

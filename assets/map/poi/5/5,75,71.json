@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 12763,
+    "title": "Nuclear Waste",
+    "description": "140ft",
+    "x": 1942.45,
+    "y": -3058.1
+  },
+  {
+    "poi_id": 13597,
+    "title": "Submarine Part #26",
+    "description": "",
+    "x": 1810.52,
+    "y": -2976.8
+  },
+  {
+    "poi_id": 13245,
+    "title": "Lots of Weapons",
+    "description": "Grenades, a pump-action shotgun and a grenade launcher, on sea floor and in plane fuselage. All in same general area.",
+    "x": 1811.09,
+    "y": -2959.17
+  },
+  {
+    "poi_id": 13712,
+    "title": "Crashed Airplane",
+    "description": "Underwater.",
+    "x": 1801.99,
+    "y": -2996.7
+  }
+]

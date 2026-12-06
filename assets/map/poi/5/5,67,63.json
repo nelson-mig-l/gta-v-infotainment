@@ -1,0 +1,128 @@
+[
+  {
+    "poi_id": 14346,
+    "title": "ATM",
+    "description": "",
+    "x": -201.85,
+    "y": -857.28
+  },
+  {
+    "poi_id": 595895,
+    "title": "ATM",
+    "description": "",
+    "x": -0.19,
+    "y": -911.7
+  },
+  {
+    "poi_id": 12950,
+    "title": "Maze Bank Tower",
+    "description": "The tallest tower in the game that is the replica of the U.S. Bank Tower in Los Angeles. Tallest tower/building west of the Mississippi. Building info:\n[Wikipedia](http://en.wikipedia.org/wiki/U.S._Bank_Tower_%28Los_Angeles%29)\n\nNote: On top of this tower, you can find [Epsilon Tract #9](https://gta-5-map.com?locationIds=13142).",
+    "x": -70.5,
+    "y": -831.27
+  },
+  {
+    "poi_id": 12960,
+    "title": "Union Depository",
+    "description": "Union Depository Bank",
+    "x": -14.77,
+    "y": -797.02
+  },
+  {
+    "poi_id": 13331,
+    "title": "GO Postal",
+    "description": "",
+    "x": -253.03,
+    "y": -827.29
+  },
+  {
+    "poi_id": 13548,
+    "title": "Post-Op Couriers",
+    "description": "Corporate building for PostOp... Those of you interested in snuffing stocks",
+    "x": -215.5,
+    "y": -900.76
+  },
+  {
+    "poi_id": 13863,
+    "title": "Union Depository",
+    "description": "",
+    "x": -103.48,
+    "y": -968.72
+  },
+  {
+    "poi_id": 14141,
+    "title": "Hideout",
+    "description": "Subway Station with tunnel/bridge for hiding from the police.\nProtect yourself here in the dark!\n\n",
+    "x": -189.91,
+    "y": -998.85
+  },
+  {
+    "poi_id": 13330,
+    "title": "Cafe Redemption",
+    "description": "",
+    "x": -229.15,
+    "y": -769.29
+  },
+  {
+    "poi_id": 12656,
+    "title": "What Goes Up...",
+    "description": "The parachute is found at the top of the yellow crane.",
+    "x": -151.24,
+    "y": -970.42
+  },
+  {
+    "poi_id": 14032,
+    "title": "Bank Bailout",
+    "description": "The parachute is just outside the Maze Bank building. A helicopter will take you to the top.",
+    "x": -79.6,
+    "y": -873.77
+  },
+  {
+    "poi_id": 471606,
+    "title": "Architect's Plans",
+    "description": "**Gold Medal Requirements:**\n- Quick Getaway - Leave the construction site within 45 seconds\n\n**Next Mission:**\n- [Fire Truck](https://gta-5-map.com?locationIds=471607) (Fire Crew)\n- [The Bureau Raid](https://gta-5-map.com?locationIds=471608) (Rooftop)",
+    "x": -83.86,
+    "y": -1021.59
+  },
+  {
+    "poi_id": 13686,
+    "title": "ATM Robbery",
+    "description": "**Available to all characters.**\n\nKill the thief and return their victim's money, or keep it for yourself.",
+    "x": -94.95,
+    "y": -811.66
+  },
+  {
+    "poi_id": 13377,
+    "title": "Dom (3) - Targeted Risk",
+    "description": "**Character:** Franklin\n\n**Gold Medal Requirements:**\n- Dare Devil - Fall for 8 seconds before opening the parachute\r\n- Bullseye - Land perfectly on the back of the truck",
+    "x": -58.27,
+    "y": -825.52
+  },
+  {
+    "poi_id": 13142,
+    "title": "Epsilon Tract #9",
+    "description": "On top of the Maze Bank Tower.",
+    "x": -42.07,
+    "y": -863.54
+  },
+  {
+    "poi_id": 13169,
+    "title": "Knife Flight #14",
+    "description": "",
+    "x": -209.24,
+    "y": -813.51
+  },
+  {
+    "poi_id": 12832,
+    "title": "Letter Scrap",
+    "description": "You go to the exact Parachuting position and the \"Letter Scrap\" is on the highest place on the yellow crane.",
+    "x": -138.63,
+    "y": -987.75
+  },
+  {
+    "poi_id": 13854,
+    "title": "Railway Station",
+    "description": "Pillbox South Railway Station; Street Level",
+    "x": -206.97,
+    "y": -1011.36
+  }
+]

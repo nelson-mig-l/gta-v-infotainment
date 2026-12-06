@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 12679,
+    "title": "Lookout Point",
+    "description": "",
+    "x": -3291.21,
+    "y": 987.58
+  },
+  {
+    "poi_id": 12781,
+    "title": "24/7 Supermarket",
+    "description": "- **Average Take:** $1100\r\n- **Cash Registers:** 2\r\n\r\nPolice arrive quickly and you have no time for the clerk's attitude. Grab the money and run for the beach.",
+    "x": -3266.19,
+    "y": 996.68
+  },
+  {
+    "poi_id": 13133,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": -3095.03,
+    "y": 775.52
+  },
+  {
+    "poi_id": 13678,
+    "title": "Chumash Beach ",
+    "description": "",
+    "x": -3286.38,
+    "y": 976.21
+  }
+]

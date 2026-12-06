@@ -1,0 +1,44 @@
+[
+  {
+    "poi_id": 1043005,
+    "title": "Floyd's Apartment",
+    "description": "Trevor's safehouse; unlocked after [Friends Reunited](https://gta-5-map.com?locationIds=13985) and is unavailable after [Hang Ten](https://gta-5-map.com?locationIds=471592)",
+    "x": -1155.33,
+    "y": -1523.47
+  },
+  {
+    "poi_id": 12614,
+    "title": "The Pit: Tattoo Parlor",
+    "description": "",
+    "x": -1153.17,
+    "y": -1417.29
+  },
+  {
+    "poi_id": 13988,
+    "title": "Scouting the Port",
+    "description": "**Gold Medal Requirements:**\n- Time - Complete within 20:00\n- Employee of the Month - Complete without damaging the containers\n- Perfect Surveillance - Snap all 3 photographs of the boat as instructed\n- An Honest Day's Work - Complete without causing a disturbance at the docks\n\n**Next Mission:** [Minisub](https://gta-5-map.com?locationIds=85170)",
+    "x": -1132.13,
+    "y": -1520.19
+  },
+  {
+    "poi_id": 85165,
+    "title": "The Merryweather Heist",
+    "description": "**Gold Medal Requirements:** (Freighter)\n- Headshots - Kill 12 enemies with a headshot\r\n- Accuracy - Finish with a shooting accuracy of at least 80%\r\n- Ninja - Kill 12 enemies using stealth attacks\r\n- Container Hunter - Find the container within 60 seconds\r\n- No Alarms - Get to the ship interior without being detected\n\n**Gold Medal Requirements:** (Offshore)\r\n- Salvager - Find the container within 2:00\r\n- Time - Complete within 14:30\r\n- Show no Mercenary - Eliminate all pursuing Merryweather enemies.\r\n- Weathering the Storm - Escape the pursuing Merryweather enemies in less than 4 minutes.\n\n**Next Mission:** [Hood Safari](https://gta-5-map.com?locationIds=14145)",
+    "x": -1096.94,
+    "y": -1521.47
+  },
+  {
+    "poi_id": 471592,
+    "title": "Hang Ten",
+    "description": "**Gold Medal Requirements:**\n- Time - Complete within 4:00\n\n**Next Mission:** [Deep Inside](https://gta-5-map.com?locationIds=469958)\n\n_Note: Floyd's Apartment will no longer serve as a safehouse after this mission. Trevor's new home is the [Vanilla Unicorn Strip Club](https://gta-5-map.com?locationIds=14018)._",
+    "x": -1057.14,
+    "y": -1522.89
+  },
+  {
+    "poi_id": 13715,
+    "title": "Pizza Location Area ",
+    "description": "",
+    "x": -1204.91,
+    "y": -1439.46
+  }
+]

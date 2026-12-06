@@ -1,0 +1,51 @@
+[
+  {
+    "poi_id": 14362,
+    "title": "Hunting",
+    "description": "Exclusive to Trevor.",
+    "x": -1732.03,
+    "y": 4703.33
+  },
+  {
+    "poi_id": 13627,
+    "title": "Deal Gone Wrong",
+    "description": "**Available to all characters.**\n\nWhen you get to this location, you'll see trucks and corpses on the ground. Follow the dots on the map and find the dying victim and the briefcase next to him containing $25,000. \n\n**Note:** You'll be attacked by a gang when trying to leave.",
+    "x": -1588.17,
+    "y": 4770.41
+  },
+  {
+    "poi_id": 12865,
+    "title": "Spaceship Part",
+    "description": "On the underside of the bridge.\n\nThe part is just north of the center of the southernmost arch on the sea side of the bridge. if you are _very_ careful you can land a helicopter on the underside of the bridge beside the part. Otherwise you'll need to use a parachute.",
+    "x": -1944.7,
+    "y": 4630.56
+  },
+  {
+    "poi_id": 13086,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": -1877.03,
+    "y": 4688.55
+  },
+  {
+    "poi_id": 13788,
+    "title": "Scorcher Bike",
+    "description": "",
+    "x": -1747.86,
+    "y": 4990.36
+  },
+  {
+    "poi_id": 13996,
+    "title": "BF Surfer Van",
+    "description": "",
+    "x": -1745.68,
+    "y": 4896.61
+  },
+  {
+    "poi_id": 14156,
+    "title": "Sandking SWB",
+    "description": "Two door version of the sandking XL\r\nCan be found at the end of the trail just to the right",
+    "x": -1835.42,
+    "y": 4846.02
+  }
+]

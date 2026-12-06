@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 13649,
+    "title": "Cargo Bob",
+    "description": "Possible Cargobob spawn location",
+    "x": 490.74,
+    "y": -3360.89
+  },
+  {
+    "poi_id": 13873,
+    "title": "Helicopter Pad",
+    "description": "",
+    "x": 489.03,
+    "y": -3362.84
+  },
+  {
+    "poi_id": 14007,
+    "title": "Southern Airport(very small)",
+    "description": "A small patch of land where some air vehicles spawn. It mainly goes unnoticed and is far away from where players online usually roam due to it being much to the south west.The perfect place to go for a quick getaway.",
+    "x": 496.99,
+    "y": -3367.39
+  }
+]

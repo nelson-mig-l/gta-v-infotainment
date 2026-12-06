@@ -1,0 +1,114 @@
+[
+  {
+    "poi_id": 12866,
+    "title": "PostOp Building #1",
+    "description": "Company Building Of PostOp, the second one is in Paleto Bay.",
+    "x": -443.22,
+    "y": -2839.13
+  },
+  {
+    "poi_id": 12906,
+    "title": "Hidden Package #8",
+    "description": "Hidden Package Briefcase $11,000.\nThe case is located inside a wrecked tanker ship just south of the LS Docks. Swim inside the wreckage to find the case sitting on the ocean floor.\n\n**Bug:** Recently, hidden packages haven't been appearing properly. If you don't see it, quick save and re-load the game and it will be there.\n\n**Tip**: Best way to collect packages is with the Nagasaki Dinghy, which has scuba equipment. Simply search for \"Dinghy\" using the search feature.",
+    "x": -88.13,
+    "y": -2847.74
+  },
+  {
+    "poi_id": 13046,
+    "title": "Letter Scrap",
+    "description": "Located on the front, upper deck of the *Olifantus* tug boat in dry dock, nea the Southeast corner of the Dock End Freight warehouse, at the Port of South Los Santos.",
+    "x": -77.89,
+    "y": -2735.17
+  },
+  {
+    "poi_id": 12926,
+    "title": "Armor",
+    "description": "",
+    "x": -154.09,
+    "y": -2872.18
+  },
+  {
+    "poi_id": 12927,
+    "title": "Health Pack",
+    "description": "",
+    "x": -200.71,
+    "y": -2880.14
+  },
+  {
+    "poi_id": 13784,
+    "title": "Health Pack",
+    "description": "In the back end of sunken boat.",
+    "x": -277.83,
+    "y": -2915.75
+  },
+  {
+    "poi_id": 12800,
+    "title": "Several Nagasaki Dinghies",
+    "description": "Speed boat; dive equipment. Take to sunken plane. Dive down $12,000 cash. Swim to dinghy, save on cell quick save. Load the save. Dive down again for another re-spawned $12,000 cash. ",
+    "x": -22.66,
+    "y": -2753.38
+  },
+  {
+    "poi_id": 13428,
+    "title": "Commercial: Maibatsu Mule",
+    "description": "",
+    "x": -263.48,
+    "y": -2618.83
+  },
+  {
+    "poi_id": 13704,
+    "title": "Nagasaki dinghy",
+    "description": "This is were the Nagasaki Dinghy is found with scuba equipment",
+    "x": -65.81,
+    "y": -2785.71
+  },
+  {
+    "poi_id": 13808,
+    "title": "Docktug [online]",
+    "description": "",
+    "x": -92.32,
+    "y": -2615.77
+  },
+  {
+    "poi_id": 13304,
+    "title": "Sawed-Off Shotgun",
+    "description": "On the seabed.\n\nVery powerful Shotgun variant with low range, fire-rate and accuracy.\r\n\r\n**Features:**\r\n\r\n- Can be used in vehicle combat\r\n\r\n**Upgrades:**\r\n\r\n- None.\r\n\r\n**Customization:** \r\n\r\n- Tinted (black)\r\n- Army\r\n- LSPD",
+    "x": -114.09,
+    "y": -2863.3
+  },
+  {
+    "poi_id": 13305,
+    "title": "Hand Grenade",
+    "description": "",
+    "x": -225.54,
+    "y": -2826.91
+  },
+  {
+    "poi_id": 13307,
+    "title": "Pistol",
+    "description": "Very close to the body armor on the seabed.",
+    "x": -165.26,
+    "y": -2876.94
+  },
+  {
+    "poi_id": 13785,
+    "title": "RPG",
+    "description": "Under boat on far side",
+    "x": -157.31,
+    "y": -2893.49
+  },
+  {
+    "poi_id": 13493,
+    "title": "Elysian Island",
+    "description": "",
+    "x": -98.93,
+    "y": -2580.52
+  },
+  {
+    "poi_id": 13567,
+    "title": "PostOP Warehouse",
+    "description": "",
+    "x": -462.85,
+    "y": -2855.7
+  }
+]

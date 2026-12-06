@@ -1,0 +1,79 @@
+[
+  {
+    "poi_id": 14347,
+    "title": "ATM",
+    "description": " ",
+    "x": 301.95,
+    "y": -897.08
+  },
+  {
+    "poi_id": 12660,
+    "title": "Ten Cent Theater",
+    "description": "Can be purchased as [Michael](https://gta-5-map.com?locationIds=12659)",
+    "x": 387.82,
+    "y": -797.59
+  },
+  {
+    "poi_id": 12658,
+    "title": "Binco Clothing",
+    "description": "",
+    "x": 437.85,
+    "y": -797.59
+  },
+  {
+    "poi_id": 12657,
+    "title": "Mission Row Police Department",
+    "description": "Home of the **impound lot** in story mode.",
+    "x": 481.07,
+    "y": -984.07
+  },
+  {
+    "poi_id": 471610,
+    "title": "Stingers",
+    "description": "**Prerequisite:** Choose the Subtle Approach to The Big Score.\n\n**Gold Medal Requirements:**\n- Escapee - Steal the Police Transporter and escape within 2:00\r\n- Not a Scratch - Deliver the Police Transporter with no damage\n\n**Next Mission:** [Gauntlet 1](https://gta-5-map.com?locationIds=13174)",
+    "x": 464.15,
+    "y": -941.14
+  },
+  {
+    "poi_id": 309680,
+    "title": "Chase Thieves City 2",
+    "description": "**Available to all characters.**\n\nKill the thieves and return their victim's money, or keep it for yourself.",
+    "x": 458.04,
+    "y": -803.27
+  },
+  {
+    "poi_id": 12962,
+    "title": "Body Armor",
+    "description": "Inside the police impound, at the back, by the doors",
+    "x": 446.95,
+    "y": -989.75
+  },
+  {
+    "poi_id": 12822,
+    "title": "Helicopter",
+    "description": "There is a police Helicopter on the roof sometimes. When entering, you also get a sniper rifle.\n\nYou will also get a 3 star wanted level",
+    "x": 444.11,
+    "y": -977.53
+  },
+  {
+    "poi_id": 13918,
+    "title": "Police Car Spawn(City)",
+    "description": "",
+    "x": 471.69,
+    "y": -993.16
+  },
+  {
+    "poi_id": 13919,
+    "title": "Helicopter: Police Maverick",
+    "description": "",
+    "x": 471.69,
+    "y": -1005.67
+  },
+  {
+    "poi_id": 13882,
+    "title": "Simmet Alley",
+    "description": "Unusual location",
+    "x": 470.27,
+    "y": -773.71
+  }
+]

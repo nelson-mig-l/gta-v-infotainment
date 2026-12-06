@@ -1,0 +1,37 @@
+[
+  {
+    "poi_id": 14115,
+    "title": "The Generic Hotel",
+    "description": "The Generic Hotel. Based on real-life The Standard at 8300 Sunset Blvd, West Hollywood CA 90069.",
+    "x": -485.03,
+    "y": 191.08
+  },
+  {
+    "poi_id": 14119,
+    "title": "Pegasus Concierge",
+    "description": "Pegasus Concierge Hotel. Based on real-life Sunset Tower Hotel at 8358 Sunset Blvd, Los Angeles, CA 90069.",
+    "x": -320.7,
+    "y": 178.58
+  },
+  {
+    "poi_id": 471182,
+    "title": "Beverly (6) - Reality Check",
+    "description": "**Character:** Franklin\n\n**Gold Medal Requirements:**\n- Explosive Action! - Kill Beverly and his crew with one shot",
+    "x": -484.32,
+    "y": 240.4
+  },
+  {
+    "poi_id": 13036,
+    "title": "Letter Scrap",
+    "description": "Next to the outdoor grill, just behind the Northern building of the apartment complex.",
+    "x": -350.83,
+    "y": 54.07
+  },
+  {
+    "poi_id": 13608,
+    "title": "Vapid Radius",
+    "description": "Spawn Area Vapid Radius",
+    "x": -508.34,
+    "y": 16.55
+  }
+]

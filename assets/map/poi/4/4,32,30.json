@@ -1,0 +1,156 @@
+[
+  {
+    "poi_id": 12919,
+    "title": "ATM",
+    "description": "",
+    "x": -718.74,
+    "y": -401.89
+  },
+  {
+    "poi_id": 12635,
+    "title": "Barber",
+    "description": "",
+    "x": -819.95,
+    "y": -165.38
+  },
+  {
+    "poi_id": 14085,
+    "title": "Rockford Hills City Hall",
+    "description": "Rockford Hills City Hall. Based on real-life Beverly Hills City Hall at 455 N Rexford Dr, Beverly Hills, CA 90210.",
+    "x": -530.52,
+    "y": -226.22
+  },
+  {
+    "poi_id": 12636,
+    "title": "Ponsonbys",
+    "description": "",
+    "x": -692.58,
+    "y": -181.3
+  },
+  {
+    "poi_id": 13309,
+    "title": "Fire Department Headquarters",
+    "description": "",
+    "x": -643.11,
+    "y": -107.96
+  },
+  {
+    "poi_id": 471209,
+    "title": "Portola Trinity Medical Center",
+    "description": "",
+    "x": -877.03,
+    "y": -298.28
+  },
+  {
+    "poi_id": 12637,
+    "title": "Rockford Hills Police Station",
+    "description": "",
+    "x": -565.21,
+    "y": -110.8
+  },
+  {
+    "poi_id": 13081,
+    "title": "Gauntlet 3",
+    "description": "**Prerequisite:** Choose the Subtle Approach to The Big Score.\n\n**Gold Medal Requirements:**\n- Mapped - Deliver the Gauntlet pictured in the email\n- Not a Scratch - Deliver the Gauntlet with no damage\n- Pimped Out - Spend $17000 modifying the Gauntlet\n\n**Next Mission:** [The Big Score](https://gta-5-map.com?locationIds=471611)",
+    "x": -645.38,
+    "y": -271.13
+  },
+  {
+    "poi_id": 469953,
+    "title": "Meltdown",
+    "description": "**Gold Medal Requirements:**\n- Time - Complete within 6:30\n- Pedal to the Metal - Reach top speed in any vehicle\n- Tier One Operator - Kill 12 enemies with a headshot\n- Headshot Rescue - Rescue Amanda and Tracey with a headshot\n\n**Next Mission:** \n- [Stingers](https://gta-5-map.com?locationIds=471610) (Subtle Approach)\n- [Driller](https://gta-5-map.com?locationIds=469927) (Obvious Approach)",
+    "x": -714.15,
+    "y": -160.33
+  },
+  {
+    "poi_id": 471173,
+    "title": "Shop Robbery 1",
+    "description": "**Available to all characters.**\r\n\r\nKill the thieves and return their ill gotten gains or keep them for yourself.",
+    "x": -835.87,
+    "y": -181.3
+  },
+  {
+    "poi_id": 471233,
+    "title": "Nigel (4) - Vinewood Souvenirs - Kerry",
+    "description": "**Character:** Trevor\n\n**Gold Medal Requirements:**\n- Hot on the Paws - Stay close to Dexie throughout chase.",
+    "x": -617.23,
+    "y": -246.97
+  },
+  {
+    "poi_id": 13160,
+    "title": "Knife Flight #5",
+    "description": "",
+    "x": -931.4,
+    "y": -420.08
+  },
+  {
+    "poi_id": 14332,
+    "title": "Mosaic",
+    "description": "On the edge of a stone bench that's near the fountain.",
+    "x": -1021.81,
+    "y": -168.23
+  },
+  {
+    "poi_id": 13279,
+    "title": "Real Estate - Lenny Avery #4",
+    "description": "",
+    "x": -829.05,
+    "y": -19.84
+  },
+  {
+    "poi_id": 13203,
+    "title": "Stunt Jump #47",
+    "description": "Jump through the center of the building",
+    "x": -621.5,
+    "y": -96.02
+  },
+  {
+    "poi_id": 13204,
+    "title": "Stunt Jump #48",
+    "description": "Jump over the entire parking lot and land on the sidewalk.\r\n\r\n- **Preferred Vehicle:** Bike",
+    "x": -750.01,
+    "y": -68.73
+  },
+  {
+    "poi_id": 13411,
+    "title": "Baygor",
+    "description": "On Portola Drive in Rockford Hills, near the Vangelico Jewelry Store, sharing information about Epsilon with passers-by.",
+    "x": -674.38,
+    "y": -223.09
+  },
+  {
+    "poi_id": 928715,
+    "title": "Jane",
+    "description": "In front of the fountain at the Rockford Hills City Hall, near Carcer Way in Rockford Hills.",
+    "x": -518.27,
+    "y": -241.12
+  },
+  {
+    "poi_id": 12889,
+    "title": "Enus Super Diamond",
+    "description": "The Enus Super Diamond car required for the Epsilon Program mission [Assuming the Truth](https://gta-5-map.com?locationIds=13403)\n\nLocated in a parking lot behind Leopold's.",
+    "x": -758.54,
+    "y": -434.58
+  },
+  {
+    "poi_id": 12940,
+    "title": "Super: Truffade Adder",
+    "description": "Occasionally parked on the southbound side of Portola Dr. It is arguably the fastest vehicle available, and can be used to sidestep the $1,000,000 price tag that normally accompanies this vehicle. \r\n\r\nNote: It is likely a homage to the Bugatti Veyron parked outside of House of Bijan in Beverly Hills, California.",
+    "x": -682.63,
+    "y": -274.29
+  },
+  {
+    "poi_id": 14188,
+    "title": "Lampadati Felon GT",
+    "description": "",
+    "x": -751.5,
+    "y": -244.98
+  },
+  {
+    "poi_id": 13851,
+    "title": "Portola Drive Railway Station",
+    "description": "Underground Railway Station",
+    "x": -828.48,
+    "y": -108.53
+  }
+]

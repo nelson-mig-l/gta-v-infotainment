@@ -1,0 +1,394 @@
+[
+  {
+    "poi_id": 13461,
+    "title": "ATM",
+    "description": "",
+    "x": -1108.25,
+    "y": -1691.32
+  },
+  {
+    "poi_id": 12611,
+    "title": "Los Santos Customs",
+    "description": "",
+    "x": -1148.62,
+    "y": -1999.47
+  },
+  {
+    "poi_id": 12616,
+    "title": "Barber",
+    "description": "",
+    "x": -1288.5,
+    "y": -1114.83
+  },
+  {
+    "poi_id": 14097,
+    "title": "Muscle Sands Gym",
+    "description": "",
+    "x": -1203.78,
+    "y": -1574.77
+  },
+  {
+    "poi_id": 14128,
+    "title": "The Venetian",
+    "description": "Luxury Hotel. Based on real-life hotel Shutters on the Beach at 1 Pico Blvd, Santa Monica, CA 90405.",
+    "x": -1329.44,
+    "y": -1069.06
+  },
+  {
+    "poi_id": 1043005,
+    "title": "Floyd's Apartment",
+    "description": "Trevor's safehouse; unlocked after [Friends Reunited](https://gta-5-map.com?locationIds=13985) and is unavailable after [Hang Ten](https://gta-5-map.com?locationIds=471592)",
+    "x": -1155.33,
+    "y": -1523.47
+  },
+  {
+    "poi_id": 12615,
+    "title": "Vespucci Movie Masks",
+    "description": "",
+    "x": -1331.72,
+    "y": -1272.88
+  },
+  {
+    "poi_id": 13295,
+    "title": "The Bean Machine",
+    "description": "",
+    "x": -1681.42,
+    "y": -1064.23
+  },
+  {
+    "poi_id": 13998,
+    "title": "Bean Machine",
+    "description": "*Coffee shop. Killing the people in front of it (who are enjoying their products) will lower the company's stock and increase the rival stock.*",
+    "x": -1292.48,
+    "y": -1151.21
+  },
+  {
+    "poi_id": 14042,
+    "title": "Cool Beans Coffe Shop",
+    "description": "Another location on Vespucci Canals/ Bay City Avenue. ",
+    "x": -1210.03,
+    "y": -1131.88
+  },
+  {
+    "poi_id": 14054,
+    "title": "Burger Shot",
+    "description": "",
+    "x": -1688.81,
+    "y": -1077.87
+  },
+  {
+    "poi_id": 14056,
+    "title": "Cluckin' Bell",
+    "description": "",
+    "x": -1694.79,
+    "y": -1109.09
+  },
+  {
+    "poi_id": 13720,
+    "title": "Del Pierro Park",
+    "description": "Del Pierro Park",
+    "x": -1836.37,
+    "y": -1206.65
+  },
+  {
+    "poi_id": 13821,
+    "title": "Boardwalk",
+    "description": "",
+    "x": -1649.01,
+    "y": -1085.26
+  },
+  {
+    "poi_id": 14088,
+    "title": "Vespucci Beach Police Station",
+    "description": "",
+    "x": -1322.62,
+    "y": -1523.33
+  },
+  {
+    "poi_id": 12614,
+    "title": "The Pit: Tattoo Parlor",
+    "description": "",
+    "x": -1153.17,
+    "y": -1417.29
+  },
+  {
+    "poi_id": 12617,
+    "title": "Vespucci Canals",
+    "description": "**Street Race**\n\n_Note: Only available between 20:00 and 05:00_",
+    "x": -1079.25,
+    "y": -1146.67
+  },
+  {
+    "poi_id": 12612,
+    "title": "Tennis Courts",
+    "description": "",
+    "x": -1167.95,
+    "y": -1662.9
+  },
+  {
+    "poi_id": 13796,
+    "title": "Masks",
+    "description": "**Gold Medal Requirements:**\n- Face Time - Purchase all masks within 20 seconds\n- Cliché - Purchase a white hockey mask for each character\n\n**Next Mission:** [Tow Truck](https://gta-5-map.com?locationIds=85168)",
+    "x": -1354.46,
+    "y": -1279.7
+  },
+  {
+    "poi_id": 13988,
+    "title": "Scouting the Port",
+    "description": "**Gold Medal Requirements:**\n- Time - Complete within 20:00\n- Employee of the Month - Complete without damaging the containers\n- Perfect Surveillance - Snap all 3 photographs of the boat as instructed\n- An Honest Day's Work - Complete without causing a disturbance at the docks\n\n**Next Mission:** [Minisub](https://gta-5-map.com?locationIds=85170)",
+    "x": -1132.13,
+    "y": -1520.19
+  },
+  {
+    "poi_id": 85165,
+    "title": "The Merryweather Heist",
+    "description": "**Gold Medal Requirements:** (Freighter)\n- Headshots - Kill 12 enemies with a headshot\r\n- Accuracy - Finish with a shooting accuracy of at least 80%\r\n- Ninja - Kill 12 enemies using stealth attacks\r\n- Container Hunter - Find the container within 60 seconds\r\n- No Alarms - Get to the ship interior without being detected\n\n**Gold Medal Requirements:** (Offshore)\r\n- Salvager - Find the container within 2:00\r\n- Time - Complete within 14:30\r\n- Show no Mercenary - Eliminate all pursuing Merryweather enemies.\r\n- Weathering the Storm - Escape the pursuing Merryweather enemies in less than 4 minutes.\n\n**Next Mission:** [Hood Safari](https://gta-5-map.com?locationIds=14145)",
+    "x": -1096.94,
+    "y": -1521.47
+  },
+  {
+    "poi_id": 471592,
+    "title": "Hang Ten",
+    "description": "**Gold Medal Requirements:**\n- Time - Complete within 4:00\n\n**Next Mission:** [Deep Inside](https://gta-5-map.com?locationIds=469958)\n\n_Note: Floyd's Apartment will no longer serve as a safehouse after this mission. Trevor's new home is the [Vanilla Unicorn Strip Club](https://gta-5-map.com?locationIds=14018)._",
+    "x": -1057.14,
+    "y": -1522.89
+  },
+  {
+    "poi_id": 13320,
+    "title": "Security Van 5",
+    "description": "**Available to all characters.**",
+    "x": -1024.09,
+    "y": -1093.79
+  },
+  {
+    "poi_id": 13031,
+    "title": "Letter Scrap",
+    "description": "On the upper balcony of the Pearls Seafood Restaurant, at the end of the Del Perro Pier.",
+    "x": -1827.56,
+    "y": -1198.97
+  },
+  {
+    "poi_id": 13032,
+    "title": "Letter Scrap",
+    "description": "In the skateboard park, close to the beach.",
+    "x": -1387.44,
+    "y": -1394.55
+  },
+  {
+    "poi_id": 13033,
+    "title": "Letter Scrap",
+    "description": "Directly under Palomino Avenue, in the Vepucci Canal tunnel (in the center on top of the concrete divider).",
+    "x": -1034.89,
+    "y": -1272.88
+  },
+  {
+    "poi_id": 14312,
+    "title": "Mosaic",
+    "description": "Side of last bench to the left on the lower pier",
+    "x": -1829.27,
+    "y": -1262.08
+  },
+  {
+    "poi_id": 14314,
+    "title": "Mosaic",
+    "description": "On the top-left corner of a rusty shipping container's back doors. You'll find the container behind the Los Santos Customs building, beneath a crane's claw.",
+    "x": -1169.09,
+    "y": -2040.41
+  },
+  {
+    "poi_id": 14328,
+    "title": "Mosaic",
+    "description": "This mosaic is located at the racquetball stalls in Vespucci Beach.",
+    "x": -1283.95,
+    "y": -1614.57
+  },
+  {
+    "poi_id": 12764,
+    "title": "Nuclear Waste",
+    "description": "Around 50-60ft deep, next to the pier's pillars.",
+    "x": -1821.87,
+    "y": -1313.82
+  },
+  {
+    "poi_id": 12765,
+    "title": "Nuclear Waste",
+    "description": "Found on the sea floor at a depth of around 105 ft.",
+    "x": -1969.72,
+    "y": -1144.39
+  },
+  {
+    "poi_id": 14272,
+    "title": "Peyote",
+    "description": "On the side of the bus, between the iron beams and the forklift.",
+    "x": -1164.54,
+    "y": -1996.63
+  },
+  {
+    "poi_id": 14273,
+    "title": "Peyote",
+    "description": "In the water. A tiny white capsule to the left of the nuclear waste.",
+    "x": -1845.19,
+    "y": -1261.51
+  },
+  {
+    "poi_id": 14286,
+    "title": "Peyote",
+    "description": "This peyote is in a plant pot on the roof - helicopter recommended.",
+    "x": -1341.95,
+    "y": -1060.82
+  },
+  {
+    "poi_id": 12613,
+    "title": "Property: Smoke on the Water",
+    "description": "- Cost: $204,000\r\n- Characters: Franklin\r\n- Income: $9,300 / week\r\n\r\nSmoke on the Water provides prescribed patients cannabis legally.\r\n\r\nOccasionally Franklin will be called and asked for help to retrieve shipments, recover stolen shipments, or evade police.",
+    "x": -1173.64,
+    "y": -1600.36
+  },
+  {
+    "poi_id": 928714,
+    "title": "Andy Moon",
+    "description": "In front of the Nut Buster restaurant",
+    "x": -1281.99,
+    "y": -1211.97
+  },
+  {
+    "poi_id": 13841,
+    "title": "Body Armor",
+    "description": "At the very end of the railed walkway",
+    "x": -1276.06,
+    "y": -1922.29
+  },
+  {
+    "poi_id": 13392,
+    "title": "Health Pack",
+    "description": "On the wall of the public bathrooms.",
+    "x": -1246.99,
+    "y": -1548.05
+  },
+  {
+    "poi_id": 1043002,
+    "title": "Health Pack",
+    "description": "",
+    "x": -1470.82,
+    "y": -1395.15
+  },
+  {
+    "poi_id": 12819,
+    "title": "Sandking XL",
+    "description": "",
+    "x": -1586.56,
+    "y": -1085.55
+  },
+  {
+    "poi_id": 12820,
+    "title": "Off-road: Sandking XL",
+    "description": "Located next to the pier, near a boat trailer and some banners.",
+    "x": -1586.56,
+    "y": -1085.55
+  },
+  {
+    "poi_id": 12944,
+    "title": "Super: Pegassi Infernus",
+    "description": "Occasionally spawns here.",
+    "x": -1349.55,
+    "y": -1502.18
+  },
+  {
+    "poi_id": 13346,
+    "title": "Jet Ski Spawn Point",
+    "description": "Water course with ramps laid out for jetski racing. May only spawn after [Daddy's Little Girl](https://gta-5-map.com?locationIds=13963).",
+    "x": -1668.56,
+    "y": -1239.91
+  },
+  {
+    "poi_id": 13400,
+    "title": "Lifeguard Truck",
+    "description": "Cool yellow lifeguard truck",
+    "x": -1169.09,
+    "y": -1756.71
+  },
+  {
+    "poi_id": 13419,
+    "title": "Albany Washington",
+    "description": "",
+    "x": -1129.16,
+    "y": -1993.35
+  },
+  {
+    "poi_id": 13421,
+    "title": "Dashhound",
+    "description": "",
+    "x": -1058.65,
+    "y": -2043.38
+  },
+  {
+    "poi_id": 13755,
+    "title": "BMX",
+    "description": "",
+    "x": -1187.49,
+    "y": -1667.01
+  },
+  {
+    "poi_id": 14112,
+    "title": "Utility Towtruck",
+    "description": "Large version outside Los Santos Customs.",
+    "x": -1150.42,
+    "y": -1971.71
+  },
+  {
+    "poi_id": 30493,
+    "title": "Showroom",
+    "description": "",
+    "x": -1167.6,
+    "y": -1739.44
+  },
+  {
+    "poi_id": 12814,
+    "title": "Ferris Wheel",
+    "description": "",
+    "x": -1639.91,
+    "y": -1096.64
+  },
+  {
+    "poi_id": 12827,
+    "title": "Skate Park",
+    "description": "",
+    "x": -1377.08,
+    "y": -1390.0
+  },
+  {
+    "poi_id": 13490,
+    "title": "Del Perro's Amusement Park",
+    "description": "",
+    "x": -1711.56,
+    "y": -1087.54
+  },
+  {
+    "poi_id": 13500,
+    "title": "Vespucci Beach",
+    "description": "",
+    "x": -1372.66,
+    "y": -1581.6
+  },
+  {
+    "poi_id": 13715,
+    "title": "Pizza Location Area ",
+    "description": "",
+    "x": -1204.91,
+    "y": -1439.46
+  },
+  {
+    "poi_id": 13797,
+    "title": "Beach Patrol Base",
+    "description": "",
+    "x": -1196.38,
+    "y": -1789.11
+  },
+  {
+    "poi_id": 13798,
+    "title": "Lifeguard Tower",
+    "description": "",
+    "x": -1431.79,
+    "y": -1507.12
+  }
+]

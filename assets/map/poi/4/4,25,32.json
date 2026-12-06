@@ -1,0 +1,51 @@
+[
+  {
+    "poi_id": 13366,
+    "title": "Minute Men (1) - The Civil Border Patrol",
+    "description": "**Character:** Trevor\n\n**Gold Medal Requirements:**\n- Mariachi My Ride - Steal the band's Tornado after stunning them\r\n- Stop the Music - Stop the band within 40 seconds",
+    "x": 307.07,
+    "y": 3425.28
+  },
+  {
+    "poi_id": 14303,
+    "title": "Mosaic",
+    "description": "Back of the building",
+    "x": 365.07,
+    "y": 3437.86
+  },
+  {
+    "poi_id": 12948,
+    "title": "Spaceship Part",
+    "description": "On a flat area between the little cliffs by the river",
+    "x": 80.76,
+    "y": 3310.92
+  },
+  {
+    "poi_id": 13093,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 142.17,
+    "y": 3440.13
+  },
+  {
+    "poi_id": 13094,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 133.07,
+    "y": 3387.83
+  },
+  {
+    "poi_id": 13729,
+    "title": "Karin Rebel",
+    "description": "",
+    "x": 266.06,
+    "y": 3109.33
+  },
+  {
+    "poi_id": 12999,
+    "title": "Pistol",
+    "description": "Inside a small room. Standard .45 caliber Pistol.\n\n**Features:**\n\n- Clip (12 bullets)\n\n**Upgrades:**\n\n\n\n- Clip (16 bullets) - $387\n- Flashlight\n- Suppressor\n\n**Customization:**\n\n\n\n- Tinted (black)\n- Army\n- LSPD",
+    "x": 191.07,
+    "y": 3165.55
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "poi_id": 13915,
+    "title": "Power Station",
+    "description": "",
+    "x": 2778.33,
+    "y": 1574.29
+  },
+  {
+    "poi_id": 12705,
+    "title": "Turbine Terror",
+    "description": "",
+    "x": 2443.98,
+    "y": 1506.07
+  },
+  {
+    "poi_id": 13103,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 2373.96,
+    "y": 1182.01
+  },
+  {
+    "poi_id": 13104,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": 2301.17,
+    "y": 1150.18
+  },
+  {
+    "poi_id": 13507,
+    "title": "Body Armor",
+    "description": "Inside the signal box (a small tower between railways).",
+    "x": 2637.31,
+    "y": 1715.28
+  },
+  {
+    "poi_id": 14028,
+    "title": "Duneloader (Online)",
+    "description": "",
+    "x": 2564.52,
+    "y": 2032.51
+  },
+  {
+    "poi_id": 13007,
+    "title": "Sniper Rifle",
+    "description": "Powerful long-range weapon found on top of the left tower.\r\n\r\n**Features:** \r\n\r\n- One clip\r\n- Built-in scope\r\n\r\n**Upgrades:** \r\n\r\n- Scope\r\n- Suppressor\r\n\r\n**Customization:** \r\n\r\n- Tinted (black)\r\n- Army\r\n- LSPD",
+    "x": 2761.13,
+    "y": 1601.01
+  },
+  {
+    "poi_id": 13774,
+    "title": "Hidden Ladder",
+    "description": "A hidden ladder you can climb. By the Palmer-Taylor Power Station",
+    "x": 2832.81,
+    "y": 1602.01
+  }
+]

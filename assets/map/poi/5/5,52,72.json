@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 12971,
+    "title": "Emergency: FIB",
+    "description": "At some point, there may be FIB agents here inspecting the radar installation. Along with several agents, there will be two FIB vehicles: FIB Buffalo & FIB Granger.\r\n\r\nNote: There is not always an FIB Buffalo and FIB Granger; occasionally two of one vehicle may spawn instead. Ironically, these vehicles may be stolen with minimal police intervention.",
+    "x": 2095.07,
+    "y": 2944.8
+  },
+  {
+    "poi_id": 14077,
+    "title": "Unmarked 5-0",
+    "description": "10AM-1PM",
+    "x": 2078.92,
+    "y": 2964.86
+  },
+  {
+    "poi_id": 14029,
+    "title": "FIB Scientists & Vehicles",
+    "description": "In the PS3 & Xbox 360 versions of the game, a pair of scientists and FIB agents can be found here at around 10:00 AM in both story mode and online. Two FIB vehicles spawn next to them, either the FIB Buffalo or the FIB SUV.\n\nModern versions of the game have removed the agents entirely and replaced the FIB vehicles with generic counterparts - but the scientists remain, standing by a satellite roughly pointed in the direction of the spaceship above Fort Zancudo.",
+    "x": 2127.82,
+    "y": 2931.75
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "poi_id": 12688,
+    "title": "Carving the Mountain",
+    "description": "Parachuting",
+    "x": -1402.23,
+    "y": 4407.71
+  },
+  {
+    "poi_id": 12989,
+    "title": "Assault Rifle",
+    "description": "Lying in the grass. Reliable weapon with average range.\n\n**Features:**\n\n- Clip (30 rounds)\n\n**Upgrades:** \n\n- Clip (60 rounds).\n- Grip\n- Flashlight\n- Suppressor\n- Scope\n\n**Customization:** \n\n- Tinted (black)\n- Army\n- LSPD",
+    "x": -1360.72,
+    "y": 4458.88
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 12788,
+    "title": "Limited LTD Gasoline",
+    "description": "- Average Take: $500\r\n- Cash Registers: 2\r\n\r\nDon't shoot the second register before the clerk has finished bagging the first. The creek behind the store leads to a bridge.",
+    "x": 1719.54,
+    "y": 4951.19
+  },
+  {
+    "poi_id": 14296,
+    "title": "Mosaic",
+    "description": "On the backside of the small shack, just below the roof.",
+    "x": 1691.11,
+    "y": 5013.72
+  },
+  {
+    "poi_id": 12995,
+    "title": "Jerry Can",
+    "description": "Next to a pump at the gas station.\r\n\r\nCan of gasoline that can be used to leave a flammable trail. \r\n\r\n- Ignited by gunshot or Molotov Cocktail.\r\n- Will ignite other objects in its path.",
+    "x": 1731.48,
+    "y": 4968.81
+  },
+  {
+    "poi_id": 13941,
+    "title": "Grapeseed",
+    "description": "little town",
+    "x": 1697.37,
+    "y": 4883.75
+  }
+]

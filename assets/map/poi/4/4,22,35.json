@@ -1,0 +1,86 @@
+[
+  {
+    "poi_id": 12862,
+    "title": "Discount Store",
+    "description": "",
+    "x": 1701.35,
+    "y": 4815.8
+  },
+  {
+    "poi_id": 12788,
+    "title": "Limited LTD Gasoline",
+    "description": "- Average Take: $500\r\n- Cash Registers: 2\r\n\r\nDon't shoot the second register before the clerk has finished bagging the first. The creek behind the store leads to a bridge.",
+    "x": 1719.54,
+    "y": 4951.19
+  },
+  {
+    "poi_id": 13610,
+    "title": "Chase Thieves Country 1",
+    "description": "**Available to all characters.**\n\nChase and kill the 4 gangsters that are robbing the man. When you get the wallet back, **keep it** for $250, otherwise he'll only reward you with $25.",
+    "x": 1680.31,
+    "y": 4836.92
+  },
+  {
+    "poi_id": 13403,
+    "title": "Epsilon (3) - Assuming the Truth",
+    "description": "**Character:** Michael\n\r\n**Prerequisite:** Donate $5000 through the epsilonprogram.com website after the [Accepting the Truth](https://gta-5-map.com?locationIds=13402) mission.\n\nThe vehicles you need to find and deliver are listed below.\n- [Pegassi Vacca](https://gta-5-map.com?locationIds=12933)\n- [Benefactor Surano](https://gta-5-map.com?locationIds=12888)\n- [Declasse Tornado](https://gta-5-map.com?locationIds=13083)\n- [Enus Super Diamond](https://gta-5-map.com?locationIds=12889)\n- [Dinka Double-T](https://gta-5-map.com?locationIds=12891)\n \r\r\n**Gold Medal Requirements:**\r\n- None",
+    "x": 1785.01,
+    "y": 4740.78
+  },
+  {
+    "poi_id": 471185,
+    "title": "Epsilon (4) - Chasing the Truth",
+    "description": "**Character:** Michael\n\n**Gold Medal Requirements:**\n- Use the Force - Find the alien artifact without the detector\n\n_Note: Entering first person mode will automatically equip the detector, failing the gold medal requirement._",
+    "x": 1815.14,
+    "y": 4747.6
+  },
+  {
+    "poi_id": 13065,
+    "title": "Letter Scrap",
+    "description": "Under the crop sunshade, second closest to the mountain (next to Grapeseed Main Street), closer to the aqueduct side.",
+    "x": 1892.41,
+    "y": 5113.5
+  },
+  {
+    "poi_id": 14296,
+    "title": "Mosaic",
+    "description": "On the backside of the small shack, just below the roof.",
+    "x": 1691.11,
+    "y": 5013.72
+  },
+  {
+    "poi_id": 14297,
+    "title": "Mosaic",
+    "description": "Behind the supermarket",
+    "x": 1754.8,
+    "y": 4824.98
+  },
+  {
+    "poi_id": 13932,
+    "title": "Taco Van (Online)",
+    "description": "This car **ONLY** apperars at 13:00",
+    "x": 1920.27,
+    "y": 4739.71
+  },
+  {
+    "poi_id": 13949,
+    "title": "Combine harvester?",
+    "description": "",
+    "x": 2047.64,
+    "y": 4998.94
+  },
+  {
+    "poi_id": 12995,
+    "title": "Jerry Can",
+    "description": "Next to a pump at the gas station.\r\n\r\nCan of gasoline that can be used to leave a flammable trail. \r\n\r\n- Ignited by gunshot or Molotov Cocktail.\r\n- Will ignite other objects in its path.",
+    "x": 1731.48,
+    "y": 4968.81
+  },
+  {
+    "poi_id": 13941,
+    "title": "Grapeseed",
+    "description": "little town",
+    "x": 1697.37,
+    "y": 4883.75
+  }
+]

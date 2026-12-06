@@ -1,0 +1,30 @@
+[
+  {
+    "poi_id": 471178,
+    "title": "LSCM Tattoo: Tattoo Parlor",
+    "description": "",
+    "x": 784.69,
+    "y": -1869.63
+  },
+  {
+    "poi_id": 14322,
+    "title": "Mosaic",
+    "description": "On the edge of a room on the south-western corner of the factory's roof.",
+    "x": 772.21,
+    "y": -1867.0
+  },
+  {
+    "poi_id": 13655,
+    "title": "Health Pack",
+    "description": "On a high-up walkway.",
+    "x": 979.19,
+    "y": -1836.16
+  },
+  {
+    "poi_id": 471998,
+    "title": "Machine Gun",
+    "description": "On the ground in the parking lot, near a fence.",
+    "x": 980.61,
+    "y": -1857.19
+  }
+]

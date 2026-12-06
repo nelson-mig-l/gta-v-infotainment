@@ -1,0 +1,44 @@
+[
+  {
+    "poi_id": 12807,
+    "title": "Humane Labs and Research",
+    "description": "",
+    "x": 3512.07,
+    "y": 3731.59
+  },
+  {
+    "poi_id": 12702,
+    "title": "San Chianski Mountain Peak",
+    "description": "",
+    "x": 3312.84,
+    "y": 3187.72
+  },
+  {
+    "poi_id": 14298,
+    "title": "Mosaic",
+    "description": "On a column left of the gate, facing the hill.",
+    "x": 3435.66,
+    "y": 3801.7
+  },
+  {
+    "poi_id": 12756,
+    "title": "Nuclear Waste",
+    "description": "On a rock near some plants at a depth of around 30-40 ft.",
+    "x": 3870.1,
+    "y": 3732.34
+  },
+  {
+    "poi_id": 12757,
+    "title": "Nuclear Waste",
+    "description": "On a rock at a depth of around 60-70 ft.",
+    "x": 3921.27,
+    "y": 3827.85
+  },
+  {
+    "poi_id": 12758,
+    "title": "Nuclear Waste",
+    "description": "Around 115-120 ft.",
+    "x": 4086.17,
+    "y": 3821.03
+  }
+]

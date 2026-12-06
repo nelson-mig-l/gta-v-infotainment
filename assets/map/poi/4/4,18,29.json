@@ -1,0 +1,16 @@
+[
+  {
+    "poi_id": 12925,
+    "title": "Hidden Package #12",
+    "description": "Sunken Plane $12,000 that re-spawns. Once you get it, switch characters immediately and then switch back to the one underwater. If you do it right away you can keep getting the briefcase over and over.\r\n\r\n**Tip:** If you're running out of air, swap to another character and back again to get a full oxygen bar.\r\n\r\n**Bug:** Recently, hidden packages haven't been appearing properly. If you don't see it, quick save and re-load the game and it will be there.\r\n\r\n**Tip**: Best way to collect packages is with the Nagasaki Dinghy, which has scuba equipment. Simply search for \"Dinghy\" using the search feature.",
+    "x": -1067.87,
+    "y": 6733.94
+  },
+  {
+    "poi_id": 13231,
+    "title": "RPG",
+    "description": "RPG is near the crashed airplane plane tail section.",
+    "x": -1050.73,
+    "y": 6690.74
+  }
+]

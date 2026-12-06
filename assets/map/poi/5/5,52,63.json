@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 13097,
+    "title": "Under the Bridge",
+    "description": "",
+    "x": -160.34,
+    "y": 2878.45
+  },
+  {
+    "poi_id": 13019,
+    "title": "Utility: Towtruck",
+    "description": "Big Towtruck spawns here.",
+    "x": -20.38,
+    "y": 3054.46
+  },
+  {
+    "poi_id": 12998,
+    "title": "Sawed-Off Shotgun",
+    "description": "Next to a door on the front porch.\n\nVery powerful Shotgun variant with low range, fire-rate and accuracy.\r\n\r\n**Features:**\r\n\r\n- Can be used in vehicle combat\r\n\r\n**Upgrades:**\r\n\r\n- None.\r\n\r\n**Customization:** \r\n\r\n- Tinted (black)\r\n- Army\r\n- LSPD",
+    "x": -46.05,
+    "y": 2906.88
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "poi_id": 13328,
+    "title": "Bus Station",
+    "description": "",
+    "x": 437.29,
+    "y": -634.99
+  },
+  {
+    "poi_id": 14123,
+    "title": "Dashound Bus Center",
+    "description": "This is the Dashound Bus Center in Textile City. The number of buses are different.",
+    "x": 473.39,
+    "y": -626.83
+  },
+  {
+    "poi_id": 12711,
+    "title": "Pillbox Hill Medical Center",
+    "description": "",
+    "x": 351.42,
+    "y": -587.23
+  },
+  {
+    "poi_id": 13390,
+    "title": "Barry (3) - Grass Roots - Franklin",
+    "description": "**Character:** Franklin\n\n**Prerequisite:** Complete [Three's Company](https://gta-5-map.com?locationIds=13990)\n\n**Gold Medal Requirements:**\n- None",
+    "x": 420.8,
+    "y": -746.42
+  },
+  {
+    "poi_id": 12659,
+    "title": "Property: Ten Cent Theater",
+    "description": "- Cost: $20,000,000\r\n- Characters: Michael\r\n- Income: $264,000 / week\r\n\r\nTen Cent Theater provides the citizens of Los Santos with feature films and other shows.\r\n\r\nOccasionally Michael will be called to defend the theater from gang attacks, promote the theater by air-dropping flyers, or recovering cash after a robbery.",
+    "x": 383.27,
+    "y": -711.17
+  },
+  {
+    "poi_id": 13075,
+    "title": "Spaceship Part",
+    "description": "On the East side of the Simmet Alley Market, in an alley between Bean Machine and SND Textiles.",
+    "x": 479.93,
+    "y": -726.08
+  },
+  {
+    "poi_id": 13177,
+    "title": "Stunt Jump #14",
+    "description": "Jump off the broken stairwell from Elgin Avenue to Strawberry Avenue.\n\n- **Preferred Vehicle:** Bike",
+    "x": 286.03,
+    "y": -594.05
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "poi_id": 13531,
+    "title": "ATM",
+    "description": "",
+    "x": 356.54,
+    "y": 187.67
+  },
+  {
+    "poi_id": 13644,
+    "title": "Pacific Standard Bank",
+    "description": "",
+    "x": 266.15,
+    "y": 227.47
+  },
+  {
+    "poi_id": 14090,
+    "title": "Parking Garage",
+    "description": "",
+    "x": 285.46,
+    "y": 75.16
+  },
+  {
+    "poi_id": 14095,
+    "title": "The World-Famous Whirligig Theater",
+    "description": "",
+    "x": 310.48,
+    "y": 147.1
+  },
+  {
+    "poi_id": 14108,
+    "title": "The Oriental Theater",
+    "description": "",
+    "x": 324.23,
+    "y": 247.09
+  },
+  {
+    "poi_id": 12738,
+    "title": "Blazing Tattoo: Tattoo Parlor",
+    "description": "",
+    "x": 311.62,
+    "y": 215.53
+  },
+  {
+    "poi_id": 14352,
+    "title": "Escape Paparazzi",
+    "description": "**Available to all characters.**\n\nLet the celebrity into your car and get ready for a chase before taking her home. Avoid killing any paparazzi, or the event will fail.",
+    "x": 351.99,
+    "y": 186.53
+  },
+  {
+    "poi_id": 469545,
+    "title": "Beverly (4) - The Meltdown",
+    "description": "**Character:** Franklin\n\n**Gold Medal Requirements:**\n- Thick of it - Stay close to Poppy throughout the chase\r\n- DUI Diva - Snap Poppy after she's been cuffed",
+    "x": 300.6,
+    "y": 173.96
+  },
+  {
+    "poi_id": 13164,
+    "title": "Knife Flight #9",
+    "description": "",
+    "x": 274.09,
+    "y": 133.66
+  },
+  {
+    "poi_id": 12651,
+    "title": "Property: Doppler Cinema",
+    "description": "- Cost: $10,000,000\r\n- Characters: Michael\r\n- Income: $132,200 / week\r\n\r\nCinema Doppler provides the citizens of Los Santos with feature films.\r\n\r\nOccasionally Michael will be called to defend the theater from gang attacks or protests, promote the theater by air-dropping flyers, or recovering cash after a robbery.\r\n\r\nNote: This is a smart investment for Michael, as it turns a profit relatively quickly.",
+    "x": 349.15,
+    "y": 189.38
+  },
+  {
+    "poi_id": 13726,
+    "title": "Pamela Drake",
+    "description": "",
+    "x": 424.78,
+    "y": 153.63
+  }
+]

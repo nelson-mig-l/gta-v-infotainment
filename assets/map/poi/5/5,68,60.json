@@ -1,0 +1,58 @@
+[
+  {
+    "poi_id": 595903,
+    "title": "ATM",
+    "description": "",
+    "x": -811.49,
+    "y": -1067.5
+  },
+  {
+    "poi_id": 12626,
+    "title": "Binco Clothing",
+    "description": "",
+    "x": -815.4,
+    "y": -1115.97
+  },
+  {
+    "poi_id": 14066,
+    "title": "Wigwam Burger",
+    "description": "",
+    "x": -852.08,
+    "y": -1137.57
+  },
+  {
+    "poi_id": 12619,
+    "title": "Pacific Tour",
+    "description": "",
+    "x": -837.01,
+    "y": -1268.33
+  },
+  {
+    "poi_id": 12618,
+    "title": "Tennis Courts",
+    "description": "",
+    "x": -927.99,
+    "y": -1239.91
+  },
+  {
+    "poi_id": 471170,
+    "title": "ATM Robbery",
+    "description": "**Available to all characters.**\n\nKill the thief to return their victim's money or keep it for yourself.",
+    "x": -833.31,
+    "y": -1081.0
+  },
+  {
+    "poi_id": 14327,
+    "title": "Mosaic",
+    "description": "Behind a wall near the Puerta Del Sol Marina. The giant shrubbery blocks the way of the mosaic.",
+    "x": -814.26,
+    "y": -1256.39
+  },
+  {
+    "poi_id": 12846,
+    "title": "Spaceship Part",
+    "description": "Located on the topmost scaffolding between two vertical billboards next to the Liquor Hole store, at the southeast edge of the Vespucci Canals. Access via a ladder in the back of the store.",
+    "x": -899.56,
+    "y": -1151.34
+  }
+]

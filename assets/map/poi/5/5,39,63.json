@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 12831,
+    "title": "Cluckin' Bell Headquarters",
+    "description": "Cluckin Bell Headquarters. Blow up trucks here to make Burger Shot stock go up!",
+    "x": -114.28,
+    "y": 6233.12
+  },
+  {
+    "poi_id": 13809,
+    "title": "Taco Bomb",
+    "description": "",
+    "x": -1.13,
+    "y": 6349.65
+  },
+  {
+    "poi_id": 14294,
+    "title": "Mosaic",
+    "description": "On the backside of the barber shop, next to a white door.",
+    "x": -244.5,
+    "y": 6282.57
+  }
+]

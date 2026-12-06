@@ -1,0 +1,58 @@
+[
+  {
+    "poi_id": 13457,
+    "title": "Devin Weston's Hangar",
+    "description": "",
+    "x": -842.48,
+    "y": -2786.33
+  },
+  {
+    "poi_id": 12609,
+    "title": "Airport",
+    "description": "**Street Race**\r\n\r\n_Note: Only available between 20:00 and 05:00_",
+    "x": -816.54,
+    "y": -2579.38
+  },
+  {
+    "poi_id": 13376,
+    "title": "Dom (2) - Liquidity Risk",
+    "description": "**Character:** Franklin\n\n**Gold Medal Requirements:**\n- Dive Bomber - Survive a water landing without opening the parachute\r\n- Sky Blazer - Perform 8 flips on the Blazer",
+    "x": -953.01,
+    "y": -2756.2
+  },
+  {
+    "poi_id": 14315,
+    "title": "Mosaic",
+    "description": "This mosaic is just near LS Airport. You can enter the opened gates and then go through the metal doors to explore the outer area of the port.  Look to the right of an attached smaller grey building.",
+    "x": -804.03,
+    "y": -2759.61
+  },
+  {
+    "poi_id": 12607,
+    "title": "Property: Los Santos International Hangar",
+    "description": "- Cost: $1,378,000\n- Characters: Franklin, Michael\n- Income: N/A\n\nThis property grants each character a single, large hangar to store purchased or stolen aircraft. When standing at the entrance of the hangar, press RIGHT on the D-pad to select which aircraft to pilot.\n\nAlso, after purchasing a Rhino on the Internet, it will be saved within this hangar.",
+    "x": -992.81,
+    "y": -2769.28
+  },
+  {
+    "poi_id": 12825,
+    "title": "Stunt Jump #41",
+    "description": "Jump from the black and white ramp and land in the small parking lot.\r\n\r\n- **Preferred Vehicle:** Sports Car",
+    "x": -865.86,
+    "y": -2565.31
+  },
+  {
+    "poi_id": 13013,
+    "title": "Stunt Jump #27",
+    "description": "Use the construction dump ramp next to the guard post to jump over the LSI runway fencing. Be ready for a 3-star wanted level if you haven't purchased a hangar.\n\n**Preferred Vehicle:** Bike",
+    "x": -961.54,
+    "y": -2773.83
+  },
+  {
+    "poi_id": 13709,
+    "title": "Jump into Airport",
+    "description": "Take the ramp on the left by the airport entrance.",
+    "x": -976.56,
+    "y": -2776.5
+  }
+]

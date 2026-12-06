@@ -1,0 +1,37 @@
+[
+  {
+    "poi_id": 13135,
+    "title": "Epsilon Tract #2",
+    "description": "Under water, in front of the sunken paddle steamer.",
+    "x": 2689.05,
+    "y": -1390.0
+  },
+  {
+    "poi_id": 12907,
+    "title": "Hidden Package #5",
+    "description": "Hidden Package Briefcase under the Paddle Boat, left wheel.\r\n\r\n\r\n**Bug:** Recently, hidden packages haven't been appearing properly. If you don't see it, quick save and re-load the game and it will be there.\r\n\r\n**Tip**: Best way to collect packages is with the Nagasaki Dinghy, which has scuba equipment. Simply search for \"Dinghy\" using the search feature.",
+    "x": 2721.47,
+    "y": -1407.06
+  },
+  {
+    "poi_id": 13217,
+    "title": "Body Armor",
+    "description": "Underwater.",
+    "x": 2686.78,
+    "y": -1383.18
+  },
+  {
+    "poi_id": 13314,
+    "title": "Crowbar",
+    "description": "On top of the sunken paddle boat boiler.",
+    "x": 2712.27,
+    "y": -1367.7
+  },
+  {
+    "poi_id": 13749,
+    "title": "Rocket Launcher",
+    "description": "",
+    "x": 2758.27,
+    "y": -1371.45
+  }
+]

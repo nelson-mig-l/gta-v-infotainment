@@ -1,0 +1,23 @@
+[
+  {
+    "poi_id": 12741,
+    "title": "Ammu-Nation",
+    "description": "**10% Discount:** Successfully complete all Bronze Gun Range Challenges.\r\n\r\n**15% Discount:** Successfully complete all Silver Gun Range Challenges.\r\n\r\n**25% Discount:** Successfully complete all Gold Gun Range Challenges.\r\n\r\n*Note:* Discounts attached to character.",
+    "x": -1130.42,
+    "y": 2704.49
+  },
+  {
+    "poi_id": 12740,
+    "title": "Discount Store",
+    "description": "",
+    "x": -1111.09,
+    "y": 2720.41
+  },
+  {
+    "poi_id": 14305,
+    "title": "Mosaic",
+    "description": "Behind the Hardware Store",
+    "x": -1090.05,
+    "y": 2760.77
+  }
+]

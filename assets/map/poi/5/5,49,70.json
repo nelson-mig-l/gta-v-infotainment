@@ -1,0 +1,58 @@
+[
+  {
+    "poi_id": 12700,
+    "title": "Ammu-Nation",
+    "description": "**10% Discount:** Successfully complete all Bronze Gun Range Challenges.\r\n\r\n**15% Discount:** Successfully complete all Silver Gun Range Challenges.\r\n\r\n**25% Discount:** Successfully complete all Gold Gun Range Challenges.\r\n\r\n*Note:* Discounts attached to character.",
+    "x": 1707.03,
+    "y": 3780.09
+  },
+  {
+    "poi_id": 14135,
+    "title": "Abandoned Motel",
+    "description": "The Old Abandoned Motel sits and is half demolished.",
+    "x": 1587.59,
+    "y": 3644.73
+  },
+  {
+    "poi_id": 13228,
+    "title": "Sandy Shores Fire Station",
+    "description": "",
+    "x": 1702.48,
+    "y": 3612.96
+  },
+  {
+    "poi_id": 12806,
+    "title": "Letter Scrap",
+    "description": "In the swimming pool behind the run-down motel.",
+    "x": 1580.23,
+    "y": 3597.04
+  },
+  {
+    "poi_id": 13024,
+    "title": "Stunt Jump #23",
+    "description": "Jump from the ramp on Panorama Drive and land in (or near) an empty pool on the west side of the Motel.",
+    "x": 1646.19,
+    "y": 3629.44
+  },
+  {
+    "poi_id": 12939,
+    "title": "Muscle: Rat-Loader",
+    "description": "",
+    "x": 1561.75,
+    "y": 3745.53
+  },
+  {
+    "poi_id": 13456,
+    "title": "5x Molotov Cocktails",
+    "description": "On the back porch of the Boat House",
+    "x": 1558.05,
+    "y": 3792.96
+  },
+  {
+    "poi_id": 510854,
+    "title": "Serial Killer Newspaper",
+    "description": "A piece of newspaper reveals that the suspected Infinity Killer, Merle Abrahams, passed away in Bolingbroke Penitentiary while awaiting trial for abduction and torture.",
+    "x": 1662.75,
+    "y": 3694.82
+  }
+]

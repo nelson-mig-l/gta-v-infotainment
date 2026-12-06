@@ -1,0 +1,37 @@
+[
+  {
+    "poi_id": 13216,
+    "title": "ATM",
+    "description": "",
+    "x": 563.52,
+    "y": 2688.57
+  },
+  {
+    "poi_id": 12742,
+    "title": "Suburban",
+    "description": "",
+    "x": 635.74,
+    "y": 2762.48
+  },
+  {
+    "poi_id": 12783,
+    "title": "Convenience Store",
+    "description": "",
+    "x": 551.58,
+    "y": 2680.61
+  },
+  {
+    "poi_id": 471897,
+    "title": "Mrs. Philips (2) - Damaged Goods",
+    "description": "**Character:** Trevor\n\n**Gold Medal Requirements:**\n- None\n\n_Note: Deludamol vans can be found in numerous spots throughout Los Santos. If you don't find one here, check hospitals._",
+    "x": 592.88,
+    "y": 2745.35
+  },
+  {
+    "poi_id": 13000,
+    "title": "Pistol",
+    "description": "On the ground next to a blue dumpster and 'REBEL' sign.\n\n**Features:**\n\n- Clip (12 bullets)\n\n**Upgrades:**\n\n\n\n- Clip (16 bullets) - $387\n- Flashlight\n- Suppressor\n\n**Customization:**\n\n\n\n- Tinted (black)\n- Army\n- LSPD",
+    "x": 743.78,
+    "y": 2610.68
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "poi_id": 12703,
+    "title": "Mineward Spiral",
+    "description": "**Offroad Race**\n\n_Note: Only available between 20:00 and 03:00_",
+    "x": 3003.51,
+    "y": 2785.22
+  },
+  {
+    "poi_id": 471612,
+    "title": "Sidetracked",
+    "description": "**Prerequisite:** Choose the Obvious Approach to The Big Score.\n\n**Gold Medal Requirements:**\n- Time - Complete within 4:30\r\n- Undetected - Steal the train without being detected\n\n**Next Mission:** [The Big Score](https://gta-5-map.com?locationIds=471611)",
+    "x": 2685.71,
+    "y": 3026.97
+  },
+  {
+    "poi_id": 13624,
+    "title": "Arrests 2",
+    "description": "**Available to all characters.**\n\nA police officer is chasing a criminal. \n\n- Help the criminal by killing the police officer for a $250 reward and a 3 star wanted level.\n\n**OR**\n\n- Help the police officer by using a stun gun on the criminal.",
+    "x": 2583.86,
+    "y": 2561.23
+  },
+  {
+    "poi_id": 12942,
+    "title": "Motorcycle: Maibatsu Sanchez",
+    "description": "",
+    "x": 2701.0,
+    "y": 2880.44
+  },
+  {
+    "poi_id": 13225,
+    "title": "Industrial: Dump",
+    "description": "The Dump, a rather large dump truck, can be found at the Davis Quartz quarry.\r\n\r\nThey may spawn at several different locations within the quarry, and they may be seen being driven by workers.",
+    "x": 2739.09,
+    "y": 2957.47
+  },
+  {
+    "poi_id": 13916,
+    "title": "Dump Truck",
+    "description": "",
+    "x": 2917.07,
+    "y": 2836.38
+  },
+  {
+    "poi_id": 14072,
+    "title": "Tonka Trucks",
+    "description": "",
+    "x": 2591.82,
+    "y": 2740.87
+  },
+  {
+    "poi_id": 12916,
+    "title": "Crowbar",
+    "description": "Outside the toilets.",
+    "x": 2855.09,
+    "y": 2811.94
+  },
+  {
+    "poi_id": 13006,
+    "title": "SMG",
+    "description": "On a walkway outside of a small room. Fast-firing Submachine Gun.\n\n**Features:**\n\n- Longer range and better accuracy than the Micro-SMG.\n- Clip (16 rounds).\n\n**Upgrades:**\n\n- Clip (30 rounds)\n- Flashlight\n- Scope\n- Suppressor\n\n**Customization:**\n\n- Tinted (black)\n- Army\n- LSPD",
+    "x": 2702.7,
+    "y": 2830.7
+  },
+  {
+    "poi_id": 471187,
+    "title": "Bail Bond Target #1",
+    "description": "Maude Bail Jumper target 1 \"Ralph Ostrowski\". \r\n\r\n- **Live Target:** $10,000\r\n- **Dead Target:** $5,000",
+    "x": 2980.55,
+    "y": 2851.38
+  }
+]

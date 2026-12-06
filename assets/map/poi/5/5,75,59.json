@@ -1,0 +1,37 @@
+[
+  {
+    "poi_id": 13779,
+    "title": "Airport",
+    "description": "",
+    "x": -1263.48,
+    "y": -2882.99
+  },
+  {
+    "poi_id": 13519,
+    "title": "Three Heli Points",
+    "description": "",
+    "x": -1145.77,
+    "y": -2870.44
+  },
+  {
+    "poi_id": 13520,
+    "title": "Jet",
+    "description": "",
+    "x": -1225.38,
+    "y": -2882.95
+  },
+  {
+    "poi_id": 13524,
+    "title": "Annihilator",
+    "description": "",
+    "x": -1124.24,
+    "y": -2886.4
+  },
+  {
+    "poi_id": 14087,
+    "title": "Buzzard & Cargo-Bob",
+    "description": "If you have the necessary level on the online will spawn cargo-bobs and buzzards\r\n\r\n",
+    "x": -1101.88,
+    "y": -2980.75
+  }
+]
