@@ -110,6 +110,10 @@ Downloads gtaDb.org tiles into `assets/map/` (`hybrid/`, `roadmap/`, `radar/`, `
 ```powershell
 cargo run -p pc-server --release
 ```
+Add `--log` (or `-l`) to log telemetry, commands, and connections to the console. Without it nothing is logged:
+```powershell
+cargo run -p pc-server --release -- --log
+```
 Open **GTA Infotainment** on the tablet and launch GTA V Story Mode.
 
 ---
@@ -157,7 +161,7 @@ Keep all three consistent.
 
 ### Releasing a new build
 - `gta-asi`: `cargo build -p gta-asi --release` → `target/release/gta_asi.dll` → copy as `TapTetherInfotainment.asi` into GTA V folder (use `python build_gta_asi.py`).
-- `pc-server`: `cargo run -p pc-server --release`.
+- `pc-server`: `cargo run -p pc-server --release` (add `--` then `--log` to enable console logging).
 - Android: `python build_android.py` (requires a connected device/emulator).
 
 ### Regenerating assets

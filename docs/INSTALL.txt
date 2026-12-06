@@ -1,0 +1,53 @@
+GTA V Infotainment - Installation Guide
+=======================================
+
+After downloading and extracting gta-infotainment.zip, you will find:
+
+  - TapTetherInfotainment.asi   (GTA V ScriptHookV plugin)
+  - pc-server.exe               (PC bridge)
+  - gta-infotainment.apk        (Android app)
+  - INSTALL.txt                 (this file)
+
+Prerequisites
+-------------
+- GTA V Story Mode installed, with ScriptHookV.dll and dinput8.dll in the GTA V folder.
+- A Windows PC and an Android tablet connected over USB.
+- adb available on the PC (Android platform tools).
+- GTA V Story Mode only. Do not use this mod in GTA Online.
+
+1. Install the .asi plugin
+--------------------------
+1. Locate your GTA V installation folder.
+2. Copy TapTetherInfotainment.asi into that folder, next to ScriptHookV.dll.
+3. Launch GTA V in Story Mode. The plugin loads automatically.
+
+2. Run the PC server
+--------------------
+1. Keep the tablet connected later; first start the server.
+2. Double-click pc-server.exe (or run it from a terminal).
+   - Add --log for verbose console output.
+3. Allow it through the Windows firewall if prompted.
+4. Leave it running while you play.
+
+3. Install the Android app
+--------------------------
+1. Enable USB debugging on the tablet (Developer options).
+2. Connect the tablet to the PC via USB.
+3. Install the APK:
+     adb install -r gta-infotainment.apk
+   (or install the APK manually on the device).
+4. Set up the USB tunnel so the tablet can reach the PC server:
+     adb reverse tcp:7888 tcp:7888
+5. Launch "GTA Infotainment" on the tablet.
+
+4. Play
+-------
+1. Start GTA V Story Mode.
+2. Open the app on the tablet.
+3. The map, telemetry, radio station and phone controls should now sync.
+
+Troubleshooting
+---------------
+- If the tablet cannot connect, re-run: adb reverse tcp:7888 tcp:7888
+- If the plugin does not load, confirm ScriptHookV.dll and dinput8.dll are present and you are in Story Mode.
+- pc-server.exe must keep running on the PC while playing.

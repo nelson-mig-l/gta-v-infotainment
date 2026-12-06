@@ -24,6 +24,22 @@ const ADB_RETRY_SECS: u64 = 3;
 const TELEMETRY_BIND_ADDR: &str = "127.0.0.1:7879";
 const COMMAND_TARGET_ADDR: &str = "127.0.0.1:7880";
 
+/// Set to `true` when the user passes `--log` on the command line.
+/// When `false` (the default) the server logs nothing to the console.
+static LOGGING: AtomicBool = AtomicBool::new(false);
+
+/// Returns `true` when console logging was requested via `--log`.
+fn log_enabled() -> bool {
+    LOGGING.load(Ordering::Relaxed)
+}
+
+/// Prints an informational line to the console, but only when `--log` was passed.
+fn log_line(text: &str) {
+    if log_enabled() {
+        println!("{text}");
+    }
+}
+
 type ClientSlot = Arc<Mutex<Option<(u64, TcpStream)>>>;
 
 #[derive(Deserialize, Debug, Clone)]
@@ -64,8 +80,11 @@ struct UnlockReportPacket {
 }
 
 /// Prints one wire message with its direction and the peer it belongs to.
+/// Only prints when `--log` was passed on the command line.
 fn log_msg(direction: &str, peer: &str, msg: &impl std::fmt::Debug) {
-    println!("{direction} {peer}: {msg:?}");
+    if log_enabled() {
+        println!("{direction} {peer}: {msg:?}");
+    }
 }
 
 /// Arrow Up is GTA V's default keyboard binding for the phone.
@@ -99,7 +118,7 @@ fn press_arrow_up() {
         keybd_event(VK_UP, SCAN_UP, KEYEVENTF_EXTENDEDKEY, 0);
         thread::sleep(Duration::from_millis(KEY_HOLD_MS));
         keybd_event(VK_UP, SCAN_UP, KEYEVENTF_EXTENDEDKEY | KEYEVENTF_KEYUP, 0);
-        println!("Simulated Arrow Up (GTA V phone key).");
+        log_line("Simulated Arrow Up (GTA V phone key).");
     }
     #[cfg(not(windows))]
     eprintln!("Simulating the phone key is only supported on Windows.");
@@ -112,7 +131,7 @@ fn press_escape() {
         keybd_event(VK_ESCAPE, SCAN_ESCAPE, 0, 0);
         thread::sleep(Duration::from_millis(KEY_HOLD_MS));
         keybd_event(VK_ESCAPE, SCAN_ESCAPE, KEYEVENTF_KEYUP, 0);
-        println!("Simulated Escape (close phone).");
+        log_line("Simulated Escape (close phone).");
     }
     #[cfg(not(windows))]
     eprintln!("Simulating Escape is only supported on Windows.");
@@ -220,7 +239,7 @@ fn spawn_tcp_server(
                     log_msg("->", &format!("tablet #{conn_id}"), &welcome);
                 }
             }
-            println!("Android tablet connected (#{conn_id}).");
+            log_line(&format!("Android tablet connected (#{conn_id})."));
 
             let slot_reader = Arc::clone(&slot);
             let cmd_sock_clone = cmd_sock.try_clone().expect("udp clone");
@@ -265,7 +284,7 @@ fn spawn_tcp_server(
                 let mut guard = slot_reader.lock().unwrap();
                 if guard.as_ref().is_some_and(|(id, _)| *id == conn_id) {
                     *guard = None;
-                    println!("Android tablet disconnected (#{conn_id}).");
+                    log_line(&format!("Android tablet disconnected (#{conn_id})."));
                 }
             });
         }
@@ -297,9 +316,12 @@ fn spawn_telemetry_listener(slot: ClientSlot, running: Arc<AtomicBool>) {
                     if report.kind == "radio_unlocked"
                         && last_unlock_report.as_ref() != Some(&report.stations)
                     {
-                        println!("gta-asi unlocked {} radio stations:", report.stations.len());
+                        log_line(&format!(
+                            "gta-asi unlocked {} radio stations:",
+                            report.stations.len()
+                        ));
                         for station in &report.stations {
-                            println!("  {:<32} {}", station.id, station.name);
+                            log_line(&format!("  {:<32} {}", station.id, station.name));
                         }
                         last_unlock_report = Some(report.stations);
                     }
@@ -333,6 +355,13 @@ fn spawn_telemetry_listener(slot: ClientSlot, running: Arc<AtomicBool>) {
 }
 
 fn main() -> Result<(), Box<dyn std::error::Error>> {
+    // `--log` (or `-l`) enables console logging. Without it nothing is logged.
+    for arg in env::args().skip(1) {
+        if arg == "--log" || arg == "-l" {
+            LOGGING.store(true, Ordering::Relaxed);
+        }
+    }
+
     let running = Arc::new(AtomicBool::new(true));
     let slot: ClientSlot = Arc::new(Mutex::new(None));
     let cmd_sock = UdpSocket::bind("127.0.0.1:0")?;
@@ -341,11 +370,11 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     spawn_adb_watcher(Arc::clone(&slot), Arc::clone(&running));
     spawn_telemetry_listener(Arc::clone(&slot), Arc::clone(&running));
 
-    println!("GTA V Infotainment PC server running.");
-    println!("  Tablet TCP  : 127.0.0.1:{PORT}");
-    println!("  Telemetry in: {TELEMETRY_BIND_ADDR}");
-    println!("  Command out : {COMMAND_TARGET_ADDR}");
-    println!("Press Esc or Ctrl+C to quit.");
+    log_line("GTA V Infotainment PC server running.");
+    log_line(&format!("  Tablet TCP  : 127.0.0.1:{PORT}"));
+    log_line(&format!("  Telemetry in: {TELEMETRY_BIND_ADDR}"));
+    log_line(&format!("  Command out : {COMMAND_TARGET_ADDR}"));
+    log_line("Press Esc or Ctrl+C to quit.");
 
     while running.load(Ordering::Relaxed) {
         if event::poll(Duration::from_millis(100))? {
