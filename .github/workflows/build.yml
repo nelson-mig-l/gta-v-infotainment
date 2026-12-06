@@ -15,6 +15,9 @@ jobs:
     defaults:
       run:
         shell: bash
+    env:
+      ANDROID_HOME: C:\Android\android-sdk
+      ANDROID_SDK_ROOT: C:\Android\android-sdk
 
     steps:
       - name: Checkout
@@ -34,9 +37,6 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
 
       - name: Build Android APK (debug)
         working-directory: android
